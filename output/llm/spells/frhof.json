@@ -1,0 +1,762 @@
+{
+  "alustriels-mooncloak-frhof": {
+    "label": "Alustriel's Mooncloak (FRHoF)",
+    "hash": "3659337d51b29257",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "alustriel-s-mooncloak",
+          "name": "Alustriel's Mooncloak",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "cold",
+                  "lightning",
+                  "radiant"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "respite",
+          "name": "Respite",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "heal": "4d10 + spell_mod"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10435,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:56:56+00:00"
+  },
+  "backlash-frhof": {
+    "label": "Backlash (FRHoF)",
+    "hash": "a3fd5dd25980f38a",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "backlash",
+          "name": "Backlash",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d6",
+                  "type": "force",
+                  "per_slot": "1d6"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9918,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:57:04+00:00"
+  },
+  "blade-of-disaster-frhof": {
+    "label": "Blade of Disaster (FRHoF)",
+    "hash": "4b70e9da33c4f178",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "blade-of-disaster",
+          "name": "Blade of Disaster",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "10d6",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9919,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:57:08+00:00"
+  },
+  "cacophonic-shield-frhof": {
+    "label": "Cacophonic Shield (FRHoF)",
+    "hash": "057b14710eb51998",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "cacophonic-shield",
+          "name": "Cacophonic Shield",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "10-foot emanation",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "thunder",
+                  "per_slot": "1d6"
+                }
+              ],
+              "conditions": [
+                "deafened"
+              ]
+            }
+          },
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "thunder"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10042,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:57:12+00:00"
+  },
+  "conjure-constructs-frhof": {
+    "label": "Conjure Constructs (FRHoF)",
+    "hash": "0608d0cd79ebd940",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "clockwork-force",
+          "name": "Clockwork Force",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft.",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "force",
+                  "per_slot": "1d6"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "orderly-ward",
+          "name": "Orderly Ward",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft.",
+            "temp_hp": "1d6 + spell_mod",
+            "temp_hp_per_slot": "1d6"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10126,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:57:16+00:00"
+  },
+  "death-armor-frhof": {
+    "label": "Death Armor (FRHoF)",
+    "hash": "fd1b75accf8c96b6",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "death-armor",
+          "name": "Death Armor",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft.",
+            "damage": [
+              {
+                "dice": "2d4",
+                "type": "necrotic",
+                "condition": "when a creature within 5 feet of the target hits it with a melee attack roll"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10166,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:57:20+00:00"
+  },
+  "deryans-helpful-homunculi-frhof": {
+    "label": "Deryan's Helpful Homunculi (FRHoF)",
+    "hash": "8ba6acd61a04c879",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9727,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:57:28+00:00"
+  },
+  "dirge-frhof": {
+    "label": "Dirge (FRHoF)",
+    "hash": "ddcea347cf9886f9",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "dirge",
+          "name": "Dirge",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "60-foot emanation",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "type": "necrotic"
+                }
+              ],
+              "conditions": [
+                "prone",
+                "exhaustion"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10021,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:57:31+00:00"
+  },
+  "doomtide-frhof": {
+    "label": "Doomtide (FRHoF)",
+    "hash": "b2f9c0dfea904e5f",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "doomtide",
+          "name": "Doomtide",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "5d6",
+                  "type": "psychic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10042,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:57:34+00:00"
+  },
+  "elminsters-effulgent-spheres-frhof": {
+    "label": "Elminster's Effulgent Spheres (FRHoF)",
+    "hash": "9ef457a33c7245a5",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "absorb-energy",
+          "name": "Absorb Energy",
+          "level": 1,
+          "category": "reactions"
+        },
+        {
+          "id": "energy-blast",
+          "name": "Energy Blast",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "120 ft.",
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "acid",
+                  "condition": "if Acid is chosen"
+                },
+                {
+                  "dice": "3d6",
+                  "type": "cold",
+                  "condition": "if Cold is chosen"
+                },
+                {
+                  "dice": "3d6",
+                  "type": "fire",
+                  "condition": "if Fire is chosen"
+                },
+                {
+                  "dice": "3d6",
+                  "type": "lightning",
+                  "condition": "if Lightning is chosen"
+                },
+                {
+                  "dice": "3d6",
+                  "type": "thunder",
+                  "condition": "if Thunder is chosen"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 11402,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:57:38+00:00"
+  },
+  "elminsters-elusion-frhof": {
+    "label": "Elminster's Elusion (FRHoF)",
+    "hash": "7016f7ad8279b14a",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9655,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:57:53+00:00"
+  },
+  "holy-star-of-mystra-frhof": {
+    "label": "Holy Star of Mystra (FRHoF)",
+    "hash": "c25d04d9f1e42c6b",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "holy-star-of-mystra",
+          "name": "Holy Star of Mystra",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "120 ft.",
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "4d10",
+                  "bonus": "spell_mod",
+                  "type": "force",
+                  "condition": "if you choose Force"
+                },
+                {
+                  "dice": "4d10",
+                  "bonus": "spell_mod",
+                  "type": "radiant",
+                  "condition": "if you choose Radiant"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 11141,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:57:55+00:00"
+  },
+  "laerals-silver-lance-frhof": {
+    "label": "Laeral's Silver Lance (FRHoF)",
+    "hash": "a671edc50ffbdfe9",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "laeral-s-silver-lance",
+          "name": "Laeral's Silver Lance",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "120-foot-long, 5-foot-wide line",
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "type": "force",
+                  "per_slot": "1d10"
+                }
+              ],
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9813,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:58:07+00:00"
+  },
+  "simbuls-synostodweomer-frhof": {
+    "label": "Simbul's Synostodweomer (FRHoF)",
+    "hash": "0d36acf70affe28f",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "simbul-s-synostodweomer",
+          "name": "Simbul's Synostodweomer",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "touch"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10257,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:58:11+00:00"
+  },
+  "songals-elemental-suffusion-frhof": {
+    "label": "Songal's Elemental Suffusion (FRHoF)",
+    "hash": "f6674cf982ab2111",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "elemental-immunity",
+          "name": "Elemental Immunity",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        },
+        {
+          "id": "elemental-pulse",
+          "name": "Elemental Pulse",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "15-foot emanation",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "acid",
+                  "condition": "if Acid is chosen"
+                },
+                {
+                  "dice": "2d6",
+                  "type": "cold",
+                  "condition": "if Cold is chosen"
+                },
+                {
+                  "dice": "2d6",
+                  "type": "fire",
+                  "condition": "if Fire is chosen"
+                },
+                {
+                  "dice": "2d6",
+                  "type": "lightning",
+                  "condition": "if Lightning is chosen"
+                },
+                {
+                  "dice": "2d6",
+                  "type": "thunder",
+                  "condition": "if Thunder is chosen"
+                }
+              ],
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        },
+        {
+          "id": "flight",
+          "name": "Flight",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "grants": {
+              "speed": {
+                "fly": 30
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 11176,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:58:18+00:00"
+  },
+  "spellfire-flare-frhof": {
+    "label": "Spellfire Flare (FRHoF)",
+    "hash": "112c5ef3e9749909",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "spellfire-flare",
+          "name": "Spellfire Flare",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "2d10",
+                  "type": "radiant"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9800,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:58:30+00:00"
+  },
+  "spellfire-storm-frhof": {
+    "label": "Spellfire Storm (FRHoF)",
+    "hash": "9af1dbe75f5b86cb",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "spellfire-storm",
+          "name": "Spellfire Storm",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius, 20-foot-high cylinder",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d10",
+                  "type": "radiant",
+                  "per_slot": "1d10"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10216,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:58:33+00:00"
+  },
+  "sylun-s-viper-frhof": {
+    "label": "Syluné's Viper (FRHoF)",
+    "hash": "d9f884fbbfe5ba28",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "sylun-s-viper",
+          "name": "Syluné's Viper",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "temp_hp": 15,
+            "temp_hp_per_slot": "5"
+          },
+          "toggle": {
+            "grants": {
+              "speed": {
+                "climb": "walk"
+              }
+            }
+          }
+        },
+        {
+          "id": "venomous-bite",
+          "name": "Venomous Bite",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "50 ft.",
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "force",
+                  "per_slot": "1d6"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "feature 'Syluné's Viper'.temp_hp_per_slot: '5' is not dice like '2d6'",
+      "per_slot \"5\" isn't in the higher-level text (it says: 1d6)"
+    ],
+    "tokens": 22293,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:58:38+00:00"
+  },
+  "wardaway-frhof": {
+    "label": "Wardaway (FRHoF)",
+    "hash": "336502198761135f",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "wardaway",
+          "name": "Wardaway",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d4",
+                  "type": "force",
+                  "per_slot": "2d4"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9830,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:59:02+00:00"
+  }
+}

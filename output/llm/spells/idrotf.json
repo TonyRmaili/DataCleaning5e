@@ -1,0 +1,56 @@
+{
+  "create-magen-idrotf": {
+    "label": "Create Magen (IDRotF)",
+    "hash": "8b944561c410eb3b",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9809,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:59:35+00:00"
+  },
+  "frost-fingers-idrotf": {
+    "label": "Frost Fingers (IDRotF)",
+    "hash": "f4a688ca93dbf451",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "frost-fingers",
+          "name": "Frost Fingers",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "15-foot cone",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "cold",
+                  "per_slot": "1d8"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "per_slot \"1d8\" isn't in the higher-level text (this spell doesn't upcast that way)"
+    ],
+    "tokens": 19967,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:59:38+00:00"
+  }
+}

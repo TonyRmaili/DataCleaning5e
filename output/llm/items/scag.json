@@ -1,0 +1,197 @@
+{
+  "birdpipes-scag": {
+    "label": "Birdpipes (SCAG)",
+    "hash": "ec519000c09b43e4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7959,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:19+00:00"
+  },
+  "glaur-scag": {
+    "label": "Glaur (SCAG)",
+    "hash": "6c7caa178283be73",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7967,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:21+00:00"
+  },
+  "hand-drum-scag": {
+    "label": "Hand Drum (SCAG)",
+    "hash": "e0a82b49e6ea0015",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7933,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:23+00:00"
+  },
+  "longhorn-scag": {
+    "label": "Longhorn (SCAG)",
+    "hash": "6d905df618a4e171",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7951,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:24+00:00"
+  },
+  "shawm-scag": {
+    "label": "Shawm (SCAG)",
+    "hash": "20f4d4f569c8f2e5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7949,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:26+00:00"
+  },
+  "songhorn-scag": {
+    "label": "Songhorn (SCAG)",
+    "hash": "ca83b385e321a302",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7938,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:32+00:00"
+  },
+  "spiked-armor-scag": {
+    "label": "Spiked Armor (SCAG)",
+    "hash": "9db827f2d0974f9d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7965,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:34+00:00"
+  },
+  "tantan-scag": {
+    "label": "Tantan (SCAG)",
+    "hash": "82a8a1036c13c6d9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7950,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:36+00:00"
+  },
+  "thelarr-scag": {
+    "label": "Thelarr (SCAG)",
+    "hash": "90098741aa7a3c6d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7977,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:38+00:00"
+  },
+  "tocken-scag": {
+    "label": "Tocken (SCAG)",
+    "hash": "2a9d6e9d39d6cdaf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7968,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:40+00:00"
+  },
+  "wargong-scag": {
+    "label": "Wargong (SCAG)",
+    "hash": "9f26aedee483c032",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7967,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:42+00:00"
+  },
+  "yarting-scag": {
+    "label": "Yarting (SCAG)",
+    "hash": "3cf228bc70b45c03",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7957,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:44+00:00"
+  },
+  "zulkoon-scag": {
+    "label": "Zulkoon (SCAG)",
+    "hash": "da9af5056ea0492e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7971,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:45+00:00"
+  }
+}

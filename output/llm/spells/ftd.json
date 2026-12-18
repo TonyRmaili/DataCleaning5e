@@ -1,0 +1,245 @@
+{
+  "ashardalons-stride-ftd": {
+    "label": "Ashardalon's Stride (FTD)",
+    "hash": "56b9c82462c5bc23",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "ashardalon-s-stride",
+          "name": "Ashardalon's Stride",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "damage": [
+              {
+                "dice": "1d6",
+                "type": "fire",
+                "condition": "when you move within 5 feet of a creature or an object that isn't being worn or carried",
+                "per_slot": "1d6"
+              }
+            ]
+          },
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "speed.walk",
+                "add": 20
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10164,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:59:04+00:00"
+  },
+  "draconic-transformation-ftd": {
+    "label": "Draconic Transformation (FTD)",
+    "hash": "5360e46bdefa0298",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "draconic-transformation",
+          "name": "Draconic Transformation",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": {
+            "grants": {
+              "senses": {
+                "blindsight": 30
+              },
+              "speed": {
+                "fly": 60
+              }
+            }
+          }
+        },
+        {
+          "id": "breath-weapon",
+          "name": "Breath Weapon",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "area": "60-foot cone",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d8",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10217,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:59:09+00:00"
+  },
+  "fizbans-platinum-shield-ftd": {
+    "label": "Fizban's Platinum Shield (FTD)",
+    "hash": "12906ea98e2186c1",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "fizban-s-platinum-shield",
+          "name": "Fizban's Platinum Shield",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "acid",
+                  "cold",
+                  "fire",
+                  "lightning",
+                  "poison"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9906,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:59:15+00:00"
+  },
+  "nathairs-mischief-ftd": {
+    "label": "Nathair's Mischief (FTD)",
+    "hash": "7041b8847cc2086b",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "nathair-s-mischief",
+          "name": "Nathair's Mischief",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot cube"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10141,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:59:19+00:00"
+  },
+  "raulothims-psychic-lance-ftd": {
+    "label": "Raulothim's Psychic Lance (FTD)",
+    "hash": "fae408ec0c57397f",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "raulothim-s-psychic-lance",
+          "name": "Raulothim's Psychic Lance",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "int",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "7d6",
+                  "type": "psychic",
+                  "per_slot": "1d6"
+                }
+              ],
+              "conditions": [
+                "incapacitated"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9867,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:59:24+00:00"
+  },
+  "rimes-binding-ice-ftd": {
+    "label": "Rime's Binding Ice (FTD)",
+    "hash": "4f66d017c1114947",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "rime-s-binding-ice",
+          "name": "Rime's Binding Ice",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot cone",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d8",
+                  "type": "cold",
+                  "per_slot": "1d8"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9851,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:59:26+00:00"
+  },
+  "summon-draconic-spirit-ftd": {
+    "label": "Summon Draconic Spirit (FTD)",
+    "hash": "e5d759c2c5a3f8d9",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9762,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:59:30+00:00"
+  }
+}

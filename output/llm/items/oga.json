@@ -1,0 +1,24 @@
+{
+  "whistle-stick-oga": {
+    "label": "Whistle-Stick (OGA)",
+    "hash": "cfb223fe21d8f950",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "whistle-stick",
+          "name": "Whistle-Stick",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8332,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:25:38+00:00"
+  }
+}

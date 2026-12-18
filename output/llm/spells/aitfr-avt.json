@@ -1,0 +1,17 @@
+{
+  "linked-glyphs-aitfr-avt": {
+    "label": "Linked Glyphs (AitFR-AVT)",
+    "hash": "99d389a840863d1a",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10230,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:58:33+00:00"
+  }
+}

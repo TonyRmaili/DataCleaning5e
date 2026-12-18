@@ -1,0 +1,702 @@
+{
+  "amulet-of-dinosaur-feathers-sun-empire-psx": {
+    "label": "Amulet of dinosaur feathers (Sun Empire) (PSX)",
+    "hash": "9192463819311da6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "bejeweled-ivory-drinking-horn-with-gold-inlay-brazen-coalition-psx": {
+    "label": "Bejeweled ivory drinking horn with gold inlay (Brazen Coalition) (PSX)",
+    "hash": "4711c1e07c8b94d9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "bronze-spyglass-brazen-coalition-psx": {
+    "label": "Bronze spyglass (Brazen Coalition) (PSX)",
+    "hash": "adc6173f9a71e831",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "carved-jade-statuette-river-heralds-psx": {
+    "label": "Carved jade statuette (River Heralds) (PSX)",
+    "hash": "6b1ed939a4e93437",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "ceremonial-silver-dagger-with-gold-pommel-and-black-pearl-legion-of-dusk-psx": {
+    "label": "Ceremonial silver dagger with gold pommel and black pearl (Legion of Dusk) (PSX)",
+    "hash": "64872d7852c2e146",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "cloth-of-gold-vestments-legion-of-dusk-psx": {
+    "label": "Cloth-of-gold vestments (Legion of Dusk) (PSX)",
+    "hash": "88cb37ae7a416bc1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "copper-stein-with-silver-filigree-brazen-coalition-psx": {
+    "label": "Copper stein with silver filigree (Brazen Coalition) (PSX)",
+    "hash": "753a3bce1f42159b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "eye-patch-with-a-mock-eye-set-in-blue-sapphire-and-moonstone-brazen-coalition-psx": {
+    "label": "Eye patch with a mock eye set in blue sapphire and moonstone (Brazen Coalition) (PSX)",
+    "hash": "f993844673c0759e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "feathered-mantle-with-emerald-clasp-sun-empire-psx": {
+    "label": "Feathered mantle with emerald clasp (Sun Empire) (PSX)",
+    "hash": "a74ae1bc06297364",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "fine-gold-chain-with-fire-opals-legion-of-dusk-psx": {
+    "label": "Fine gold chain with fire opals (Legion of Dusk) (PSX)",
+    "hash": "cba27c7ec437f68f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "fine-robe-with-dinosaur-feathers-and-silver-embroidery-sun-empire-psx": {
+    "label": "Fine robe with dinosaur feathers and silver embroidery (Sun Empire) (PSX)",
+    "hash": "2e19fe9cf2c5fb2e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "fine-steel-rapier-with-gold-filigree-hilt-legion-of-dusk-psx": {
+    "label": "Fine steel rapier with gold filigree hilt (Legion of Dusk) (PSX)",
+    "hash": "5ee541b047dce3ad",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "finely-articulated-jade-glove-river-heralds-psx": {
+    "label": "Finely articulated jade glove (River Heralds) (PSX)",
+    "hash": "f80850a249ac08c2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "gold-basin-with-rubies-legion-of-dusk-psx": {
+    "label": "Gold basin with rubies (Legion of Dusk) (PSX)",
+    "hash": "44631c47878bf111",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "gold-chalice-legion-of-dusk-psx": {
+    "label": "Gold chalice (Legion of Dusk) (PSX)",
+    "hash": "3eae75fe022b4d1b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "gold-chalice-set-with-emeralds-legion-of-dusk-psx": {
+    "label": "Gold chalice set with emeralds (Legion of Dusk) (PSX)",
+    "hash": "7dda293b83a47ef6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "gold-jewelry-box-with-platinum-filigree-brazen-coalition-psx": {
+    "label": "Gold jewelry box with platinum filigree (Brazen Coalition) (PSX)",
+    "hash": "9fdb32127bf02540",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "gold-locket-with-a-painted-portrait-inside-legion-of-dusk-psx": {
+    "label": "Gold locket with a painted portrait inside (Legion of Dusk) (PSX)",
+    "hash": "cb8e4deeb7e43cd5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "gold-music-box-brazen-coalition-psx": {
+    "label": "Gold music box (Brazen Coalition) (PSX)",
+    "hash": "6e66b31653ad769e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "gold-pendant-with-black-onyx-legion-of-dusk-psx": {
+    "label": "Gold pendant with black onyx (Legion of Dusk) (PSX)",
+    "hash": "8bc2a232615b2f9b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "gold-ring-with-turquoise-legion-of-dusk-psx": {
+    "label": "Gold ring with turquoise (Legion of Dusk) (PSX)",
+    "hash": "fa4f242f100e40bc",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "gold-plated-ceremonial-helmet-and-pauldrons-legion-of-dusk-psx": {
+    "label": "Gold-plated ceremonial helmet and pauldrons (Legion of Dusk) (PSX)",
+    "hash": "f1b2cf9ff764c9ed",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "gold-plated-sextant-with-topaz-brazen-coalition-psx": {
+    "label": "Gold-plated sextant with topaz (Brazen Coalition) (PSX)",
+    "hash": "80b94f5249979d34",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "jade-bowl-river-heralds-psx": {
+    "label": "Jade bowl (River Heralds) (PSX)",
+    "hash": "3f9d55af799c2d1c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "jade-breastplate-river-heralds-psx": {
+    "label": "Jade breastplate (River Heralds) (PSX)",
+    "hash": "6df66ee8c07ddfb2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "jade-headpiece-river-heralds-psx": {
+    "label": "Jade headpiece (River Heralds) (PSX)",
+    "hash": "fcfe0b80e96a02f4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "jade-sword-with-amber-river-heralds-psx": {
+    "label": "Jade sword with amber (River Heralds) (PSX)",
+    "hash": "4312c9913877fb35",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "jade-totem-with-diamond-eyes-river-heralds-psx": {
+    "label": "Jade totem with diamond eyes (River Heralds) (PSX)",
+    "hash": "8d0e5b82985d5ad2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:07+00:00"
+  },
+  "jeweled-anklet-brazen-coalition-psx": {
+    "label": "Jeweled anklet (Brazen Coalition) (PSX)",
+    "hash": "6b30c881cb24ed15",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "large-gold-bracelet-legion-of-dusk-psx": {
+    "label": "Large gold bracelet (Legion of Dusk) (PSX)",
+    "hash": "13587f37591b0362",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "large-jade-totem-river-heralds-psx": {
+    "label": "Large jade totem (River Heralds) (PSX)",
+    "hash": "c4f4a95dd4a37047",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "large-well-made-tapestry-legion-of-dusk-psx": {
+    "label": "Large well-made tapestry (Legion of Dusk) (PSX)",
+    "hash": "92794550f8ccc6df",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "lute-crafted-of-exotic-wood-with-mother-of-pearl-inlay-and-zircon-gems-brazen-coalition-psx": {
+    "label": "Lute crafted of exotic wood with mother-of-pearl inlay and zircon gems (Brazen Coalition) (PSX)",
+    "hash": "93e01e972931d737",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "marble-font-with-gold-inlay-legion-of-dusk-psx": {
+    "label": "Marble font with gold inlay (Legion of Dusk) (PSX)",
+    "hash": "17b3a9b010898186",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "masterpiece-painting-in-mahogany-frame-with-gold-inlay-legion-of-dusk-psx": {
+    "label": "Masterpiece painting in mahogany frame with gold inlay (Legion of Dusk) (PSX)",
+    "hash": "26aa536b300cda2e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "necklace-of-electrum-medallions-with-red-and-blue-tourmalines-brazen-coalition-psx": {
+    "label": "Necklace of electrum medallions with red and blue tourmalines (Brazen Coalition) (PSX)",
+    "hash": "86d99c802bd9f888",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "necklace-of-jade-and-pink-pearls-river-heralds-psx": {
+    "label": "Necklace of jade and pink pearls (River Heralds) (PSX)",
+    "hash": "3abc811e60100096",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "pair-of-engraved-bone-dice-brazen-coalition-psx": {
+    "label": "Pair of engraved bone dice (Brazen Coalition) (PSX)",
+    "hash": "503dca4122373bfe",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "pewter-mug-with-green-spinels-brazen-coalition-psx": {
+    "label": "Pewter mug with green spinels (Brazen Coalition) (PSX)",
+    "hash": "1744b45a61f62b0d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "platinum-headdress-with-topaz-sun-symbol-sun-empire-psx": {
+    "label": "Platinum headdress with topaz sun symbol (Sun Empire) (PSX)",
+    "hash": "dc775e9d57a5cf07",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "platinum-ring-with-yellow-sapphire-sun-empire-psx": {
+    "label": "Platinum ring with yellow sapphire (Sun Empire) (PSX)",
+    "hash": "1ff0dcb04dc3ccb0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "platinum-staff-topped-with-amber-sun-empire-psx": {
+    "label": "Platinum staff topped with amber (Sun Empire) (PSX)",
+    "hash": "aba8091b5fefa94f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "silver-headdress-with-amber-and-red-coral-feathers-sun-empire-psx": {
+    "label": "Silver headdress with amber and red-coral feathers (Sun Empire) (PSX)",
+    "hash": "54f61c26d5809220",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "silver-medallion-sun-empire-psx": {
+    "label": "Silver medallion (Sun Empire) (PSX)",
+    "hash": "3e4d1eb19207a446",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "silver-necklace-with-an-amber-pendant-sun-empire-psx": {
+    "label": "Silver necklace with an amber pendant (Sun Empire) (PSX)",
+    "hash": "fa47ccedc37434b0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "silver-shoulder-piece-with-amber-and-garnet-sun-empire-psx": {
+    "label": "Silver shoulder piece with amber and garnet (Sun Empire) (PSX)",
+    "hash": "c73e569d7dcc7fd9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "sun-amulet-on-a-beaded-chain-sun-empire-psx": {
+    "label": "Sun amulet on a beaded chain (Sun Empire) (PSX)",
+    "hash": "bf0046af97b6306b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "tiny-jade-figurine-river-heralds-psx": {
+    "label": "Tiny jade figurine (River Heralds) (PSX)",
+    "hash": "5107d1a3c24881fb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "treasure-chest-crafted-of-exotic-wood-with-gold-fittings-and-opals-brazen-coalition-psx": {
+    "label": "Treasure chest crafted of exotic wood with gold fittings and opals (Brazen Coalition) (PSX)",
+    "hash": "46e4431c7aaceebd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "velvet-doublet-with-gold-buttons-legion-of-dusk-psx": {
+    "label": "Velvet doublet with gold buttons (Legion of Dusk) (PSX)",
+    "hash": "4b3e0ef0fbc2fc2c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-08T10:28:08+00:00"
+  }
+}

@@ -1,0 +1,506 @@
+{
+  "earring-of-message-crcotn": {
+    "label": "Earring of Message (CRCotN)",
+    "hash": "4ee0d3361c0e3742",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7999,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:26:33+00:00"
+  },
+  "jewel-of-three-prayers-awakened-crcotn": {
+    "label": "Jewel of Three Prayers (Awakened) (CRCotN)",
+    "hash": "a8599dec36964cf9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant-state",
+          "name": "Dormant State",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        },
+        {
+          "id": "awakened-state",
+          "name": "Awakened State",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 20042,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:26:35+00:00"
+  },
+  "jewel-of-three-prayers-dormant-crcotn": {
+    "label": "Jewel of Three Prayers (Dormant) (CRCotN)",
+    "hash": "cf1622d6b19af10f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8374,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:26:57+00:00"
+  },
+  "jewel-of-three-prayers-exalted-crcotn": {
+    "label": "Jewel of Three Prayers (Exalted) (CRCotN)",
+    "hash": "14973c471a165245",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant-state",
+          "name": "Dormant State",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "awakened-state",
+          "name": "Awakened State",
+          "level": 1,
+          "category": "reactions"
+        },
+        {
+          "id": "exalted-state",
+          "name": "Exalted State",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "15 ft.",
+            "area": "5-foot radius",
+            "save": {
+              "ability": "con",
+              "dc": 18,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d10",
+                  "type": "radiant"
+                }
+              ],
+              "conditions": [
+                "blinded"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "speed": {
+          "swim": "walk"
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 10432,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:27:00+00:00"
+  },
+  "medal-of-muscle-crcotn": {
+    "label": "Medal of Muscle (CRCotN)",
+    "hash": "9e63e006097bf10c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "medal-of-muscle",
+          "name": "Medal of Muscle",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8454,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:27:12+00:00"
+  },
+  "medal-of-the-conch-crcotn": {
+    "label": "Medal of the Conch (CRCotN)",
+    "hash": "7fd5368592fe1b24",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "medal-of-the-conch",
+          "name": "Medal of the Conch",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "grants": {
+              "speed": {
+                "swim": "walk"
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8371,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:27:16+00:00"
+  },
+  "medal-of-the-horizonback-crcotn": {
+    "label": "Medal of the Horizonback (CRCotN)",
+    "hash": "3fe3c2a44d514f8e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "medal-of-the-horizonback",
+          "name": "Medal of the Horizonback",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8205,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:27:20+00:00"
+  },
+  "medal-of-the-maze-crcotn": {
+    "label": "Medal of the Maze (CRCotN)",
+    "hash": "c91f96456b7ff68e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "medal-of-the-maze",
+          "name": "Medal of the Maze",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8308,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:27:23+00:00"
+  },
+  "medal-of-the-meat-pie-crcotn": {
+    "label": "Medal of the Meat Pie (CRCotN)",
+    "hash": "a7cbf22fc0de374a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "medal-of-the-meat-pie",
+          "name": "Medal of the Meat Pie",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "temp_hp": "2d4 + 2"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8209,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:27:26+00:00"
+  },
+  "medal-of-the-wetlands-crcotn": {
+    "label": "Medal of the Wetlands (CRCotN)",
+    "hash": "3b27841e34d8f44f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "medal-of-the-wetlands",
+          "name": "Medal of the Wetlands",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8259,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:27:29+00:00"
+  },
+  "medal-of-wit-crcotn": {
+    "label": "Medal of Wit (CRCotN)",
+    "hash": "754ecfe7f130f34a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "medal-of-wit",
+          "name": "Medal of Wit",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8320,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:27:32+00:00"
+  },
+  "ring-of-red-fury-crcotn": {
+    "label": "Ring of Red Fury (CRCotN)",
+    "hash": "a61928aff7085b0e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ring-of-red-fury",
+          "name": "Ring of Red Fury",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "ruidium-rage",
+          "name": "Ruidium Rage",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "defenses": {
+                "condition_immune": [
+                  "paralyzed",
+                  "restrained"
+                ]
+              }
+            },
+            "modifiers": [
+              {
+                "target": "damage",
+                "add": "pb"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ruidium-corruption",
+          "name": "Ruidium Corruption",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "save": {
+              "ability": "cha",
+              "dc": 20,
+              "on_success": "none",
+              "conditions": [
+                "exhaustion"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "speed": {
+          "swim": "walk"
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9716,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:27:36+00:00"
+  },
+  "ruidium-shield-crcotn": {
+    "label": "Ruidium Shield (CRCotN)",
+    "hash": "d2110dbfdec12921",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ruidium-shield",
+          "name": "Ruidium Shield",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "psychic-reflection",
+          "name": "Psychic Reflection",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "range": "30 ft."
+          }
+        },
+        {
+          "id": "ruidium-corruption",
+          "name": "Ruidium Corruption",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "save": {
+              "ability": "cha",
+              "dc": 20,
+              "on_success": "none",
+              "conditions": [
+                "exhaustion"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9197,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:27:47+00:00"
+  },
+  "teleportation-tablet-crcotn": {
+    "label": "Teleportation Tablet (CRCotN)",
+    "hash": "49f5e72000d45abf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "teleportation-tablet",
+          "name": "Teleportation Tablet",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "within 30 ft.",
+            "area": "10-foot-diameter teleportation circle"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8611,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:27:55+00:00"
+  },
+  "ruidium-armor-crcotn": {
+    "label": "Ruidium Armor (CRCotN)",
+    "hash": "25c6df8f82f676c2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ruidium-armor",
+          "name": "Ruidium Armor",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "ruidium-corruption",
+          "name": "Ruidium Corruption",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8798,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:30:05+00:00"
+  },
+  "ruidium-weapon-crcotn": {
+    "label": "Ruidium Weapon (CRCotN)",
+    "hash": "03663661a7eed3c0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ruidium-weapon",
+          "name": "Ruidium Weapon",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "ruidium-strike",
+          "name": "Ruidium Strike",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "psychic"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "ruidium-corruption",
+          "name": "Ruidium Corruption",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "speed": {
+          "swim": "walk"
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9428,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:30:11+00:00"
+  }
+}

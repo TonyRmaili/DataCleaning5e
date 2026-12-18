@@ -1,0 +1,441 @@
+{
+  "antigravity-belt-qftis": {
+    "label": "Antigravity Belt (QftIS)",
+    "hash": "0ec066643ece5c10",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "activating-the-belt",
+          "name": "Activating the Belt",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9015,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:28:08+00:00"
+  },
+  "concussion-grenade-qftis": {
+    "label": "Concussion Grenade (QftIS)",
+    "hash": "b75080b071a58c55",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "concussion-grenade",
+          "name": "Concussion Grenade",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft. (120 ft. with a grenade launcher)",
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8249,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:28:15+00:00"
+  },
+  "daouds-wondrous-lanthorn-qftis": {
+    "label": "Daoud's Wondrous Lanthorn (QftIS)",
+    "hash": "bb5d4debb3df97f7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "precious-fuel",
+          "name": "Precious Fuel",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "revealing-light",
+          "name": "Revealing Light",
+          "level": 1,
+          "category": "bonus_actions"
+        },
+        {
+          "id": "lenses",
+          "name": "Lenses",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "destroying-the-lantern",
+          "name": "Destroying the Lantern",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9888,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:28:18+00:00"
+  },
+  "heretic-qftis": {
+    "label": "Heretic (QftIS)",
+    "hash": "9cd4fb4ee355cf38",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "destroy-devotion",
+          "name": "Destroy Devotion",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 17,
+              "on_success": "none",
+              "conditions": [
+                "paralyzed"
+              ]
+            }
+          }
+        },
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9107,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:28:28+00:00"
+  },
+  "needler-pistol-qftis": {
+    "label": "Needler Pistol (QftIS)",
+    "hash": "d3d99f4c0f686f4c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "needler-pistol",
+          "name": "Needler Pistol",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "15-foot cone",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "8d4",
+                  "type": "piercing"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8536,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:28:34+00:00"
+  },
+  "paralysis-pistol-qftis": {
+    "label": "Paralysis Pistol (QftIS)",
+    "hash": "058eda8354fe9b99",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "paralysis-pistol",
+          "name": "Paralysis Pistol",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft.",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "paralyzed"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8640,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:28:38+00:00"
+  },
+  "powered-armor-qftis": {
+    "label": "Powered Armor (QftIS)",
+    "hash": "23458bf25576aa24",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "activating-the-armor",
+          "name": "Activating the Armor",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        },
+        {
+          "id": "augmented-physicality",
+          "name": "Augmented Physicality",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "environmental-adaptation",
+          "name": "Environmental Adaptation",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "force-field",
+          "name": "Force Field",
+          "level": 1,
+          "category": "reactions"
+        },
+        {
+          "id": "propulsion",
+          "name": "Propulsion",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": {
+            "grants": {
+              "speed": {
+                "fly": "walk"
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9706,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:28:43+00:00"
+  },
+  "robot-controller-qftis": {
+    "label": "Robot Controller (QftIS)",
+    "hash": "a4703b8ff005a467",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "control",
+          "name": "Control",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft.",
+            "save": {
+              "ability": "wis",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "charmed"
+              ]
+            }
+          }
+        },
+        {
+          "id": "disrupt",
+          "name": "Disrupt",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "wis",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "incapacitated"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8992,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:28:54+00:00"
+  },
+  "sleep-grenade-qftis": {
+    "label": "Sleep Grenade (QftIS)",
+    "hash": "098be609f5bd4558",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sleep-grenade",
+          "name": "Sleep Grenade",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft. (120 ft. with grenade launcher)",
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "unconscious"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8241,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:29:01+00:00"
+  },
+  "spaceship-trinket-qftis": {
+    "label": "Spaceship Trinket (QftIS)",
+    "hash": "f3989eccac17874f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9332,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:29:03+00:00"
+  },
+  "staff-of-ruling-qftis": {
+    "label": "Staff of Ruling (QftIS)",
+    "hash": "87f2c63f035de413",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orb-of-lightning",
+          "name": "Orb of Lightning",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "60 ft.",
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "type": "lightning"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "staff-to-snake",
+          "name": "Staff to Snake",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "10 ft."
+          }
+        },
+        {
+          "id": "thunderclap",
+          "name": "Thunderclap",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "30-foot-radius sphere centered on you",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "deafened",
+                "frightened"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9417,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:29:09+00:00"
+  }
+}

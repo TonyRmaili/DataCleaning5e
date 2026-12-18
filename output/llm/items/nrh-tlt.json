@@ -1,0 +1,17 @@
+{
+  "amber-runestone-nrh-tlt": {
+    "label": "Amber Runestone (NRH-TLT)",
+    "hash": "74229d7f3c325b3f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8168,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:25:35+00:00"
+  }
+}

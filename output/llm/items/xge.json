@@ -1,0 +1,1143 @@
+{
+  "bead-of-nourishment-xge": {
+    "label": "Bead of Nourishment (XGE)",
+    "hash": "766670de0c11c88e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bead-of-nourishment",
+          "name": "Bead of Nourishment",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8295,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:52:28+00:00"
+  },
+  "bead-of-refreshment-xge": {
+    "label": "Bead of Refreshment (XGE)",
+    "hash": "4c3576ddaf19dbd3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bead-of-refreshment",
+          "name": "Bead of Refreshment",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8375,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:52:31+00:00"
+  },
+  "boots-of-false-tracks-xge": {
+    "label": "Boots of False Tracks (XGE)",
+    "hash": "4595436f2223f4ba",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "boots-of-false-tracks",
+          "name": "Boots of False Tracks",
+          "level": 1,
+          "category": "traits",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8136,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:52:36+00:00"
+  },
+  "candle-of-the-deep-xge": {
+    "label": "Candle of the Deep (XGE)",
+    "hash": "220ba96e8a9cbb7c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "candle-of-the-deep",
+          "name": "Candle of the Deep",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8065,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:52:38+00:00"
+  },
+  "charlatans-die-xge": {
+    "label": "Charlatan's Die (XGE)",
+    "hash": "dab1124a7a99df05",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "charlatan-s-die",
+          "name": "Charlatan's Die",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8010,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:52:41+00:00"
+  },
+  "cloak-of-billowing-xge": {
+    "label": "Cloak of Billowing (XGE)",
+    "hash": "effca44476bd1a5a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "cloak-of-billowing",
+          "name": "Cloak of Billowing",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8096,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:52:42+00:00"
+  },
+  "cloak-of-many-fashions-xge": {
+    "label": "Cloak of Many Fashions (XGE)",
+    "hash": "1f1fb0ee1bab4c6d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "cloak-of-many-fashions",
+          "name": "Cloak of Many Fashions",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8128,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:52:45+00:00"
+  },
+  "clockwork-amulet-xge": {
+    "label": "Clockwork Amulet (XGE)",
+    "hash": "7c97dd4d5058e028",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "clockwork-amulet",
+          "name": "Clockwork Amulet",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8159,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:52:47+00:00"
+  },
+  "clothes-of-mending-xge": {
+    "label": "Clothes of Mending (XGE)",
+    "hash": "5bc599f0224d2da0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "clothes-of-mending",
+          "name": "Clothes of Mending",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8024,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:52:50+00:00"
+  },
+  "dark-shard-amulet-xge": {
+    "label": "Dark Shard Amulet (XGE)",
+    "hash": "786c634b251154bb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dark-shard-amulet",
+          "name": "Dark Shard Amulet",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8409,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:52:52+00:00"
+  },
+  "dread-helm-xge": {
+    "label": "Dread Helm (XGE)",
+    "hash": "2e58d3228184a278",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7971,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:52:57+00:00"
+  },
+  "ear-horn-of-hearing-xge": {
+    "label": "Ear Horn of Hearing (XGE)",
+    "hash": "a8941cfd08729314",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ear-horn-of-hearing",
+          "name": "Ear Horn of Hearing",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8013,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:52:58+00:00"
+  },
+  "enduring-spellbook-xge": {
+    "label": "Enduring Spellbook (XGE)",
+    "hash": "bc71bbc64909d697",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "enduring-spellbook",
+          "name": "Enduring Spellbook",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8005,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:00+00:00"
+  },
+  "ersatz-eye-xge": {
+    "label": "Ersatz Eye (XGE)",
+    "hash": "d600233591ea49e4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ersatz-eye",
+          "name": "Ersatz Eye",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8064,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:02+00:00"
+  },
+  "hat-of-vermin-xge": {
+    "label": "Hat of Vermin (XGE)",
+    "hash": "a1d9c9e1ab2372fb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hat-of-vermin",
+          "name": "Hat of Vermin",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8215,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:04+00:00"
+  },
+  "hat-of-wizardry-xge": {
+    "label": "Hat of Wizardry (XGE)",
+    "hash": "e75c17b43514bbd7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hat-of-wizardry",
+          "name": "Hat of Wizardry",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8602,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:07+00:00"
+  },
+  "hewards-handy-spice-pouch-xge": {
+    "label": "Heward's Handy Spice Pouch (XGE)",
+    "hash": "db27ab670fa72013",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "heward-s-handy-spice-pouch",
+          "name": "Heward's Handy Spice Pouch",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8164,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:12+00:00"
+  },
+  "horn-of-silent-alarm-xge": {
+    "label": "Horn of Silent Alarm (XGE)",
+    "hash": "d6ca2268aa3c6a81",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "horn-of-silent-alarm",
+          "name": "Horn of Silent Alarm",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "600 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8132,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:14+00:00"
+  },
+  "instrument-of-illusions-xge": {
+    "label": "Instrument of Illusions (XGE)",
+    "hash": "1fc047566db01ce9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "instrument-of-illusions",
+          "name": "Instrument of Illusions",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "5-foot-radius sphere (15 feet if you're a bard)"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8409,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:17+00:00"
+  },
+  "instrument-of-scribing-xge": {
+    "label": "Instrument of Scribing (XGE)",
+    "hash": "a01e2e76ada7fcc2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "instrument-of-scribing",
+          "name": "Instrument of Scribing",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8212,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:21+00:00"
+  },
+  "lock-of-trickery-xge": {
+    "label": "Lock of Trickery (XGE)",
+    "hash": "3d58d324a2d5d93b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lock-of-trickery",
+          "name": "Lock of Trickery",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8024,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:23+00:00"
+  },
+  "mystery-key-xge": {
+    "label": "Mystery Key (XGE)",
+    "hash": "12b9a88fc1a4cd8c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mystery-key",
+          "name": "Mystery Key",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8346,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:25+00:00"
+  },
+  "orb-of-direction-xge": {
+    "label": "Orb of Direction (XGE)",
+    "hash": "ccf3f721ac3191e3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orb-of-direction",
+          "name": "Orb of Direction",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8064,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:29+00:00"
+  },
+  "orb-of-time-xge": {
+    "label": "Orb of Time (XGE)",
+    "hash": "2a3da8b31b940e33",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orb-of-time",
+          "name": "Orb of Time",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8070,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:32+00:00"
+  },
+  "perfume-of-bewitching-xge": {
+    "label": "Perfume of Bewitching (XGE)",
+    "hash": "b4915405a52d71e8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "perfume-of-bewitching",
+          "name": "Perfume of Bewitching",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8419,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:34+00:00"
+  },
+  "pipe-of-smoke-monsters-xge": {
+    "label": "Pipe of Smoke Monsters (XGE)",
+    "hash": "c15a46085fffa527",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pipe-of-smoke-monsters",
+          "name": "Pipe of Smoke Monsters",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8108,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:38+00:00"
+  },
+  "pole-of-angling-xge": {
+    "label": "Pole of Angling (XGE)",
+    "hash": "68c54d42500eb0a5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pole-of-angling",
+          "name": "Pole of Angling",
+          "level": 1,
+          "category": "traits",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8202,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:41+00:00"
+  },
+  "pole-of-collapsing-xge": {
+    "label": "Pole of Collapsing (XGE)",
+    "hash": "02da8e5c01fb9a64",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pole-of-collapsing",
+          "name": "Pole of Collapsing",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8187,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:44+00:00"
+  },
+  "pot-of-awakening-xge": {
+    "label": "Pot of Awakening (XGE)",
+    "hash": "9d5098ce81f88703",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pot-of-awakening",
+          "name": "Pot of Awakening",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8346,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:47+00:00"
+  },
+  "rope-of-mending-xge": {
+    "label": "Rope of Mending (XGE)",
+    "hash": "053435c004f43db8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "rope-of-mending",
+          "name": "Rope of Mending",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8095,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:51+00:00"
+  },
+  "ruby-of-the-war-mage-xge": {
+    "label": "Ruby of the War Mage (XGE)",
+    "hash": "24ccfe8988dc481b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ruby-of-the-war-mage",
+          "name": "Ruby of the War Mage",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8381,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:53:53+00:00"
+  },
+  "shield-of-expression-xge": {
+    "label": "Shield of Expression (XGE)",
+    "hash": "2c2f7eee4031dddf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "shield-of-expression",
+          "name": "Shield of Expression",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8129,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:00+00:00"
+  },
+  "staff-of-adornment-xge": {
+    "label": "Staff of Adornment (XGE)",
+    "hash": "60ab07564c39dc7f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "staff-of-adornment",
+          "name": "Staff of Adornment",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8237,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:02+00:00"
+  },
+  "staff-of-birdcalls-xge": {
+    "label": "Staff of Birdcalls (XGE)",
+    "hash": "77690fc4960875cd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "staff-of-birdcalls",
+          "name": "Staff of Birdcalls",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8232,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:05+00:00"
+  },
+  "staff-of-flowers-xge": {
+    "label": "Staff of Flowers (XGE)",
+    "hash": "e18d33fbee360bc1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "staff-of-flowers",
+          "name": "Staff of Flowers",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8216,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:08+00:00"
+  },
+  "talking-doll-xge": {
+    "label": "Talking Doll (XGE)",
+    "hash": "8816b978e92acd92",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "talking-doll",
+          "name": "Talking Doll",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8163,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:10+00:00"
+  },
+  "tankard-of-sobriety-xge": {
+    "label": "Tankard of Sobriety (XGE)",
+    "hash": "d4b9549ed8df3873",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "tankard-of-sobriety",
+          "name": "Tankard of Sobriety",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8042,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:13+00:00"
+  },
+  "unbreakable-arrow-xge": {
+    "label": "Unbreakable Arrow (XGE)",
+    "hash": "80608a92f6c976ed",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "unbreakable-arrow",
+          "name": "Unbreakable Arrow",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8101,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:15+00:00"
+  },
+  "veterans-cane-xge": {
+    "label": "Veteran's Cane (XGE)",
+    "hash": "4738126ebe1fa786",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "veteran-s-cane",
+          "name": "Veteran's Cane",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8121,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:18+00:00"
+  },
+  "wand-of-conducting-xge": {
+    "label": "Wand of Conducting (XGE)",
+    "hash": "230893526b5a095f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wand-of-conducting",
+          "name": "Wand of Conducting",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8220,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:21+00:00"
+  },
+  "wand-of-pyrotechnics-xge": {
+    "label": "Wand of Pyrotechnics (XGE)",
+    "hash": "0a4625c098a09c34",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wand-of-pyrotechnics",
+          "name": "Wand of Pyrotechnics",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8232,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:24+00:00"
+  },
+  "wand-of-scowls-xge": {
+    "label": "Wand of Scowls (XGE)",
+    "hash": "f155f5c7e46d058e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wand-of-scowls",
+          "name": "Wand of Scowls",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "cha",
+              "dc": 10,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8225,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:27+00:00"
+  },
+  "wand-of-smiles-xge": {
+    "label": "Wand of Smiles (XGE)",
+    "hash": "5f2c95add179a812",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wand-of-smiles",
+          "name": "Wand of Smiles",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "cha",
+              "dc": 10,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8208,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:29+00:00"
+  },
+  "adamantine-ammunition-xge": {
+    "label": "Adamantine Ammunition (XGE)",
+    "hash": "9988bdc34cdf4864",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "adamantine-ammunition",
+          "name": "Adamantine Ammunition",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8014,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:35:02+00:00"
+  },
+  "adamantine-weapon-xge": {
+    "label": "Adamantine Weapon (XGE)",
+    "hash": "911b93a95743bdc2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "adamantine-weapon",
+          "name": "Adamantine Weapon",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8025,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:35:04+00:00"
+  },
+  "armor-of-gleaming-xge": {
+    "label": "Armor of Gleaming (XGE)",
+    "hash": "05d9c4caf57e70ad",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "armor-of-gleaming",
+          "name": "Armor of Gleaming",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8081,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:35:07+00:00"
+  },
+  "cast-off-armor-xge": {
+    "label": "Cast-Off Armor (XGE)",
+    "hash": "10945cb2c6a94059",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "cast-off-armor",
+          "name": "Cast-Off Armor",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8097,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:35:09+00:00"
+  },
+  "moon-touched-sword-xge": {
+    "label": "Moon-Touched Sword (XGE)",
+    "hash": "dd9d551b6276dfa9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7960,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:35:12+00:00"
+  },
+  "smoldering-armor-xge": {
+    "label": "Smoldering Armor (XGE)",
+    "hash": "ce05d2c615846fd7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7956,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:35:13+00:00"
+  },
+  "walloping-ammunition-xge": {
+    "label": "Walloping Ammunition (XGE)",
+    "hash": "2e210091668bee19",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "walloping-ammunition",
+          "name": "Walloping Ammunition",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "ranged"
+            },
+            "save": {
+              "ability": "str",
+              "dc": 10,
+              "on_success": "none",
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8294,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:35:15+00:00"
+  }
+}

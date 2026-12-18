@@ -1,0 +1,147 @@
+{
+  "chip-of-creation-aitfr-avt": {
+    "label": "Chip of Creation (AitFR-AVT)",
+    "hash": "410664e7a316610f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "linked-room",
+          "name": "Linked Room",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "demiplane",
+          "name": "Demiplane",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "destroying-a-chip",
+          "name": "Destroying a Chip",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8546,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:11:56+00:00"
+  },
+  "keystone-of-creation-aitfr-avt": {
+    "label": "Keystone of Creation (AitFR-AVT)",
+    "hash": "4188cd6cdc349ce8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "extradimensional-places",
+          "name": "Extradimensional Places",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "raising-structures",
+          "name": "Raising Structures",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "connected-spaces",
+          "name": "Connected Spaces",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "destroying-a-keystone",
+          "name": "Destroying a Keystone",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "construction-details",
+          "name": "Construction Details",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "demiplane-design",
+          "name": "Demiplane Design",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "physical-structure-design",
+          "name": "Physical Structure Design",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "manifestations",
+          "name": "Manifestations",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10501,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:11:59+00:00"
+  },
+  "stone-of-creation-aitfr-avt": {
+    "label": "Stone of Creation (AitFR-AVT)",
+    "hash": "d7e83802a966e3b9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "stone-smithing",
+          "name": "Stone Smithing",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "cut-into-pieces",
+          "name": "Cut into Pieces",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "raze-or-reshape-creations",
+          "name": "Raze or Reshape Creations",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "1 mile"
+          }
+        },
+        {
+          "id": "destroying-the-stone",
+          "name": "Destroying the Stone",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "tools": [
+          "masons_tools"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 9913,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:12:10+00:00"
+  }
+}

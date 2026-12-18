@@ -1,0 +1,136 @@
+{
+  "dragonguard-lmop": {
+    "label": "Dragonguard (LMoP)",
+    "hash": "790af2b4d2f4278d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dragonguard",
+          "name": "Dragonguard",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8061,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:22:13+00:00"
+  },
+  "hew-lmop": {
+    "label": "Hew (LMoP)",
+    "hash": "50c7833ead43fb82",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hew",
+          "name": "Hew",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8179,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:22:15+00:00"
+  },
+  "lightbringer-lmop": {
+    "label": "Lightbringer (LMoP)",
+    "hash": "a289fa9537f131cd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lightbringer",
+          "name": "Lightbringer",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "radiant",
+                  "condition": "against undead"
+                }
+              ]
+            }
+          },
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8378,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:22:18+00:00"
+  },
+  "spider-staff-lmop": {
+    "label": "Spider Staff (LMoP)",
+    "hash": "d3dbf077ff1e0b30",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spider-staff",
+          "name": "Spider Staff",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "poison"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8328,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:22:22+00:00"
+  },
+  "staff-of-defense-lmop": {
+    "label": "Staff of Defense (LMoP)",
+    "hash": "59c561beb05b7674",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "staff-of-defense",
+          "name": "Staff of Defense",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8492,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:22:25+00:00"
+  }
+}

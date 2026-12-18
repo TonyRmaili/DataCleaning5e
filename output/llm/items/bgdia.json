@@ -1,0 +1,521 @@
+{
+  "battle-standard-of-infernal-power-bgdia": {
+    "label": "Battle Standard of Infernal Power (BGDIA)",
+    "hash": "22168cbdab7f018f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "battle-standard-of-infernal-power",
+          "name": "Battle Standard of Infernal Power",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8143,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:59:26+00:00"
+  },
+  "blade-of-avernus-bgdia": {
+    "label": "Blade of Avernus (BGDIA)",
+    "hash": "7acd8da0e78b5891",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "blade-of-avernus",
+          "name": "Blade of Avernus",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "6d8",
+                  "type": "slashing",
+                  "condition": "instead if the creature is immune to the effect"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "ruler-of-avernus",
+          "name": "Ruler of Avernus",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft.",
+            "save": {
+              "ability": "cha",
+              "dc": 22,
+              "on_success": "none",
+              "conditions": [
+                "charmed"
+              ]
+            }
+          }
+        },
+        {
+          "id": "infernal-recall",
+          "name": "Infernal Recall",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9250,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:59:29+00:00"
+  },
+  "candle-mace-bgdia": {
+    "label": "Candle Mace (BGDIA)",
+    "hash": "1ebaceff11b8957c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "candle-mace",
+          "name": "Candle Mace",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8254,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:59:38+00:00"
+  },
+  "fane-eater-bgdia": {
+    "label": "Fane-Eater (BGDIA)",
+    "hash": "77dd9f6c574341b4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "fane-eater",
+          "name": "Fane-Eater",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "necrotic",
+                  "condition": "if you roll a 20 on the attack roll"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8426,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:59:42+00:00"
+  },
+  "gauntlets-of-flaming-fury-bgdia": {
+    "label": "Gauntlets of Flaming Fury (BGDIA)",
+    "hash": "69324283359d39af",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "gauntlets-of-flaming-fury",
+          "name": "Gauntlets of Flaming Fury",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "uses_charge": true
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8502,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:59:47+00:00"
+  },
+  "helm-of-devil-command-bgdia": {
+    "label": "Helm of Devil Command (BGDIA)",
+    "hash": "08f2e0e26116838a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "helm-of-devil-command",
+          "name": "Helm of Devil Command",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9124,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:59:52+00:00"
+  },
+  "infernal-puzzle-box-bgdia": {
+    "label": "Infernal Puzzle Box (BGDIA)",
+    "hash": "d69cc5880719cd93",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "infernal-puzzle-box",
+          "name": "Infernal Puzzle Box",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": 18,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "12d6",
+                  "type": "psychic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9239,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:00:00+00:00"
+  },
+  "matalotok-bgdia": {
+    "label": "Matalotok (BGDIA)",
+    "hash": "07afc20843524537",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "matalotok",
+          "name": "Matalotok",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "area": "30-foot-radius sphere",
+            "damage": [
+              {
+                "dice": "3d6",
+                "type": "cold"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8533,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:00:09+00:00"
+  },
+  "obsidian-flint-dragon-plate-bgdia": {
+    "label": "Obsidian Flint Dragon Plate (BGDIA)",
+    "hash": "798691d575103b13",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "obsidian-flint-dragon-plate",
+          "name": "Obsidian Flint Dragon Plate",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8039,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:00:15+00:00"
+  },
+  "shatterstick-bgdia": {
+    "label": "Shatterstick (BGDIA)",
+    "hash": "4ef57d8373dac644",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "shatterstick",
+          "name": "Shatterstick",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot radius centered on itself",
+            "damage": [
+              {
+                "dice": "10d6",
+                "type": "bludgeoning",
+                "condition": "structures within 20 feet of it"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8524,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:00:18+00:00"
+  },
+  "shield-of-the-hidden-lord-bgdia": {
+    "label": "Shield of the Hidden Lord (BGDIA)",
+    "hash": "69dcd53e4d285a4b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "20-foot radius",
+            "save": {
+              "ability": "wis",
+              "dc": 18,
+              "on_success": "none",
+              "conditions": [
+                "frightened"
+              ]
+            }
+          }
+        },
+        {
+          "id": "freeing-gargauth",
+          "name": "Freeing Gargauth",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10216,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:00:24+00:00"
+  },
+  "soul-coin-bgdia": {
+    "label": "Soul Coin (BGDIA)",
+    "hash": "fd1a033429953e3e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "carrying-soul-coins",
+          "name": "Carrying Soul Coins",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "drain-life",
+          "name": "Drain Life",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "temp_hp": "1d10"
+          }
+        },
+        {
+          "id": "query",
+          "name": "Query",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9195,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:00:38+00:00"
+  },
+  "sword-of-zariel-bgdia": {
+    "label": "Sword of Zariel (BGDIA)",
+    "hash": "2f95118095a53772",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "attunement",
+          "name": "Attunement",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "feathered-wings",
+          "name": "Feathered Wings",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "truesight",
+          "name": "Truesight",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "new-personality",
+          "name": "New Personality",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "holy-light",
+          "name": "Holy Light",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "searing-radiance",
+          "name": "Searing Radiance",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "radiant",
+                  "condition": "if you're not wielding the weapon with two hands"
+                },
+                {
+                  "dice": "3d10",
+                  "type": "radiant",
+                  "condition": "if you're wielding the weapon with two hands"
+                }
+              ]
+            },
+            "save": {
+              "ability": "con",
+              "dc": 17,
+              "on_success": "none",
+              "conditions": [
+                "blinded"
+              ]
+            }
+          }
+        },
+        {
+          "id": "truth-seer",
+          "name": "Truth Seer",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "celestial"
+        ],
+        "senses": {
+          "truesight": 60
+        },
+        "speed": {
+          "fly": 90
+        },
+        "defenses": {
+          "resist": [
+            "necrotic",
+            "radiant"
+          ]
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 11495,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:00:49+00:00"
+  },
+  "hellfire-weapon-bgdia": {
+    "label": "Hellfire Weapon (BGDIA)",
+    "hash": "98477e67156d1be6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hellfire-weapon",
+          "name": "Hellfire Weapon",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8174,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:27:55+00:00"
+  }
+}

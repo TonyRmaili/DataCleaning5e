@@ -1,0 +1,1126 @@
+{
+  "aerenal-trinket-erlw": {
+    "label": "Aerenal Trinket (ERLW)",
+    "hash": "ae7cdd04c9c7cc41",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8066,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:07:12+00:00"
+  },
+  "arcane-propulsion-arm-erlw": {
+    "label": "Arcane Propulsion Arm (ERLW)",
+    "hash": "085dd93c1f430dfe",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "arcane-propulsion-arm",
+          "name": "Arcane Propulsion Arm",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8554,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:07:13+00:00"
+  },
+  "argonnessen-trinket-erlw": {
+    "label": "Argonnessen Trinket (ERLW)",
+    "hash": "3037feea1a4ef012",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8074,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:07:18+00:00"
+  },
+  "belashyrras-beholder-crown-erlw": {
+    "label": "Belashyrra's Beholder Crown (ERLW)",
+    "hash": "6be520fc7b522eea",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "symbiotic-nature",
+          "name": "Symbiotic Nature",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 120
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 8434,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:07:19+00:00"
+  },
+  "cleansing-stone-erlw": {
+    "label": "Cleansing Stone (ERLW)",
+    "hash": "9de6e1e205c2dce1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "cleansing-stone",
+          "name": "Cleansing Stone",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8106,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:07:22+00:00"
+  },
+  "common-glamerweave-erlw": {
+    "label": "Common Glamerweave (ERLW)",
+    "hash": "00ac08e74aa1057f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "common-glamerweave",
+          "name": "Common Glamerweave",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8135,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:07:24+00:00"
+  },
+  "docent-erlw": {
+    "label": "Docent (ERLW)",
+    "hash": "785523b64eec7860",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "life-support",
+          "name": "Life Support",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 18520,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:07:26+00:00"
+  },
+  "dragons-blood-erlw": {
+    "label": "Dragon's Blood (ERLW)",
+    "hash": "bcc0e876f4e968c3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8074,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:07:40+00:00"
+  },
+  "dreamlily-erlw": {
+    "label": "Dreamlily (ERLW)",
+    "hash": "080c9d7b49d1fc20",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dreamlily",
+          "name": "Dreamlily",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8298,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:07:42+00:00"
+  },
+  "dyrrns-tentacle-whip-erlw": {
+    "label": "Dyrrn's Tentacle Whip (ERLW)",
+    "hash": "e81c3c12ce61191b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dyrrn-s-tentacle-whip",
+          "name": "Dyrrn's Tentacle Whip",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "psychic"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "symbiotic-nature",
+          "name": "Symbiotic Nature",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9367,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:07:45+00:00"
+  },
+  "earworm-erlw": {
+    "label": "Earworm (ERLW)",
+    "hash": "1c6c427d74f7bfdd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spells",
+          "name": "Spells",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "symbiotic-nature",
+          "name": "Symbiotic Nature",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "deep_speech"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 8422,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:07:54+00:00"
+  },
+  "everbright-lantern-erlw": {
+    "label": "Everbright Lantern (ERLW)",
+    "hash": "74cf0f365a54407a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7999,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:07:57+00:00"
+  },
+  "feather-token-erlw": {
+    "label": "Feather Token (ERLW)",
+    "hash": "017fc698b44199d8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "feather-token",
+          "name": "Feather Token",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8084,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:07:59+00:00"
+  },
+  "finders-goggles-erlw": {
+    "label": "Finder's Goggles (ERLW)",
+    "hash": "06bb53ce740bcae0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "finder-s-goggles",
+          "name": "Finder's Goggles",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "modifiers": [
+            {
+              "target": "check.insight",
+              "add": "1d4"
+            }
+          ]
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8560,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:01+00:00"
+  },
+  "frostfell-and-everice-trinket-erlw": {
+    "label": "Frostfell and Everice Trinket (ERLW)",
+    "hash": "da3379e28db6bdcc",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8080,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:05+00:00"
+  },
+  "keycharm-erlw": {
+    "label": "Keycharm (ERLW)",
+    "hash": "d3df0ef443a31f9a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "keycharm",
+          "name": "Keycharm",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8278,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:07+00:00"
+  },
+  "khyber-trinket-erlw": {
+    "label": "Khyber Trinket (ERLW)",
+    "hash": "8eaa534fddbe2adb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8128,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:10+00:00"
+  },
+  "kyrzins-ooze-erlw": {
+    "label": "Kyrzin's Ooze (ERLW)",
+    "hash": "d2eb6a0cee0223e4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "amorphous",
+          "name": "Amorphous",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "acid-breath",
+          "name": "Acid Breath",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "30-foot line, 5 feet wide",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "8d8",
+                  "type": "acid"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "symbiotic-nature",
+          "name": "Symbiotic Nature",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8802,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:11+00:00"
+  },
+  "living-gloves-erlw": {
+    "label": "Living Gloves (ERLW)",
+    "hash": "dbeae30e0f6dd581",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "living-gloves",
+          "name": "Living Gloves",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "symbiotic-nature",
+          "name": "Symbiotic Nature",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8334,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:16+00:00"
+  },
+  "mournland-trinket-erlw": {
+    "label": "Mournland Trinket (ERLW)",
+    "hash": "3ae409c36f04d412",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8117,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:19+00:00"
+  },
+  "sarlona-trinket-erlw": {
+    "label": "Sarlona Trinket (ERLW)",
+    "hash": "33130a37c6fa5753",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8148,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:21+00:00"
+  },
+  "scribes-pen-erlw": {
+    "label": "Scribe's Pen (ERLW)",
+    "hash": "c3f092556fffb99c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "scribe-s-pen",
+          "name": "Scribe's Pen",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8191,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:22+00:00"
+  },
+  "shiftweave-erlw": {
+    "label": "Shiftweave (ERLW)",
+    "hash": "a204523ee8887235",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "shiftweave",
+          "name": "Shiftweave",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8281,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:25+00:00"
+  },
+  "speaking-stone-erlw": {
+    "label": "Speaking Stone (ERLW)",
+    "hash": "94faf10fb04c9435",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8111,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:28+00:00"
+  },
+  "spellshard-erlw": {
+    "label": "Spellshard (ERLW)",
+    "hash": "ebf1c1360779ad75",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spellshard",
+          "name": "Spellshard",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8409,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:30+00:00"
+  },
+  "uncommon-glamerweave-erlw": {
+    "label": "Uncommon Glamerweave (ERLW)",
+    "hash": "dec9d8f840d99fe1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "uncommon-glamerweave",
+          "name": "Uncommon Glamerweave",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "modifiers": [
+            {
+              "target": "check.performance",
+              "add": "1d4"
+            },
+            {
+              "target": "check.persuasion",
+              "add": "1d4"
+            }
+          ]
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8892,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:33+00:00"
+  },
+  "ventilating-lungs-erlw": {
+    "label": "Ventilating Lungs (ERLW)",
+    "hash": "cfef2c77e068e196",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ventilating-lungs",
+          "name": "Ventilating Lungs",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8996,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:40+00:00"
+  },
+  "wand-sheath-erlw": {
+    "label": "Wand Sheath (ERLW)",
+    "hash": "c5f4f278f949b469",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wand-sheath",
+          "name": "Wand Sheath",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 17650,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:47+00:00"
+  },
+  "wheel-of-wind-and-water-erlw": {
+    "label": "Wheel of Wind and Water (ERLW)",
+    "hash": "a3b41441c4578c34",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wheel-of-wind-and-water",
+          "name": "Wheel of Wind and Water",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8516,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:08:59+00:00"
+  },
+  "xendrik-trinket-erlw": {
+    "label": "Xen'drik Trinket (ERLW)",
+    "hash": "1184d0a4af3391d7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8080,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:09:04+00:00"
+  },
+  "double-bladed-scimitar-erlw": {
+    "label": "Double-Bladed Scimitar (ERLW)",
+    "hash": "48ac2165ebe060a0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "special",
+          "name": "Special",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d4",
+                  "type": "slashing"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8321,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:01+00:00"
+  },
+  "armblade-erlw": {
+    "label": "Armblade (ERLW)",
+    "hash": "1afe8c7203f81c06",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "armblade",
+          "name": "Armblade",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8186,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:13+00:00"
+  },
+  "imbued-wood-fernian-ash-erlw": {
+    "label": "Imbued Wood (Fernian Ash) (ERLW)",
+    "hash": "1217edd63a1b8af2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "imbued-wood-fernian-ash",
+          "name": "Imbued Wood (Fernian Ash)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8249,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:16+00:00"
+  },
+  "imbued-wood-irian-rosewood-erlw": {
+    "label": "Imbued Wood (Irian Rosewood) (ERLW)",
+    "hash": "dc230a13d4b48b67",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "imbued-wood-irian-rosewood",
+          "name": "Imbued Wood (Irian Rosewood)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8279,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:20+00:00"
+  },
+  "imbued-wood-kythrian-manchineel-erlw": {
+    "label": "Imbued Wood (Kythrian Manchineel) (ERLW)",
+    "hash": "ee4651678c879b69",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "imbued-wood-kythrian-manchineel",
+          "name": "Imbued Wood (Kythrian Manchineel)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8282,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:23+00:00"
+  },
+  "imbued-wood-lamannian-oak-erlw": {
+    "label": "Imbued Wood (Lamannian Oak) (ERLW)",
+    "hash": "e896430078564712",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "imbued-wood-lamannian-oak",
+          "name": "Imbued Wood (Lamannian Oak)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8203,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:26+00:00"
+  },
+  "imbued-wood-mabaran-ebony-erlw": {
+    "label": "Imbued Wood (Mabaran Ebony) (ERLW)",
+    "hash": "dfa75bd94d38d40c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "imbued-wood-mabaran-ebony",
+          "name": "Imbued Wood (Mabaran Ebony)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8308,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:29+00:00"
+  },
+  "imbued-wood-risian-pine-erlw": {
+    "label": "Imbued Wood (Risian Pine) (ERLW)",
+    "hash": "ca8b1e34b282d974",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "imbued-wood-risian-pine",
+          "name": "Imbued Wood (Risian Pine)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8169,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:33+00:00"
+  },
+  "imbued-wood-shavarran-birch-erlw": {
+    "label": "Imbued Wood (Shavarran Birch) (ERLW)",
+    "hash": "935ff466c10e04a5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8232,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:35+00:00"
+  },
+  "imbued-wood-xorian-wenge-erlw": {
+    "label": "Imbued Wood (Xorian Wenge) (ERLW)",
+    "hash": "111040c265ebc837",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "imbued-wood-xorian-wenge",
+          "name": "Imbued Wood (Xorian Wenge)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8271,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:38+00:00"
+  },
+  "living-armor-erlw": {
+    "label": "Living Armor (ERLW)",
+    "hash": "1a68385870ab144c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "symbiotic-nature",
+          "name": "Symbiotic Nature",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "living-armor",
+          "name": "Living Armor",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8512,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:42+00:00"
+  },
+  "orb-of-shielding-fernian-basalt-erlw": {
+    "label": "Orb of Shielding (Fernian Basalt) (ERLW)",
+    "hash": "f7ebaa58f694056d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orb-of-shielding-fernian-basalt",
+          "name": "Orb of Shielding (Fernian Basalt)",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8168,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:47+00:00"
+  },
+  "orb-of-shielding-irian-quartz-erlw": {
+    "label": "Orb of Shielding (Irian Quartz) (ERLW)",
+    "hash": "7cb5ff9743785f29",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orb-of-shielding-irian-quartz",
+          "name": "Orb of Shielding (Irian Quartz)",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8398,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:50+00:00"
+  },
+  "orb-of-shielding-kythrian-skarn-erlw": {
+    "label": "Orb of Shielding (Kythrian Skarn) (ERLW)",
+    "hash": "f24f8033d59b9646",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orb-of-shielding-kythrian-skarn",
+          "name": "Orb of Shielding (Kythrian Skarn)",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8236,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:54+00:00"
+  },
+  "orb-of-shielding-lamannian-flint-erlw": {
+    "label": "Orb of Shielding (Lamannian Flint) (ERLW)",
+    "hash": "1a01868739cb337e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orb-of-shielding-lamannian-flint",
+          "name": "Orb of Shielding (Lamannian Flint)",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8172,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:57+00:00"
+  },
+  "orb-of-shielding-mabaran-obsidian-erlw": {
+    "label": "Orb of Shielding (Mabaran Obsidian) (ERLW)",
+    "hash": "4596bf06ad76723b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orb-of-shielding-mabaran-obsidian",
+          "name": "Orb of Shielding (Mabaran Obsidian)",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8174,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:32:00+00:00"
+  },
+  "orb-of-shielding-risian-shale-erlw": {
+    "label": "Orb of Shielding (Risian Shale) (ERLW)",
+    "hash": "c2048dfcda45e2e0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orb-of-shielding-risian-shale",
+          "name": "Orb of Shielding (Risian Shale)",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8238,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:32:03+00:00"
+  },
+  "orb-of-shielding-shavarran-chert-erlw": {
+    "label": "Orb of Shielding (Shavarran Chert) (ERLW)",
+    "hash": "5642f5777aa89c1f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orb-of-shielding-shavarran-chert",
+          "name": "Orb of Shielding (Shavarran Chert)",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8173,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:32:06+00:00"
+  },
+  "orb-of-shielding-xorian-marble-erlw": {
+    "label": "Orb of Shielding (Xorian Marble) (ERLW)",
+    "hash": "804e64db7fbf8f6b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orb-of-shielding-xorian-marble",
+          "name": "Orb of Shielding (Xorian Marble)",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8139,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:32:08+00:00"
+  }
+}

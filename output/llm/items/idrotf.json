@@ -1,0 +1,693 @@
+{
+  "abracadabrus-idrotf": {
+    "label": "Abracadabrus (IDRotF)",
+    "hash": "ba4d9140c136f3c9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "abracadabrus",
+          "name": "Abracadabrus",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "Touch"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8371,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:02+00:00"
+  },
+  "axe-beak-idrotf": {
+    "label": "Axe Beak (IDRotF)",
+    "hash": "39f110af3f02b3ab",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8309,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:05+00:00"
+  },
+  "cauldron-of-plenty-idrotf": {
+    "label": "Cauldron of Plenty (IDRotF)",
+    "hash": "9b6d461f44a19e46",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "cauldron-of-plenty",
+          "name": "Cauldron of Plenty",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8382,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:09+00:00"
+  },
+  "clothing-cold-weather-idrotf": {
+    "label": "Clothing, cold weather (IDRotF)",
+    "hash": "14188110e5c014f5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "clothing-cold-weather",
+          "name": "Clothing, cold weather",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8041,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:12+00:00"
+  },
+  "crampons-idrotf": {
+    "label": "Crampons (IDRotF)",
+    "hash": "aea0d39daadbf7cb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "crampons",
+          "name": "Crampons",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8012,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:14+00:00"
+  },
+  "dogsled-idrotf": {
+    "label": "Dogsled (IDRotF)",
+    "hash": "0de71439f7b2ce91",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7970,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:16+00:00"
+  },
+  "hook-of-fishers-delight-idrotf": {
+    "label": "Hook of Fisher's Delight (IDRotF)",
+    "hash": "e35ce1299a5ba43f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hook-of-fisher-s-delight",
+          "name": "Hook of Fisher's Delight",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9377,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:17+00:00"
+  },
+  "icewind-dale-trinket-idrotf": {
+    "label": "Icewind Dale Trinket (IDRotF)",
+    "hash": "7cbb46f5992cc9ab",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8425,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:26+00:00"
+  },
+  "iron-ball-idrotf": {
+    "label": "Iron Ball (IDRotF)",
+    "hash": "4d4bd0ad6d639959",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7936,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:28+00:00"
+  },
+  "lantern-of-tracking-aberrations-idrotf": {
+    "label": "Lantern of Tracking (Aberrations) (IDRotF)",
+    "hash": "2184d99a4770f3dd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lantern-of-tracking-aberrations",
+          "name": "Lantern of Tracking (Aberrations)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8093,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:29+00:00"
+  },
+  "lantern-of-tracking-celestials-idrotf": {
+    "label": "Lantern of Tracking (Celestials) (IDRotF)",
+    "hash": "8622655bf463c202",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lantern-of-tracking-celestials",
+          "name": "Lantern of Tracking (Celestials)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8094,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:31+00:00"
+  },
+  "lantern-of-tracking-constructs-idrotf": {
+    "label": "Lantern of Tracking (Constructs) (IDRotF)",
+    "hash": "828816871221ca38",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lantern-of-tracking-constructs",
+          "name": "Lantern of Tracking (Constructs)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8103,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:33+00:00"
+  },
+  "lantern-of-tracking-dragons-idrotf": {
+    "label": "Lantern of Tracking (Dragons) (IDRotF)",
+    "hash": "846313bc8c92fc46",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lantern-of-tracking-dragons",
+          "name": "Lantern of Tracking (Dragons)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8131,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:36+00:00"
+  },
+  "lantern-of-tracking-elementals-idrotf": {
+    "label": "Lantern of Tracking (Elementals) (IDRotF)",
+    "hash": "8e198207a72ff61d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lantern-of-tracking-elementals",
+          "name": "Lantern of Tracking (Elementals)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8177,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:38+00:00"
+  },
+  "lantern-of-tracking-fey-idrotf": {
+    "label": "Lantern of Tracking (Fey) (IDRotF)",
+    "hash": "07cce7d244c76259",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lantern-of-tracking-fey",
+          "name": "Lantern of Tracking (Fey)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8083,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:41+00:00"
+  },
+  "lantern-of-tracking-fiends-idrotf": {
+    "label": "Lantern of Tracking (Fiends) (IDRotF)",
+    "hash": "9cb0d23ef1f5c0ab",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lantern-of-tracking-fiends",
+          "name": "Lantern of Tracking (Fiends)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8094,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:43+00:00"
+  },
+  "lantern-of-tracking-giants-idrotf": {
+    "label": "Lantern of Tracking (Giants) (IDRotF)",
+    "hash": "793f448a61af99ed",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lantern-of-tracking-giants",
+          "name": "Lantern of Tracking (Giants)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8123,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:46+00:00"
+  },
+  "lantern-of-tracking-monstrosities-idrotf": {
+    "label": "Lantern of Tracking (Monstrosities) (IDRotF)",
+    "hash": "d287931a8989af9b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lantern-of-tracking-monstrosities",
+          "name": "Lantern of Tracking (Monstrosities)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8121,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:50+00:00"
+  },
+  "lantern-of-tracking-undead-idrotf": {
+    "label": "Lantern of Tracking (Undead) (IDRotF)",
+    "hash": "bbdc522a5c473215",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lantern-of-tracking-undead",
+          "name": "Lantern of Tracking (Undead)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8094,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:52+00:00"
+  },
+  "orc-stone-idrotf": {
+    "label": "Orc Stone (IDRotF)",
+    "hash": "ed61b58b1d18c6ce",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orc-stone",
+          "name": "Orc Stone",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 feet"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8260,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:54+00:00"
+  },
+  "professor-skant-idrotf": {
+    "label": "Professor Skant (IDRotF)",
+    "hash": "2e4686bc24b634a9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "professor-skant",
+          "name": "Professor Skant",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "common",
+          "draconic",
+          "elvish",
+          "loross"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 8547,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:16:57+00:00"
+  },
+  "psi-crystal-idrotf": {
+    "label": "Psi Crystal (IDRotF)",
+    "hash": "3c8e8e27a1d6400c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "psi-crystal",
+          "name": "Psi Crystal",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8371,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:17:00+00:00"
+  },
+  "scroll-of-tarrasque-summoning-idrotf": {
+    "label": "Scroll of Tarrasque Summoning (IDRotF)",
+    "hash": "0ca71c649bc47314",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "scroll-of-tarrasque-summoning",
+          "name": "Scroll of Tarrasque Summoning",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "1 mile"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8112,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:17:04+00:00"
+  },
+  "scroll-of-the-comet-idrotf": {
+    "label": "Scroll of the Comet (IDRotF)",
+    "hash": "9367ca433b1b8918",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "scroll-of-the-comet",
+          "name": "Scroll of the Comet",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "1 mile",
+            "area": "500-foot radius",
+            "save": {
+              "ability": "dex",
+              "dc": 20,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "30d10",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8281,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:17:06+00:00"
+  },
+  "shield-guardian-amulet-idrotf": {
+    "label": "Shield Guardian Amulet (IDRotF)",
+    "hash": "4122cf69ad819c06",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "shield-guardian-amulet",
+          "name": "Shield Guardian Amulet",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "10 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8965,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:17:08+00:00"
+  },
+  "sled-dog-idrotf": {
+    "label": "Sled Dog (IDRotF)",
+    "hash": "17d33ef124a6ecf0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sled-dog",
+          "name": "Sled Dog",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8101,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:17:15+00:00"
+  },
+  "snowshoes-idrotf": {
+    "label": "Snowshoes (IDRotF)",
+    "hash": "6b678f36eb57df6f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7974,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:17:17+00:00"
+  },
+  "the-codicil-of-white-idrotf": {
+    "label": "The Codicil of White (IDRotF)",
+    "hash": "e2f79de2f03a3e6d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8239,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:17:19+00:00"
+  },
+  "the-incantations-of-iriolarthas-idrotf": {
+    "label": "The Incantations of Iriolarthas (IDRotF)",
+    "hash": "377cc293a6be437e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8333,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:17:21+00:00"
+  },
+  "thermal-cube-idrotf": {
+    "label": "Thermal Cube (IDRotF)",
+    "hash": "f59ef6d4eb7e6960",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "thermal-cube",
+          "name": "Thermal Cube",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8016,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:17:23+00:00"
+  },
+  "ythryn-mythallar-idrotf": {
+    "label": "Ythryn Mythallar (IDRotF)",
+    "hash": "999296f7b7132b7a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ythryn-mythallar",
+          "name": "Ythryn Mythallar",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "touching-the-mythallar",
+          "name": "Touching the Mythallar",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 22,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "20d10",
+                  "bonus": 70,
+                  "type": "radiant"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 21271,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:17:25+00:00"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "gate-warden-trinket-sato": {
+    "label": "Gate Warden Trinket (SatO)",
+    "hash": "edc1f631948cd14d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8392,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:30:43+00:00"
+  },
+  "mimir-sato": {
+    "label": "Mimir (SatO)",
+    "hash": "feb8453aa101fee1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mimir",
+          "name": "Mimir",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": true
+        },
+        {
+          "id": "esoteric-knowledge",
+          "name": "Esoteric Knowledge",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "planar-knowledge",
+          "name": "Planar Knowledge",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9247,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:30:47+00:00"
+  },
+  "planar-philosopher-trinket-sato": {
+    "label": "Planar Philosopher Trinket (SatO)",
+    "hash": "2c996d81e55e574a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8021,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:30:56+00:00"
+  },
+  "portal-compass-sato": {
+    "label": "Portal Compass (SatO)",
+    "hash": "d26a3234e368d759",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "portal-compass",
+          "name": "Portal Compass",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8075,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:30:58+00:00"
+  },
+  "sensory-stone-sato": {
+    "label": "Sensory Stone (SatO)",
+    "hash": "1b72abd5e8152b4c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sensory-stone",
+          "name": "Sensory Stone",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "touch"
+          }
+        },
+        {
+          "id": "record-sensation",
+          "name": "Record Sensation",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "range": "30 ft."
+          }
+        },
+        {
+          "id": "siphon-sensation",
+          "name": "Siphon Sensation",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8772,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:31:00+00:00"
+  }
+}

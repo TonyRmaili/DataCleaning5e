@@ -1,0 +1,966 @@
+{
+  "accounting-and-valuation-of-all-things-coa": {
+    "label": "Accounting and Valuation of All Things (CoA)",
+    "hash": "5e91e1e0e8ef07b1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "the-soul-trade",
+          "name": "The Soul Trade",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "range": "10 ft.",
+            "save": {
+              "ability": "wis",
+              "dc": 22,
+              "on_success": "none"
+            }
+          }
+        },
+        {
+          "id": "mammon-s-tax",
+          "name": "Mammon's Tax",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "negotiation-tactics",
+          "name": "Negotiation Tactics",
+          "level": 1,
+          "category": "actions",
+          "toggle": true,
+          "modifiers": [
+            {
+              "target": "check.persuasion",
+              "add": 5
+            }
+          ]
+        },
+        {
+          "id": "transcribed-spells",
+          "name": "Transcribed Spells",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 11101,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:22:22+00:00"
+  },
+  "amulet-of-appearance-coa": {
+    "label": "Amulet of Appearance (CoA)",
+    "hash": "ef890e6d6858ba54",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "amulet-of-appearance",
+          "name": "Amulet of Appearance",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8228,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:22:38+00:00"
+  },
+  "amulet-of-betrayal-coa": {
+    "label": "Amulet of Betrayal (CoA)",
+    "hash": "4eca0f395c8ea508",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "amulet-of-betrayal",
+          "name": "Amulet of Betrayal",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "60 feet"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8183,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:22:41+00:00"
+  },
+  "amulet-of-duplicity-coa": {
+    "label": "Amulet of Duplicity (CoA)",
+    "hash": "6b696e889cac4551",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "amulet-of-duplicity",
+          "name": "Amulet of Duplicity",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8631,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:22:44+00:00"
+  },
+  "amulet-of-the-inferno-coa": {
+    "label": "Amulet of the Inferno (CoA)",
+    "hash": "1abcfe68cd3279bc",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "infernal-fire",
+          "name": "Infernal Fire",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "raging-inferno",
+          "name": "Raging Inferno",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "everburning",
+          "name": "Everburning",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9306,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:22:49+00:00"
+  },
+  "bracers-of-asmodeus-coa": {
+    "label": "Bracers of Asmodeus (CoA)",
+    "hash": "cc41051cb39c689f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8289,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:22:56+00:00"
+  },
+  "canian-fork-coa": {
+    "label": "Canian Fork (CoA)",
+    "hash": "da1c8513435bb4ba",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "canian-fork",
+          "name": "Canian Fork",
+          "level": 1,
+          "category": "bonus_actions"
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8495,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:22:59+00:00"
+  },
+  "condensed-order-coa": {
+    "label": "Condensed Order (CoA)",
+    "hash": "8ef711296e139739",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "condensed-order",
+          "name": "Condensed Order",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8260,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:23:03+00:00"
+  },
+  "gauntlets-of-rage-coa": {
+    "label": "Gauntlets of Rage (CoA)",
+    "hash": "82ed11a0cdc5b618",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "gauntlets-of-rage",
+          "name": "Gauntlets of Rage",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "short"
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "defenses": {
+                "condition_immune": [
+                  "charmed",
+                  "frightened"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8955,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:23:06+00:00"
+  },
+  "infernal-amulet-coa": {
+    "label": "Infernal Amulet (CoA)",
+    "hash": "b06b010107de133b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8166,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:23:14+00:00"
+  },
+  "infernal-plate-armor-coa": {
+    "label": "Infernal Plate Armor (CoA)",
+    "hash": "41197be217073bab",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8459,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:23:16+00:00"
+  },
+  "knife-of-stolen-resistance-coa": {
+    "label": "Knife of Stolen Resistance (CoA)",
+    "hash": "8f146027b985ac95",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "knife-of-stolen-resistance",
+          "name": "Knife of Stolen Resistance",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8226,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:23:21+00:00"
+  },
+  "ranseur-of-torture-coa": {
+    "label": "Ranseur of Torture (CoA)",
+    "hash": "5f49b254afd34e78",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wounding",
+          "name": "Wounding",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "execution",
+          "name": "Execution",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d10",
+                  "type": "piercing",
+                  "condition": "if the creature is missing any Hit Points"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "staggered",
+          "name": "Staggered",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "interrupting",
+          "name": "Interrupting",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9203,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:23:24+00:00"
+  },
+  "ring-of-collecting-coa": {
+    "label": "Ring of Collecting (CoA)",
+    "hash": "5fffaa56346941ca",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ring-of-collecting",
+          "name": "Ring of Collecting",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8573,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:23:30+00:00"
+  },
+  "ring-of-the-copycat-coa": {
+    "label": "Ring of the Copycat (CoA)",
+    "hash": "71157af1317deda0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ring-of-the-copycat",
+          "name": "Ring of the Copycat",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8228,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:23:35+00:00"
+  },
+  "ring-of-treachery-coa": {
+    "label": "Ring of Treachery (CoA)",
+    "hash": "f34a12d5af577012",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ring-of-treachery",
+          "name": "Ring of Treachery",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8127,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:23:38+00:00"
+  },
+  "ruby-rod-of-asmodeus-coa": {
+    "label": "Ruby Rod of Asmodeus (CoA)",
+    "hash": "8a020835d9617fbb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ruby-rod-of-asmodeus",
+          "name": "Ruby Rod of Asmodeus",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d12",
+                  "type": "necrotic",
+                  "condition": "when you hit a good aligned creature"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "bow-to-the-king",
+          "name": "Bow to the King",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "150-foot-radius",
+            "save": {
+              "ability": "cha",
+              "dc": 21,
+              "on_success": "none"
+            }
+          }
+        },
+        {
+          "id": "acid-cold-and-lightning",
+          "name": "Acid, Cold, and Lightning",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "reactions",
+          "name": "Reactions",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10776,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:23:41+00:00"
+  },
+  "sages-mirror-coa": {
+    "label": "Sage's Mirror (CoA)",
+    "hash": "c2cb69ded877efb7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8043,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:23:55+00:00"
+  },
+  "scourge-of-shadow-coa": {
+    "label": "Scourge of Shadow (CoA)",
+    "hash": "bedf90b4c6e6c04a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "scourge-of-shadow",
+          "name": "Scourge of Shadow",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "4d4",
+                  "type": "necrotic",
+                  "condition": "when you hit a good aligned creature"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "keen",
+          "name": "Keen",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "fast-reflexes",
+          "name": "Fast Reflexes",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "initiative",
+              "add": "cha_mod + dex_mod"
+            }
+          ]
+        },
+        {
+          "id": "veil-of-shadow",
+          "name": "Veil of Shadow",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "destroying-the-scourge",
+          "name": "Destroying the Scourge",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10018,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:23:57+00:00"
+  },
+  "skull-of-selfish-knowledge-coa": {
+    "label": "Skull of Selfish Knowledge (CoA)",
+    "hash": "9958e9c8f09d3f67",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "skull-of-selfish-knowledge",
+          "name": "Skull of Selfish Knowledge",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8154,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:24:08+00:00"
+  },
+  "true-ice-shards-dagger-coa": {
+    "label": "True-Ice Shards (Dagger) (CoA)",
+    "hash": "e3434291048d203e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "true-ice-shards-dagger",
+          "name": "True-Ice Shards (Dagger)",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          },
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 22,
+              "on_success": "none"
+            }
+          }
+        },
+        {
+          "id": "sub-zero",
+          "name": "Sub-Zero",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "mental-command",
+          "name": "Mental Command",
+          "level": 1,
+          "category": "bonus_actions"
+        },
+        {
+          "id": "omniscient",
+          "name": "Omniscient",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10011,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:24:11+00:00"
+  },
+  "true-ice-shards-rapier-coa": {
+    "label": "True-Ice Shards (Rapier) (CoA)",
+    "hash": "88bc750b833bfdae",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sub-zero",
+          "name": "Sub-Zero",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          },
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 22,
+              "on_success": "none"
+            }
+          }
+        },
+        {
+          "id": "the-best-defense",
+          "name": "The Best Defense",
+          "level": 1,
+          "category": "reactions"
+        },
+        {
+          "id": "mental-command",
+          "name": "Mental Command",
+          "level": 1,
+          "category": "bonus_actions"
+        },
+        {
+          "id": "omniscient",
+          "name": "Omniscient",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 20598,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:24:21+00:00"
+  },
+  "vial-of-greed-coa": {
+    "label": "Vial of Greed (CoA)",
+    "hash": "18cc4014244b3fbf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "vial-of-greed",
+          "name": "Vial of Greed",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 17790,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:24:44+00:00"
+  },
+  "wrought-iron-tower-coa": {
+    "label": "Wrought-Iron Tower (CoA)",
+    "hash": "15ca06af0ef6a8ba",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wrought-iron-tower",
+          "name": "Wrought-Iron Tower",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "fire",
+                  "condition": "when you hit a good aligned creature"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "the-best-offense",
+          "name": "The Best Offense",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "bonus": 2,
+                  "type": "fire",
+                  "condition": "for each charge spent on the attack"
+                }
+              ]
+            }
+          },
+          "modifiers": [
+            {
+              "target": "ac",
+              "add": 2
+            },
+            {
+              "target": "save.str",
+              "add": 2
+            },
+            {
+              "target": "save.dex",
+              "add": 2
+            },
+            {
+              "target": "save.con",
+              "add": 2
+            },
+            {
+              "target": "save.int",
+              "add": 2
+            },
+            {
+              "target": "save.wis",
+              "add": 2
+            },
+            {
+              "target": "save.cha",
+              "add": 2
+            }
+          ]
+        },
+        {
+          "id": "slag",
+          "name": "Slag",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "destroying-the-staff",
+          "name": "Destroying the Staff",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 11331,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:24:56+00:00"
+  },
+  "demonbone-polearm-coa": {
+    "label": "Demonbone Polearm (CoA)",
+    "hash": "d2afe0bddd221333",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "demonbone-polearm",
+          "name": "Demonbone Polearm",
+          "level": 1,
+          "category": "reactions"
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8697,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:29:42+00:00"
+  },
+  "stygian-spear-coa": {
+    "label": "Stygian Spear (CoA)",
+    "hash": "07f68566e2d32895",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "stygian-spear",
+          "name": "Stygian Spear",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "poison",
+                  "condition": "If the attack hits"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9257,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:29:47+00:00"
+  },
+  "sword-of-retribution-coa": {
+    "label": "Sword of Retribution (CoA)",
+    "hash": "d37233a6d79cc13c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sword-of-retribution",
+          "name": "Sword of Retribution",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8831,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:29:55+00:00"
+  },
+  "weapon-of-agonizing-paralysis-coa": {
+    "label": "Weapon of Agonizing Paralysis (CoA)",
+    "hash": "2de7e79419230615",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "weapon-of-agonizing-paralysis",
+          "name": "Weapon of Agonizing Paralysis",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8290,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:30:02+00:00"
+  }
+}

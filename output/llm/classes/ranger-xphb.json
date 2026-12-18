@@ -1,0 +1,823 @@
+{
+  "ranger-xphb:favored-enemy": {
+    "label": "Ranger (XPHB) · Favored Enemy",
+    "hash": "e63df9c6f8d71969",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11216,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-19T11:37:38+00:00"
+  },
+  "ranger-xphb:deft-explorer": {
+    "label": "Ranger (XPHB) · Deft Explorer",
+    "hash": "1ec1e57edf2d4e59",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "expertise",
+          "name": "Expertise",
+          "level": 2,
+          "category": "traits",
+          "picks": [
+            {
+              "grant": "expertise",
+              "count": 1,
+              "from": [
+                "proficient_skills"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "languages",
+          "name": "Languages",
+          "level": 2,
+          "category": "traits",
+          "picks": [
+            {
+              "grant": "languages",
+              "count": 2,
+              "from": [
+                "all_languages"
+              ]
+            }
+          ]
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11320,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-19T11:37:40+00:00"
+  },
+  "ranger-xphb:extra-attack": {
+    "label": "Ranger (XPHB) · Extra Attack",
+    "hash": "6eaea533f2ef9759",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11135,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-19T11:37:44+00:00"
+  },
+  "ranger-xphb:roving": {
+    "label": "Ranger (XPHB) · Roving",
+    "hash": "c93d4ef9f2a7a4b9",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "roving",
+          "name": "Roving",
+          "level": 6,
+          "category": "traits",
+          "grants": {
+            "speed": {
+              "swim": "walk",
+              "climb": "walk"
+            }
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11494,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-19T11:37:47+00:00"
+  },
+  "ranger-xphb:expertise": {
+    "label": "Ranger (XPHB) · Expertise",
+    "hash": "da53f920edfb3c28",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "expertise",
+          "name": "Expertise",
+          "level": 9,
+          "category": "traits",
+          "picks": [
+            {
+              "grant": "expertise",
+              "count": 2,
+              "from": [
+                "proficient_skills"
+              ]
+            }
+          ]
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11180,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-19T11:37:53+00:00"
+  },
+  "ranger-xphb:tireless": {
+    "label": "Ranger (XPHB) · Tireless",
+    "hash": "7e969fb69ece4412",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "temporary-hit-points",
+          "name": "Temporary Hit Points",
+          "level": 10,
+          "category": "actions",
+          "uses": {
+            "max": "max(1, wis_mod)",
+            "reset": "long"
+          },
+          "action": {
+            "temp_hp": "max(1, 1d8 + wis_mod)"
+          }
+        },
+        {
+          "id": "decrease-exhaustion",
+          "name": "Decrease Exhaustion",
+          "level": 10,
+          "category": "traits"
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11825,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-19T11:37:55+00:00"
+  },
+  "ranger-xphb:relentless-hunter": {
+    "label": "Ranger (XPHB) · Relentless Hunter",
+    "hash": "84319f6fd5a175c3",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11133,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-19T11:38:03+00:00"
+  },
+  "ranger-xphb:natures-veil": {
+    "label": "Ranger (XPHB) · Nature's Veil",
+    "hash": "48600d6261fa644d",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "nature-s-veil",
+          "name": "Nature's Veil",
+          "level": 14,
+          "category": "bonus_actions",
+          "uses": {
+            "max": "max(1, wis_mod)",
+            "reset": "long"
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11296,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-19T11:38:05+00:00"
+  },
+  "ranger-xphb:precise-hunter": {
+    "label": "Ranger (XPHB) · Precise Hunter",
+    "hash": "d94247119ea45fd5",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11129,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-19T11:38:08+00:00"
+  },
+  "ranger-xphb:feral-senses": {
+    "label": "Ranger (XPHB) · Feral Senses",
+    "hash": "dd178c4c2dd9b823",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "feral-senses",
+          "name": "Feral Senses",
+          "level": 18,
+          "category": "traits",
+          "grants": {
+            "senses": {
+              "blindsight": 30
+            }
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11240,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-19T11:38:11+00:00"
+  },
+  "ranger-xphb:foe-slayer": {
+    "label": "Ranger (XPHB) · Foe Slayer",
+    "hash": "43e8e837a8e1f6dd",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11288,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-19T11:38:15+00:00"
+  },
+  "ranger-xphb:hunter-xphb": {
+    "label": "Ranger (XPHB) · Hunter (XPHB)",
+    "hash": "4acf45aedc6ebac4",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "colossus-slayer",
+          "name": "Colossus Slayer",
+          "level": 3,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "weapon",
+                  "condition": "if the target is missing any Hit Points"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "superior-hunter-s-defense",
+          "name": "Superior Hunter's Defense",
+          "level": 15,
+          "category": "reactions"
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 13087,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-19T11:38:19+00:00"
+  },
+  "ranger-xphb:pet-specialization": {
+    "label": "Ranger (XPHB) · Pet Specialization",
+    "hash": "535efe595e978d1f",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "cunning",
+          "name": "Cunning",
+          "level": 6,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "speed.walk",
+              "add": 10
+            }
+          ]
+        },
+        {
+          "id": "ferocity",
+          "name": "Ferocity",
+          "level": 6,
+          "category": "traits",
+          "action": {
+            "heal": "wis_mod"
+          }
+        },
+        {
+          "id": "tenacity",
+          "name": "Tenacity",
+          "level": 6,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "hp_max",
+              "add": "6 + class_level"
+            }
+          ]
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 13135,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-28T11:10:50+00:00"
+  },
+  "ranger-xphb:beast-master-xphb": {
+    "label": "Ranger (XPHB) · Beast Master (XPHB)",
+    "hash": "3ba2c02c009176d9",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "the-beast-in-combat",
+          "name": "The Beast in Combat",
+          "level": 3,
+          "category": "bonus_actions"
+        },
+        {
+          "id": "restoring-or-replacing-the-beast",
+          "name": "Restoring or Replacing the Beast",
+          "level": 3,
+          "category": "actions",
+          "action": {
+            "range": "touch"
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 13194,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-28T11:11:04+00:00"
+  },
+  "ranger-xphb:fey-wanderer-xphb": {
+    "label": "Ranger (XPHB) · Fey Wanderer (XPHB)",
+    "hash": "dd0e29947a2ddae6",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "dreadful-strikes",
+          "name": "Dreadful Strikes",
+          "level": 3,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "1d4",
+                    "11": "1d6"
+                  },
+                  "type": "psychic",
+                  "condition": "once per turn"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "otherworldly-glamour",
+          "name": "Otherworldly Glamour",
+          "level": 3,
+          "category": "traits",
+          "picks": [
+            {
+              "grant": "skills",
+              "count": 1,
+              "from": [
+                "deception",
+                "performance",
+                "persuasion"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "beguiling-twist",
+          "name": "Beguiling Twist",
+          "level": 7,
+          "category": "reactions",
+          "action": {
+            "range": "120 feet",
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "charmed",
+                "frightened"
+              ]
+            }
+          }
+        },
+        {
+          "id": "fey-reinforcements",
+          "name": "Fey Reinforcements",
+          "level": 11,
+          "category": "traits"
+        },
+        {
+          "id": "misty-wanderer",
+          "name": "Misty Wanderer",
+          "level": 15,
+          "category": "traits"
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 13250,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-28T11:11:17+00:00"
+  },
+  "ranger-xphb:gloom-stalker-xphb": {
+    "label": "Ranger (XPHB) · Gloom Stalker (XPHB)",
+    "hash": "5a1dc9e4034117d6",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "ambusher-s-leap",
+          "name": "Ambusher's Leap",
+          "level": 3,
+          "category": "traits"
+        },
+        {
+          "id": "dreadful-strike",
+          "name": "Dreadful Strike",
+          "level": 3,
+          "category": "traits",
+          "uses": {
+            "max": "max(1, wis_mod)",
+            "reset": "long"
+          },
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "2d6",
+                    "11": "2d8"
+                  },
+                  "type": "psychic"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "initiative-bonus",
+          "name": "Initiative Bonus",
+          "level": 3,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "initiative",
+              "add": "wis_mod"
+            }
+          ]
+        },
+        {
+          "id": "umbral-sight",
+          "name": "Umbral Sight",
+          "level": 3,
+          "category": "traits",
+          "grants": {
+            "senses": {
+              "darkvision": 60
+            }
+          }
+        },
+        {
+          "id": "iron-mind",
+          "name": "Iron Mind",
+          "level": 7,
+          "category": "traits",
+          "grants": {
+            "saves": [
+              "wis"
+            ]
+          }
+        },
+        {
+          "id": "mass-fear",
+          "name": "Mass Fear",
+          "level": 11,
+          "category": "traits",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "frightened"
+              ]
+            }
+          }
+        },
+        {
+          "id": "shadowy-dodge",
+          "name": "Shadowy Dodge",
+          "level": 15,
+          "category": "reactions",
+          "action": {
+            "range": "30 feet"
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 15091,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-28T11:11:29+00:00"
+  },
+  "ranger-xphb:winter-walker-frhof": {
+    "label": "Ranger (XPHB) · Winter Walker (FRHoF)",
+    "hash": "c53bff3352a23096",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "frigid-explorer",
+          "name": "Frigid Explorer",
+          "level": 3,
+          "category": "traits",
+          "grants": {
+            "defenses": {
+              "resist": [
+                "cold"
+              ]
+            }
+          }
+        },
+        {
+          "id": "polar-strikes",
+          "name": "Polar Strikes",
+          "level": 3,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "1d4",
+                    "11": "1d6"
+                  },
+                  "type": "cold"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "hunter-s-rime",
+          "name": "Hunter's Rime",
+          "level": 3,
+          "category": "traits",
+          "action": {
+            "temp_hp": "1d10 + class_level"
+          }
+        },
+        {
+          "id": "fortifying-soul",
+          "name": "Fortifying Soul",
+          "level": 7,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          },
+          "action": {
+            "heal": "1d10 + class_level"
+          }
+        },
+        {
+          "id": "chilling-retribution",
+          "name": "Chilling Retribution",
+          "level": 11,
+          "category": "reactions",
+          "uses": {
+            "max": "max(1, wis_mod)",
+            "reset": "long"
+          },
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "stunned"
+              ]
+            }
+          }
+        },
+        {
+          "id": "frozen-haunt",
+          "name": "Frozen Haunt",
+          "level": 15,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          },
+          "action": {
+            "area": "15-foot Emanation",
+            "damage": [
+              {
+                "dice": "2d4",
+                "type": "cold"
+              }
+            ]
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "defenses": {
+                "immune": [
+                  "cold"
+                ],
+                "condition_immune": [
+                  "grappled",
+                  "prone",
+                  "restrained"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 14874,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-28T11:11:55+00:00"
+  },
+  "ranger-xphb:hollow-warden-rhw": {
+    "label": "Ranger (XPHB) · Hollow Warden (RHW)",
+    "hash": "3a5f4d372927f901",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "wrath-of-the-wild",
+          "name": "Wrath of the Wild",
+          "level": 3,
+          "category": "bonus_actions",
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "ac",
+                "add": {
+                  "1": 1,
+                  "11": 2
+                }
+              }
+            ]
+          },
+          "consumes": {
+            "resource": "favored_enemy",
+            "amount": 1
+          }
+        },
+        {
+          "id": "prowling-retribution",
+          "name": "Prowling Retribution",
+          "level": 3,
+          "category": "reactions"
+        },
+        {
+          "id": "unnerving-aura",
+          "name": "Unnerving Aura",
+          "level": 3,
+          "category": "traits",
+          "action": {
+            "area": "10-foot Emanation",
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "frightened"
+              ]
+            }
+          }
+        },
+        {
+          "id": "hungering-might",
+          "name": "Hungering Might",
+          "level": 7,
+          "category": "traits",
+          "action": {
+            "heal": "1d10 + wis_mod",
+            "attack": {
+              "kind": "any"
+            }
+          },
+          "modifiers": [
+            {
+              "target": "save.con",
+              "add": "max(1, wis_mod)"
+            }
+          ]
+        },
+        {
+          "id": "ominous-strikes",
+          "name": "Ominous Strikes",
+          "level": 15,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "bonus": "wis_mod",
+                  "type": "weapon",
+                  "condition": "target has the Frightened condition"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "persistent-wrath",
+          "name": "Persistent Wrath",
+          "level": 15,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          }
+        },
+        {
+          "id": "timeless",
+          "name": "Timeless",
+          "level": 15,
+          "category": "traits",
+          "grants": {
+            "defenses": {
+              "condition_immune": [
+                "exhaustion"
+              ]
+            }
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 15617,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-28T11:12:17+00:00"
+  }
+}

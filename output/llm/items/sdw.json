@@ -1,0 +1,24 @@
+{
+  "bonecounter-sdw": {
+    "label": "Bonecounter (SDW)",
+    "hash": "0b5d44b571522661",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bonecounter",
+          "name": "Bonecounter",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8036,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:32:26+00:00"
+  }
+}

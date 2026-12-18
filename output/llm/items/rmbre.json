@@ -1,0 +1,39 @@
+{
+  "concertina-rmbre": {
+    "label": "Concertina (RMBRE)",
+    "hash": "00768b1a3e6cd703",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "concertina",
+          "name": "Concertina",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "up to 30-foot-diameter area, 6 inches deep",
+            "save": {
+              "ability": "dex",
+              "dc": 20,
+              "on_success": "none",
+              "conditions": [
+                "restrained"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8300,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:29:34+00:00"
+  }
+}

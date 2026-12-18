@@ -1,0 +1,627 @@
+{
+  "amulet-of-protection-from-turning-tftyp": {
+    "label": "Amulet of Protection from Turning (TftYP)",
+    "hash": "074cac3de1f0c5a1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "amulet-of-protection-from-turning",
+          "name": "Amulet of Protection from Turning",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 3,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8178,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:44:29+00:00"
+  },
+  "balance-of-harmony-tftyp": {
+    "label": "Balance of Harmony (TftYP)",
+    "hash": "ac9f35c46a92ca46",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8335,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:44:32+00:00"
+  },
+  "bracelet-of-rock-magic-tftyp": {
+    "label": "Bracelet of Rock Magic (TftYP)",
+    "hash": "a7b90b9d043ea4b4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8595,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:44:36+00:00"
+  },
+  "eagle-whistle-tftyp": {
+    "label": "Eagle Whistle (TftYP)",
+    "hash": "6d1406ee2b023c10",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "eagle-whistle",
+          "name": "Eagle Whistle",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 3,
+            "reset": "dawn"
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "speed": {
+                "fly": "2 * walk"
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8775,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:44:41+00:00"
+  },
+  "flame-tongue-shortsword-of-greed-tftyp": {
+    "label": "Flame Tongue Shortsword of Greed (TftYP)",
+    "hash": "c2ca44bfa6dfac3c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "flame-tongue-shortsword-of-greed",
+          "name": "Flame Tongue Shortsword of Greed",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          },
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 18047,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:44:48+00:00"
+  },
+  "hell-hound-cloak-tftyp": {
+    "label": "Hell Hound Cloak (TftYP)",
+    "hash": "5adc51cebdf4a981",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hell-hound-cloak",
+          "name": "Hell Hound Cloak",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9020,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:45:04+00:00"
+  },
+  "javelin-of-backbiting-tftyp": {
+    "label": "Javelin of Backbiting (TftYP)",
+    "hash": "6bed80892ef5ade2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "javelin-of-backbiting",
+          "name": "Javelin of Backbiting",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8846,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:45:12+00:00"
+  },
+  "junky-1-dagger-tftyp": {
+    "label": "Junky +1 Dagger (TftYP)",
+    "hash": "3a5c246b6b11320b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "junky-1-dagger",
+          "name": "Junky +1 Dagger",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8077,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:45:19+00:00"
+  },
+  "loadstone-tftyp": {
+    "label": "Loadstone (TftYP)",
+    "hash": "43092ef36ea146af",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8309,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:45:21+00:00"
+  },
+  "macuahuitl-tftyp": {
+    "label": "Macuahuitl (TftYP)",
+    "hash": "8489557e5543862b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "macuahuitl",
+          "name": "Macuahuitl",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "weapon",
+                  "condition": "against creatures of the plant type"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8635,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:45:25+00:00"
+  },
+  "mirror-of-the-past-tftyp": {
+    "label": "Mirror of the Past (TftYP)",
+    "hash": "9f9adf6c77111b51",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mirror-of-the-past",
+          "name": "Mirror of the Past",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8157,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:45:31+00:00"
+  },
+  "night-caller-tftyp": {
+    "label": "Night Caller (TftYP)",
+    "hash": "7842f4b4f73be724",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "night-caller",
+          "name": "Night Caller",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9101,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:45:34+00:00"
+  },
+  "potion-of-mind-control-beast-tftyp": {
+    "label": "Potion of Mind Control (beast) (TftYP)",
+    "hash": "ab27c537d7240a87",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-mind-control-beast",
+          "name": "Potion of Mind Control (beast)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8499,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:45:43+00:00"
+  },
+  "potion-of-mind-control-humanoid-tftyp": {
+    "label": "Potion of Mind Control (humanoid) (TftYP)",
+    "hash": "e549f7f910cd0e4f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-mind-control-humanoid",
+          "name": "Potion of Mind Control (humanoid)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8854,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:45:48+00:00"
+  },
+  "potion-of-mind-control-monster-tftyp": {
+    "label": "Potion of Mind Control (monster) (TftYP)",
+    "hash": "8ae549d70e6abe47",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-mind-control-monster",
+          "name": "Potion of Mind Control (monster)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8477,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:45:55+00:00"
+  },
+  "robe-of-summer-tftyp": {
+    "label": "Robe of Summer (TftYP)",
+    "hash": "b192614b3ce4e478",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "robe-of-summer",
+          "name": "Robe of Summer",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8082,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:29:30+00:00"
+  },
+  "shatterspike-tftyp": {
+    "label": "Shatterspike (TftYP)",
+    "hash": "ac913d8b8325fea8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "shatterspike",
+          "name": "Shatterspike",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8141,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:29:37+00:00"
+  },
+  "spear-of-backbiting-tftyp": {
+    "label": "Spear of Backbiting (TftYP)",
+    "hash": "f40e39c5f3e383dd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spear-of-backbiting",
+          "name": "Spear of Backbiting",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9161,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:29:41+00:00"
+  },
+  "stone-of-ill-luck-tftyp": {
+    "label": "Stone of Ill Luck (TftYP)",
+    "hash": "d880dbde88c42690",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "save.str",
+              "add": -2
+            },
+            {
+              "target": "save.dex",
+              "add": -2
+            },
+            {
+              "target": "save.con",
+              "add": -2
+            },
+            {
+              "target": "save.int",
+              "add": -2
+            },
+            {
+              "target": "save.wis",
+              "add": -2
+            },
+            {
+              "target": "save.cha",
+              "add": -2
+            }
+          ]
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8673,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:29:51+00:00"
+  },
+  "tloques-berserker-battleaxe-tftyp": {
+    "label": "Tloques' Berserker Battleaxe (TftYP)",
+    "hash": "a3ff99364c6d19d5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "tloques-berserker-battleaxe",
+          "name": "Tloques' Berserker Battleaxe",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "hp_max",
+              "add": "level"
+            }
+          ]
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8899,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:29:59+00:00"
+  },
+  "wand-of-entangle-tftyp": {
+    "label": "Wand of Entangle (TftYP)",
+    "hash": "56f113145869384c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8021,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:30:04+00:00"
+  },
+  "waythe-tftyp": {
+    "label": "Waythe (TftYP)",
+    "hash": "148ea87c5677340b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "waythe",
+          "name": "Waythe",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "slashing",
+                  "condition": "against a creature of the giant type"
+                }
+              ]
+            },
+            "save": {
+              "ability": "str",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        },
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "personality",
+          "name": "Personality",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "giant",
+          "common"
+        ],
+        "senses": {
+          "darkvision": 120
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9057,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:30:09+00:00"
+  },
+  "white-dragon-cape-tftyp": {
+    "label": "White Dragon Cape (TftYP)",
+    "hash": "13cfa65c88c20900",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7938,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:30:17+00:00"
+  }
+}

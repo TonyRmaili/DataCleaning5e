@@ -1,0 +1,625 @@
+{
+  "calimemnon-crystal-fraif": {
+    "label": "Calimemnon Crystal (FRAiF)",
+    "hash": "ba0202a993cb1ab2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "flight",
+          "name": "Flight",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "aura-of-cold",
+          "name": "Aura of Cold",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        },
+        {
+          "id": "damage-ray",
+          "name": "Damage Ray",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft.",
+            "save": {
+              "ability": "dex",
+              "dc": 18,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "bonus": 6,
+                  "type": "radiant"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "healing-ray",
+          "name": "Healing Ray",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "60 ft.",
+            "heal": "2d6 + 2"
+          }
+        },
+        {
+          "id": "destroying-the-crystal",
+          "name": "Destroying the Crystal",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10784,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:09:05+00:00"
+  },
+  "crown-of-horns-fraif": {
+    "label": "Crown of Horns (FRAiF)",
+    "hash": "a4a7594a3ccefad9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "cursed",
+          "name": "Cursed",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "bound",
+          "name": "Bound",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "cruel",
+          "name": "Cruel",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "doomed",
+          "name": "Doomed",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "cone-of-undeath",
+          "name": "Cone of Undeath",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "60-foot Cone",
+            "save": {
+              "ability": "con",
+              "dc": 18,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d8",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "fear-aura",
+          "name": "Fear Aura",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": true
+        },
+        {
+          "id": "myrkul-s-hand",
+          "name": "Myrkul's Hand",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "defenses": {
+          "immune": [
+            "necrotic"
+          ]
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 10774,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:09:21+00:00"
+  },
+  "deathdance-fraif": {
+    "label": "Deathdance (FRAiF)",
+    "hash": "a59ba6ba4f83dee8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "deathdance",
+          "name": "Deathdance",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 13,
+              "on_success": "none",
+              "conditions": [
+                "poisoned",
+                "incapacitated"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8560,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:09:33+00:00"
+  },
+  "ffolk-sailing-ship-fraif": {
+    "label": "Ffolk Sailing Ship (FRAiF)",
+    "hash": "4e2abf38088025dc",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-06T10:09:38+00:00"
+  },
+  "harper-pin-fraif": {
+    "label": "Harper Pin (FRAiF)",
+    "hash": "66a9df7434f23e2b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "harper-pin",
+          "name": "Harper Pin",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "silver-harper-pin",
+          "name": "Silver Harper Pin",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "golden-harper-pin",
+          "name": "Golden Harper Pin",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9168,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:09:38+00:00"
+  },
+  "mechanical-wonder-domestic-fraif": {
+    "label": "Mechanical Wonder (Domestic) (FRAiF)",
+    "hash": "d1ae1de68bf7cd10",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mechanical-wonder-domestic",
+          "name": "Mechanical Wonder (Domestic)",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8619,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:09:46+00:00"
+  },
+  "mechanical-wonder-flying-fraif": {
+    "label": "Mechanical Wonder (Flying) (FRAiF)",
+    "hash": "28cb6f838309f230",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mechanical-wonder-flying",
+          "name": "Mechanical Wonder (Flying)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8389,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:09:51+00:00"
+  },
+  "mechanical-wonder-gyrocopter-fraif": {
+    "label": "Mechanical Wonder (Gyrocopter) (FRAiF)",
+    "hash": "9889c85801ae8f19",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mechanical-wonder-gyrocopter",
+          "name": "Mechanical Wonder (Gyrocopter)",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9156,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:09:54+00:00"
+  },
+  "mechanical-wonder-mobility-fraif": {
+    "label": "Mechanical Wonder (Mobility) (FRAiF)",
+    "hash": "cba2a9efc8dece68",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mechanical-wonder-mobility",
+          "name": "Mechanical Wonder (Mobility)",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "grants": {
+              "speed": {
+                "walk": 30
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8669,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:01+00:00"
+  },
+  "norlander-longship-fraif": {
+    "label": "Norlander Longship (FRAiF)",
+    "hash": "4ad60caec5e910bc",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-06T10:10:06+00:00"
+  },
+  "orb-of-damara-fraif": {
+    "label": "Orb of Damara (FRAiF)",
+    "hash": "ccc7d11a201969a7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dragon-s-breath",
+          "name": "Dragon's Breath",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "15-foot cone",
+            "save": {
+              "ability": "dex",
+              "dc": 18,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "type": "acid",
+                  "condition": "if Acid is chosen"
+                },
+                {
+                  "dice": "6d6",
+                  "type": "cold",
+                  "condition": "if Cold is chosen"
+                },
+                {
+                  "dice": "6d6",
+                  "type": "fire",
+                  "condition": "if Fire is chosen"
+                },
+                {
+                  "dice": "6d6",
+                  "type": "lightning",
+                  "condition": "if Lightning is chosen"
+                },
+                {
+                  "dice": "6d6",
+                  "type": "poison",
+                  "condition": "if Poison is chosen"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "fear-aura",
+          "name": "Fear Aura",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot emanation",
+            "save": {
+              "ability": "wis",
+              "dc": 18,
+              "on_success": "none",
+              "conditions": [
+                "frightened"
+              ]
+            }
+          },
+          "toggle": true
+        },
+        {
+          "id": "dragon-transformation",
+          "name": "Dragon Transformation",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9860,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:06+00:00"
+  },
+  "prespra-fraif": {
+    "label": "Prespra (FRAiF)",
+    "hash": "64ad8637f00e0a3a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "prespra",
+          "name": "Prespra",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 11,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "poison"
+                }
+              ],
+              "conditions": [
+                "poisoned",
+                "blinded"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8911,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:15+00:00"
+  },
+  "rusted-hulk-fraif": {
+    "label": "Rusted Hulk (FRAiF)",
+    "hash": "092ef141d680ba87",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-06T10:10:22+00:00"
+  },
+  "tome-of-the-dragon-fraif": {
+    "label": "Tome of the Dragon (FRAiF)",
+    "hash": "10e89b9efa415d4a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "tome-of-the-dragon",
+          "name": "Tome of the Dragon",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "damage": [
+              {
+                "dice": "12d6",
+                "type": "necrotic"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8817,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:22+00:00"
+  },
+  "ulcrun-fraif": {
+    "label": "Ulcrun (FRAiF)",
+    "hash": "cc05062145de8426",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ulcrun",
+          "name": "Ulcrun",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "type": "poison"
+                }
+              ],
+              "conditions": [
+                "exhaustion"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8405,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:27+00:00"
+  },
+  "whaleboat-fraif": {
+    "label": "Whaleboat (FRAiF)",
+    "hash": "3d02310eaf502af4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-06T10:10:31+00:00"
+  },
+  "windskiff-fraif": {
+    "label": "Windskiff (FRAiF)",
+    "hash": "ff1aeabf5567ed82",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "windskiff",
+          "name": "Windskiff",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8653,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:31+00:00"
+  },
+  "yellow-death-fraif": {
+    "label": "Yellow Death (FRAiF)",
+    "hash": "747153e368805dfc",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "yellow-death",
+          "name": "Yellow Death",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 13,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d6",
+                  "type": "poison"
+                }
+              ],
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8566,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:36+00:00"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "vial-of-thought-capture-azfyt": {
+    "label": "Vial of Thought Capture (AZfyT)",
+    "hash": "a1938c652460ad45",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "vial-of-thought-capture",
+          "name": "Vial of Thought Capture",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "10 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8377,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:59:07+00:00"
+  }
+}

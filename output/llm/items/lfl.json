@@ -1,0 +1,46 @@
+{
+  "reliquary-of-dawn-lfl": {
+    "label": "Reliquary of Dawn (LFL)",
+    "hash": "ac85ff22d1066270",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "reliquary-of-dawn",
+          "name": "Reliquary of Dawn",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8051,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:20:11+00:00"
+  },
+  "reliquary-of-twilight-lfl": {
+    "label": "Reliquary of Twilight (LFL)",
+    "hash": "57905f3e599a6258",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "reliquary-of-twilight",
+          "name": "Reliquary of Twilight",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8054,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:20:13+00:00"
+  }
+}

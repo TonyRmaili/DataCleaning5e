@@ -1,0 +1,17 @@
+{
+  "encode-thoughts-ggr": {
+    "label": "Encode Thoughts (GGR)",
+    "hash": "abb859d6e9a142b6",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9716,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:59:32+00:00"
+  }
+}

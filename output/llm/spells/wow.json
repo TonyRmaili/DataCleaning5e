@@ -1,0 +1,2467 @@
+{
+  "apotheosis-wow": {
+    "label": "Apotheosis (WoW)",
+    "hash": "9a539df2e670e62d",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "angelic-wings",
+          "name": "Angelic Wings",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": {
+            "grants": {
+              "speed": {
+                "fly": 90
+              }
+            }
+          }
+        },
+        {
+          "id": "spectral-form",
+          "name": "Spectral Form",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "bludgeoning",
+                  "piercing",
+                  "radiant",
+                  "slashing"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "holy-empowerment",
+          "name": "Holy Empowerment",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10376,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:06:03+00:00"
+  },
+  "arcane-pulse-wow": {
+    "label": "Arcane Pulse (WoW)",
+    "hash": "52c1ed9307fc5365",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "arcane-pulse",
+          "name": "Arcane Pulse",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "10-foot emanation",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9806,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:06:10+00:00"
+  },
+  "azure-strike-wow": {
+    "label": "Azure Strike (WoW)",
+    "hash": "e3346153a1f9b678",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "azure-strike",
+          "name": "Azure Strike",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19705,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:06:13+00:00"
+  },
+  "azure-sweep-wow": {
+    "label": "Azure Sweep (WoW)",
+    "hash": "39b460f14a1ebacc",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "azure-sweep",
+          "name": "Azure Sweep",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot emanation",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "7d8",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9800,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:06:21+00:00"
+  },
+  "blistering-scales-wow": {
+    "label": "Blistering Scales (WoW)",
+    "hash": "6da3b442135d2993",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "blistering-scales",
+          "name": "Blistering Scales",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "fire"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "ac",
+                "add": 1
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10127,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:06:25+00:00"
+  },
+  "bonestorm-wow": {
+    "label": "Bonestorm (WoW)",
+    "hash": "890363bdf99e8fb2",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "bonestorm",
+          "name": "Bonestorm",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "10-foot emanation",
+            "heal": "4d6",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d8",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9779,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:06:33+00:00"
+  },
+  "breath-of-eons-wow": {
+    "label": "Breath of Eons (WoW)",
+    "hash": "fc1af65245f184e3",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "temporal-wounds",
+          "name": "Temporal Wounds",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "wings",
+          "name": "Wings",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "grants": {
+              "speed": {
+                "fly": 60
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10469,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:06:36+00:00"
+  },
+  "chains-of-ice-wow": {
+    "label": "Chains of Ice (WoW)",
+    "hash": "bf9a1a179a4fe619",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "chains-of-ice",
+          "name": "Chains of Ice",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "1d10",
+                  "type": "cold"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19810,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:06:45+00:00"
+  },
+  "chaos-nova-wow": {
+    "label": "Chaos Nova (WoW)",
+    "hash": "5aea23c96ff01a73",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "chaos-nova",
+          "name": "Chaos Nova",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot emanation",
+            "damage": [
+              {
+                "dice": "2d6",
+                "type": "force"
+              }
+            ],
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "stunned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9769,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:06:54+00:00"
+  },
+  "collapsing-star-wow": {
+    "label": "Collapsing Star (WoW)",
+    "hash": "4c5a5db44387d36b",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "collapsing-star",
+          "name": "Collapsing Star",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d12",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9762,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:06:57+00:00"
+  },
+  "combustion-wow": {
+    "label": "Combustion (WoW)",
+    "hash": "8079f340b37cf733",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "combustion",
+          "name": "Combustion",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "5-foot emanation",
+            "damage": [
+              {
+                "dice": "3d8",
+                "type": "fire"
+              }
+            ]
+          },
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "immune": [
+                  "fire"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9884,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:07:00+00:00"
+  },
+  "consecration-wow": {
+    "label": "Consecration (WoW)",
+    "hash": "13455f3db542c277",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "consecration",
+          "name": "Consecration",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "15-foot emanation",
+            "damage": [
+              {
+                "dice": "1d8",
+                "type": "radiant",
+                "condition": "creatures of your choice that start their turn in the Emanation"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9801,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:07:04+00:00"
+  },
+  "consume-soul-wow": {
+    "label": "Consume Soul (WoW)",
+    "hash": "fe6ec6e450cf4138",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "consume-soul",
+          "name": "Consume Soul",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d4",
+                  "type": "force",
+                  "per_slot": "1d4"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "per_slot \"1d4\" isn't in the higher-level text (this spell doesn't upcast that way)"
+    ],
+    "tokens": 20628,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:07:08+00:00"
+  },
+  "curse-of-agony-wow": {
+    "label": "Curse of Agony (WoW)",
+    "hash": "bc9fe1863de8e8ca",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "curse-of-agony",
+          "name": "Curse of Agony",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "1d4",
+                  "type": "psychic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10494,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:07:23+00:00"
+  },
+  "death-and-decay-wow": {
+    "label": "Death and Decay (WoW)",
+    "hash": "8e1913f86df067e7",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "death-and-decay",
+          "name": "Death and Decay",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius sphere",
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "necrotic",
+                  "condition": "against a cursed target"
+                }
+              ]
+            },
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10544,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:07:32+00:00"
+  },
+  "death-grip-wow": {
+    "label": "Death Grip (WoW)",
+    "hash": "fbfd12a76ffbd161",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "death-grip",
+          "name": "Death Grip",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9713,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:07:42+00:00"
+  },
+  "demon-spikes-wow": {
+    "label": "Demon Spikes (WoW)",
+    "hash": "adf27d143943dac7",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "demon-spikes",
+          "name": "Demon Spikes",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "5 ft.",
+            "damage": [
+              {
+                "bonus": 10,
+                "type": "piercing",
+                "condition": "when a creature within 5 feet of you hits you with a melee attack roll"
+              }
+            ]
+          },
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "ac",
+                "add": 2
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10421,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:07:45+00:00"
+  },
+  "divine-shield-wow": {
+    "label": "Divine Shield (WoW)",
+    "hash": "4487ed53b9e3db4a",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "divine-shield",
+          "name": "Divine Shield",
+          "level": 1,
+          "category": "reactions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9991,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:07:53+00:00"
+  },
+  "dream-breath-wow": {
+    "label": "Dream Breath (WoW)",
+    "hash": "75e7dcb461858dcd",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "dream-breath",
+          "name": "Dream Breath",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "15-foot cone",
+            "heal": "2d6"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19664,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:07:59+00:00"
+  },
+  "dream-flight-wow": {
+    "label": "Dream Flight (WoW)",
+    "hash": "40aa6006be892928",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "healing-presence",
+          "name": "Healing Presence",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "range": "5 ft.",
+            "heal": "5d4"
+          }
+        },
+        {
+          "id": "wings",
+          "name": "Wings",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "grants": {
+              "speed": {
+                "fly": 60
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10409,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:08:08+00:00"
+  },
+  "ebon-might-wow": {
+    "label": "Ebon Might (WoW)",
+    "hash": "860d00a2cdddf109",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "ebon-might",
+          "name": "Ebon Might",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "10-foot emanation",
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "1d4",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10036,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:08:16+00:00"
+  },
+  "emberstorm-wow": {
+    "label": "Emberstorm (WoW)",
+    "hash": "acdffb45aa4dae53",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "emberstorm",
+          "name": "Emberstorm",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d8",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 20749,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:08:21+00:00"
+  },
+  "emerald-blossom-wow": {
+    "label": "Emerald Blossom (WoW)",
+    "hash": "d9c08afc54cca6a6",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "emerald-blossom",
+          "name": "Emerald Blossom",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "area": "10-foot emanation",
+            "heal": 5
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9843,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:08:36+00:00"
+  },
+  "entropic-embrace-wow": {
+    "label": "Entropic Embrace (WoW)",
+    "hash": "86bace957caddc8b",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "touch-of-the-void",
+          "name": "Touch of the Void",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10437,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:08:40+00:00"
+  },
+  "eruption-wow": {
+    "label": "Eruption (WoW)",
+    "hash": "d66f00570b3530c1",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "eruption",
+          "name": "Eruption",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d8",
+                  "type": "fire",
+                  "per_slot": "1d8"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "per_slot \"1d8\" isn't in the higher-level text (this spell doesn't upcast that way)"
+    ],
+    "tokens": 19817,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:08:48+00:00"
+  },
+  "explosive-trap-wow": {
+    "label": "Explosive Trap (WoW)",
+    "hash": "23c1399eafad578b",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "explosive-trap",
+          "name": "Explosive Trap",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "8d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9845,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:08:56+00:00"
+  },
+  "eye-beam-wow": {
+    "label": "Eye Beam (WoW)",
+    "hash": "ecfede6cda6e110c",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "eye-beam",
+          "name": "Eye Beam",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "15-foot cone",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19823,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:09:00+00:00"
+  },
+  "fel-rush-wow": {
+    "label": "Fel Rush (WoW)",
+    "hash": "c972797dc47b29d5",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "fel-rush",
+          "name": "Fel Rush",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "speed.walk",
+                "add": 30
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 20422,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:09:09+00:00"
+  },
+  "feral-prowl-wow": {
+    "label": "Feral Prowl (WoW)",
+    "hash": "fe9fee4cc212682b",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9658,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:27:26+00:00"
+  },
+  "fiery-brand-wow": {
+    "label": "Fiery Brand (WoW)",
+    "hash": "fab3cc6f14ebde8b",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "fiery-brand",
+          "name": "Fiery Brand",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9938,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:27:33+00:00"
+  },
+  "flurry-wow": {
+    "label": "Flurry (WoW)",
+    "hash": "7f1764c939582574",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "flurry",
+          "name": "Flurry",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "cold"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9804,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:27:37+00:00"
+  },
+  "freezing-trap-wow": {
+    "label": "Freezing Trap (WoW)",
+    "hash": "e06383ae5bc4d7f8",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "freezing-trap",
+          "name": "Freezing Trap",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "restrained"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9789,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:27:43+00:00"
+  },
+  "frost-nova-wow": {
+    "label": "Frost Nova (WoW)",
+    "hash": "86bbabd1935657e8",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "frost-nova",
+          "name": "Frost Nova",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "15-foot emanation",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "cold",
+                  "per_slot": "1d6"
+                }
+              ],
+              "conditions": [
+                "restrained"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "per_slot \"1d6\" isn't in the higher-level text (this spell doesn't upcast that way)"
+    ],
+    "tokens": 19737,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:27:46+00:00"
+  },
+  "frostscythe-wow": {
+    "label": "Frostscythe (WoW)",
+    "hash": "b7340ff59ffcc4ae",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "frostscythe",
+          "name": "Frostscythe",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot cone",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d8",
+                  "type": "cold"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19932,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:27:54+00:00"
+  },
+  "guided-prayer-wow": {
+    "label": "Guided Prayer (WoW)",
+    "hash": "c354cdd70f637864",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "guided-prayer",
+          "name": "Guided Prayer",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "heal": "8d4 + spell_mod"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9707,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:28:03+00:00"
+  },
+  "hand-of-guldan-wow": {
+    "label": "Hand of Gul'dan (WoW)",
+    "hash": "351f2d3cc9eca3ed",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "hand-of-gul-dan",
+          "name": "Hand of Gul'dan",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "fire"
+                },
+                {
+                  "dice": "2d8",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10065,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:28:06+00:00"
+  },
+  "holy-nova-wow": {
+    "label": "Holy Nova (WoW)",
+    "hash": "6e11bdd5bdb3537c",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "holy-nova",
+          "name": "Holy Nova",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "self",
+            "area": "30-foot emanation",
+            "heal": "3d6",
+            "heal_per_slot": "1d6",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "5d6",
+                  "type": "radiant",
+                  "per_slot": "1d6"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "per_slot \"1d6\" isn't in the higher-level text (this spell doesn't upcast that way)"
+    ],
+    "tokens": 20375,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:28:12+00:00"
+  },
+  "infernal-strike-wow": {
+    "label": "Infernal Strike (WoW)",
+    "hash": "f3bcc3cc6dc03185",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "infernal-strike",
+          "name": "Infernal Strike",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft.",
+            "area": "10-foot emanation",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "fire",
+                  "per_slot": "1d6"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "per_slot \"1d6\" isn't in the higher-level text (this spell doesn't upcast that way)"
+    ],
+    "tokens": 20181,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:28:23+00:00"
+  },
+  "innervate-wow": {
+    "label": "Innervate (WoW)",
+    "hash": "c4918cea424c36e0",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9669,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:28:34+00:00"
+  },
+  "lay-waste-wow": {
+    "label": "Lay Waste (WoW)",
+    "hash": "ec19453a0f5ce5ba",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "lay-waste",
+          "name": "Lay Waste",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "120-foot-long, 10-foot-wide line",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "12d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9861,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:28:37+00:00"
+  },
+  "leeching-strike-wow": {
+    "label": "Leeching Strike (WoW)",
+    "hash": "6c4dde73f7565a90",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "leeching-strike",
+          "name": "Leeching Strike",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "heal": "3d4",
+            "heal_per_slot": "1d4",
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "3d8",
+                  "type": "necrotic",
+                  "per_slot": "1d8"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "per_slot \"1d4\" isn't in the higher-level text (this spell doesn't upcast that way)",
+      "per_slot \"1d8\" isn't in the higher-level text (this spell doesn't upcast that way)"
+    ],
+    "tokens": 19987,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:28:41+00:00"
+  },
+  "living-flame-wow": {
+    "label": "Living Flame (WoW)",
+    "hash": "c1d352b4c1f82ea5",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "healing-flames",
+          "name": "Healing Flames",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "heal": "2d6"
+          }
+        },
+        {
+          "id": "searing-flames",
+          "name": "Searing Flames",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10071,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:28:50+00:00"
+  },
+  "mass-polymorph-wow": {
+    "label": "Mass Polymorph (WoW)",
+    "hash": "b871a4cb7cf9b6db",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "mass-polymorph",
+          "name": "Mass Polymorph",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot emanation",
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10080,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:28:55+00:00"
+  },
+  "metamorphosis-wow": {
+    "label": "Metamorphosis (WoW)",
+    "hash": "63fdecc99e877c49",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "havoc",
+          "name": "Havoc",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "vengeance",
+          "name": "Vengeance",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "heal": 5
+          },
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "ac",
+                "add": 2
+              },
+              {
+                "target": "hp_max",
+                "add": 5
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10707,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:28:59+00:00"
+  },
+  "moonfire-wow": {
+    "label": "Moonfire (WoW)",
+    "hash": "4d83d77a3baddced",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "moonfire",
+          "name": "Moonfire",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "radiant",
+                  "per_slot": "1d8"
+                },
+                {
+                  "dice": "1d8",
+                  "type": "radiant",
+                  "condition": "at the end of its next turn after a failed save",
+                  "per_slot": "1d8"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "per_slot \"1d8\" isn't in the higher-level text (this spell doesn't upcast that way)"
+    ],
+    "tokens": 21361,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:29:08+00:00"
+  },
+  "prayer-of-mending-wow": {
+    "label": "Prayer of Mending (WoW)",
+    "hash": "2d68cc4b30fa08f9",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "prayer-of-mending",
+          "name": "Prayer of Mending",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "heal": "1d8 + spell_mod"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9793,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:29:28+00:00"
+  },
+  "psychic-horror-wow": {
+    "label": "Psychic Horror (WoW)",
+    "hash": "007d1f1c982b1022",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "psychic-horror",
+          "name": "Psychic Horror",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d10",
+                  "type": "psychic"
+                }
+              ],
+              "conditions": [
+                "frightened",
+                "stunned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 20217,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:29:31+00:00"
+  },
+  "rain-of-fire-wow": {
+    "label": "Rain of Fire (WoW)",
+    "hash": "31cb601385099b8d",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "rain-of-fire",
+          "name": "Rain of Fire",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius, 40-foot-high cylinder",
+            "attack": {
+              "kind": "spell",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "necrotic",
+                  "condition": "if you hit a creature in the Cylinder"
+                }
+              ]
+            },
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d8",
+                  "type": "fire",
+                  "per_slot": "1d8"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "per_slot \"1d8\" isn't in the higher-level text (this spell doesn't upcast that way)"
+    ],
+    "tokens": 22288,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:29:41+00:00"
+  },
+  "regrowth-wow": {
+    "label": "Regrowth (WoW)",
+    "hash": "5a38174df300563f",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "regrowth",
+          "name": "Regrowth",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "heal": "3d8"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9742,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:30:07+00:00"
+  },
+  "remorseless-winter-wow": {
+    "label": "Remorseless Winter (WoW)",
+    "hash": "d5cae0213b0c4cd4",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "remorseless-winter",
+          "name": "Remorseless Winter",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "self",
+            "area": "30-foot emanation",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "type": "cold"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19813,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:30:11+00:00"
+  },
+  "rescue-wow": {
+    "label": "Rescue (WoW)",
+    "hash": "9258b7140a3845f3",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9593,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:30:18+00:00"
+  },
+  "roar-of-ursoc-wow": {
+    "label": "Roar of Ursoc (WoW)",
+    "hash": "aebfcc1e575e471d",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9629,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:30:21+00:00"
+  },
+  "rune-strike-wow": {
+    "label": "Rune Strike (WoW)",
+    "hash": "16d3144bbf7ef4b5",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "rune-strike",
+          "name": "Rune Strike",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "necrotic"
+                },
+                {
+                  "dice": "1d8",
+                  "type": "necrotic",
+                  "condition": "if the target is a Celestial"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19986,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:30:23+00:00"
+  },
+  "scourge-strike-wow": {
+    "label": "Scourge Strike (WoW)",
+    "hash": "2a96146d38816f2f",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "scourge-strike",
+          "name": "Scourge Strike",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "necrotic"
+                }
+              ]
+            },
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 20016,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:30:32+00:00"
+  },
+  "serpent-sting-wow": {
+    "label": "Serpent Sting (WoW)",
+    "hash": "83bec080c5275d31",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "serpent-sting",
+          "name": "Serpent Sting",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "4d6",
+                  "type": "poison"
+                }
+              ]
+            },
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "poison"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10384,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:30:41+00:00"
+  },
+  "shadow-word-pain-wow": {
+    "label": "Shadow Word: Pain (WoW)",
+    "hash": "894d75bd527d40fc",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "shadow-word-pain",
+          "name": "Shadow Word: Pain",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "damage": [
+              {
+                "dice": "1d10",
+                "type": "psychic"
+              }
+            ],
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "1d10",
+                  "bonus": "spell_mod",
+                  "type": "psychic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 20686,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:30:49+00:00"
+  },
+  "shattering-star-wow": {
+    "label": "Shattering Star (WoW)",
+    "hash": "90fff2b9e39b4865",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "shattering-star",
+          "name": "Shattering Star",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "10d8",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19777,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:31:04+00:00"
+  },
+  "sigil-of-chains-wow": {
+    "label": "Sigil of Chains (WoW)",
+    "hash": "f6d4a86db69daea0",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "sigil-of-chains",
+          "name": "Sigil of Chains",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "5d6",
+                  "type": "force"
+                }
+              ],
+              "conditions": [
+                "restrained"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9807,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:31:12+00:00"
+  },
+  "sigil-of-flame-wow": {
+    "label": "Sigil of Flame (WoW)",
+    "hash": "2a3ffc216b19312f",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "sigil-of-flame",
+          "name": "Sigil of Flame",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 20669,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:31:15+00:00"
+  },
+  "soul-reap-wow": {
+    "label": "Soul Reap (WoW)",
+    "hash": "96e959d60cce9a5e",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "soul-reap",
+          "name": "Soul Reap",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19985,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:31:29+00:00"
+  },
+  "starfall-wow": {
+    "label": "Starfall (WoW)",
+    "hash": "f49edd6617011a28",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "starfall",
+          "name": "Starfall",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot-radius, 40-foot-high cylinder",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "7d8",
+                  "type": "radiant"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10047,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:31:41+00:00"
+  },
+  "throw-glaive-wow": {
+    "label": "Throw Glaive (WoW)",
+    "hash": "39b85af74b2ee183",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "throw-glaive",
+          "name": "Throw Glaive",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "slashing"
+                },
+                {
+                  "dice": "1d8",
+                  "type": "fire",
+                  "per_slot": "1d8"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "per_slot \"1d8\" isn't in the higher-level text (this spell doesn't upcast that way)"
+    ],
+    "tokens": 20250,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:31:46+00:00"
+  },
+  "time-dilation-wow": {
+    "label": "Time Dilation (WoW)",
+    "hash": "297abd42e03e2f2d",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "time-dilation",
+          "name": "Time Dilation",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9975,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:31:57+00:00"
+  },
+  "tranquility-wow": {
+    "label": "Tranquility (WoW)",
+    "hash": "6f07b0220d0dfbee",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "tranquility",
+          "name": "Tranquility",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "60-foot emanation",
+            "heal": "2d8 + spell_mod"
+          },
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "bludgeoning",
+                  "piercing",
+                  "slashing"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 20684,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:32:02+00:00"
+  },
+  "tree-of-life-wow": {
+    "label": "Tree of Life (WoW)",
+    "hash": "9badb8f2d235758b",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "tree-of-life",
+          "name": "Tree of Life",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "temp_hp": 10
+          },
+          "toggle": {
+            "grants": {
+              "speed": {
+                "walk": 10
+              },
+              "defenses": {
+                "condition_immune": [
+                  "paralyzed",
+                  "restrained"
+                ]
+              }
+            },
+            "modifiers": [
+              {
+                "target": "ac",
+                "add": 2
+              },
+              {
+                "target": "spell_dc",
+                "add": 1
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10503,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:32:16+00:00"
+  },
+  "upheaval-wow": {
+    "label": "Upheaval (WoW)",
+    "hash": "4189ea891f5e4013",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "upheaval",
+          "name": "Upheaval",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius, 10-foot-tall cylinder",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "1d12",
+                  "type": "bludgeoning"
+                },
+                {
+                  "dice": "3d8",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19924,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:32:24+00:00"
+  },
+  "vampiric-blood-wow": {
+    "label": "Vampiric Blood (WoW)",
+    "hash": "edc3dad906870e42",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "vampiric-blood",
+          "name": "Vampiric Blood",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "hp_max",
+                "add": 10
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9843,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:32:31+00:00"
+  },
+  "void-eruption-wow": {
+    "label": "Void Eruption (WoW)",
+    "hash": "23342c51e2093fbb",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "void-eruption",
+          "name": "Void Eruption",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "5d6",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "void-bolt",
+          "name": "Void Bolt",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "60 ft.",
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "bonus": "spell_mod",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10313,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:32:35+00:00"
+  },
+  "wrath-wow": {
+    "label": "Wrath (WoW)",
+    "hash": "f1d8e376c99a29c0",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "wrath",
+          "name": "Wrath",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "1d8",
+                    "5": "2d8",
+                    "11": "3d8",
+                    "17": "4d8"
+                  },
+                  "type": "lightning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9781,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:32:41+00:00"
+  }
+}

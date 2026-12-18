@@ -1,0 +1,635 @@
+{
+  "black-crystal-tablet-wdmm": {
+    "label": "Black Crystal Tablet (WDMM)",
+    "hash": "67bfeafcfc7f72a9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "black-crystal-tablet",
+          "name": "Black Crystal Tablet",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9005,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:38:26+00:00"
+  },
+  "blast-scepter-wdmm": {
+    "label": "Blast Scepter (WDMM)",
+    "hash": "ea9e9e38b985675f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8047,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:38:34+00:00"
+  },
+  "chest-of-preserving-wdmm": {
+    "label": "Chest of Preserving (WDMM)",
+    "hash": "848da3e3e6978e77",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "chest-of-preserving",
+          "name": "Chest of Preserving",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8212,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:38:36+00:00"
+  },
+  "circlet-of-human-perfection-wdmm": {
+    "label": "Circlet of Human Perfection (WDMM)",
+    "hash": "4692245c0751b48f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "circlet-of-human-perfection",
+          "name": "Circlet of Human Perfection",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8172,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:38:39+00:00"
+  },
+  "dagger-of-blindsight-wdmm": {
+    "label": "Dagger of Blindsight (WDMM)",
+    "hash": "912ad414be67956f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {
+        "senses": {
+          "blindsight": 30
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 8043,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:38:42+00:00"
+  },
+  "dagger-of-guitar-solos-wdmm": {
+    "label": "Dagger of Guitar Solos (WDMM)",
+    "hash": "23ddbf401d66c26b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7986,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:38:46+00:00"
+  },
+  "dodecahedron-of-doom-wdmm": {
+    "label": "Dodecahedron of Doom (WDMM)",
+    "hash": "8694577b0eee0f55",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dodecahedron-of-doom",
+          "name": "Dodecahedron of Doom",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9321,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:38:51+00:00"
+  },
+  "falkirs-helm-of-pigheadedness-wdmm": {
+    "label": "Falkir's Helm of Pigheadedness (WDMM)",
+    "hash": "06daa3a9c9263c18",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "falkir-s-helm-of-pigheadedness",
+          "name": "Falkir's Helm of Pigheadedness",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8110,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:01+00:00"
+  },
+  "helm-of-the-scavenger-wdmm": {
+    "label": "Helm of the Scavenger (WDMM)",
+    "hash": "d29392667696c011",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "passive-properties",
+          "name": "Passive Properties",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "active-properties",
+          "name": "Active Properties",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "drawback",
+          "name": "Drawback",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8931,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:03+00:00"
+  },
+  "horn-of-the-endless-maze-wdmm": {
+    "label": "Horn of the Endless Maze (WDMM)",
+    "hash": "755c2a64131bfe0d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "horn-of-the-endless-maze",
+          "name": "Horn of the Endless Maze",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8270,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:09+00:00"
+  },
+  "horned-ring-wdmm": {
+    "label": "Horned Ring (WDMM)",
+    "hash": "765799005dc0f7e5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "horned-ring",
+          "name": "Horned Ring",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8011,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:12+00:00"
+  },
+  "jade-serpent-staff-wdmm": {
+    "label": "Jade Serpent Staff (WDMM)",
+    "hash": "21fa23b42077508f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "jade-serpent-staff",
+          "name": "Jade Serpent Staff",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8473,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:14+00:00"
+  },
+  "maddgoths-helm-wdmm": {
+    "label": "Maddgoth's Helm (WDMM)",
+    "hash": "da4f0bd589895a36",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "maddgoth-s-helm",
+          "name": "Maddgoth's Helm",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8145,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:19+00:00"
+  },
+  "mind-flayer-skull-wdmm": {
+    "label": "Mind Flayer Skull (WDMM)",
+    "hash": "322bf5e0cf0620b0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mind-flayer-skull",
+          "name": "Mind Flayer Skull",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8021,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:22+00:00"
+  },
+  "orb-of-gonging-wdmm": {
+    "label": "Orb of Gonging (WDMM)",
+    "hash": "9d1ee1ae972351ff",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orb-of-gonging",
+          "name": "Orb of Gonging",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8209,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:25+00:00"
+  },
+  "pearl-of-undead-detection-wdmm": {
+    "label": "Pearl of Undead Detection (WDMM)",
+    "hash": "a28cf296a9ac1d6b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pearl-of-undead-detection",
+          "name": "Pearl of Undead Detection",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8017,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:28+00:00"
+  },
+  "potion-of-comprehension-wdmm": {
+    "label": "Potion of Comprehension (WDMM)",
+    "hash": "19ff07472c11ae27",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8281,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:31+00:00"
+  },
+  "potion-of-watchful-rest-wdmm": {
+    "label": "Potion of Watchful Rest (WDMM)",
+    "hash": "c66ed3b39c76164e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-watchful-rest",
+          "name": "Potion of Watchful Rest",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8182,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:35+00:00"
+  },
+  "professor-orb-wdmm": {
+    "label": "Professor Orb (WDMM)",
+    "hash": "c40a06c22ae4f55c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "professor-orb",
+          "name": "Professor Orb",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8680,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:38+00:00"
+  },
+  "propeller-helm-wdmm": {
+    "label": "Propeller Helm (WDMM)",
+    "hash": "5a1270c8d5af2f9f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "propeller-helm",
+          "name": "Propeller Helm",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8240,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:43+00:00"
+  },
+  "shield-of-the-uven-rune-wdmm": {
+    "label": "Shield of the Uven Rune (WDMM)",
+    "hash": "890b879a7596e9af",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "deadly-rebuke",
+          "name": "Deadly Rebuke",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "damage": [
+              {
+                "dice": "3d6",
+                "type": "necrotic"
+              }
+            ]
+          }
+        },
+        {
+          "id": "bane",
+          "name": "Bane",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "gift-of-vengeance",
+          "name": "Gift of Vengeance",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9136,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:47+00:00"
+  },
+  "tangler-grenade-wdmm": {
+    "label": "Tangler Grenade (WDMM)",
+    "hash": "b9c1f8a47f5f5e56",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "tangler-grenade",
+          "name": "Tangler Grenade",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft.",
+            "area": "10-foot radius",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "restrained"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8378,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:55+00:00"
+  },
+  "tearulai-wdmm": {
+    "label": "Tearulai (WDMM)",
+    "hash": "cbb78cae17f785da",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "tearulai",
+          "name": "Tearulai",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "bonus": 14,
+                  "type": "slashing",
+                  "condition": "when you roll a 20 on the attack roll"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "common",
+          "draconic",
+          "elvish",
+          "sylvan"
+        ],
+        "senses": {
+          "truesight": 120
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 10177,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:39:58+00:00"
+  },
+  "vanraks-mithral-shirt-wdmm": {
+    "label": "Vanrak's Mithral Shirt (WDMM)",
+    "hash": "4f3db90e429a72ec",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "vanrak-s-mithral-shirt",
+          "name": "Vanrak's Mithral Shirt",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 8465,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:40:11+00:00"
+  },
+  "vial-of-stardust-wdmm": {
+    "label": "Vial of Stardust (WDMM)",
+    "hash": "5005695473f66884",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "vial-of-stardust",
+          "name": "Vial of Stardust",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8090,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:40:16+00:00"
+  },
+  "wyllows-staff-of-flowers-wdmm": {
+    "label": "Wyllow's Staff of Flowers (WDMM)",
+    "hash": "594b482359d208b5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wyllow-s-staff-of-flowers",
+          "name": "Wyllow's Staff of Flowers",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8310,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:40:19+00:00"
+  }
+}

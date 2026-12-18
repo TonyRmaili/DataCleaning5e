@@ -1,0 +1,35 @@
+{
+  "keg-of-alchemists-fire-lox": {
+    "label": "Keg of Alchemist's Fire (LoX)",
+    "hash": "5d92877278be1aa4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "keg-of-alchemist-s-fire",
+          "name": "Keg of Alchemist's Fire",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8648,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:22:29+00:00"
+  }
+}

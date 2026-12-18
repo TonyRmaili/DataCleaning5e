@@ -1,0 +1,128 @@
+{
+  "borrowed-knowledge-scc": {
+    "label": "Borrowed Knowledge (SCC)",
+    "hash": "aa3e98ea197e0900",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9767,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:04:05+00:00"
+  },
+  "kinetic-jaunt-scc": {
+    "label": "Kinetic Jaunt (SCC)",
+    "hash": "24b0fed2799d761f",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "kinetic-jaunt",
+          "name": "Kinetic Jaunt",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "speed.walk",
+                "add": 10
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9772,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:04:09+00:00"
+  },
+  "silvery-barbs-scc": {
+    "label": "Silvery Barbs (SCC)",
+    "hash": "cf73f04862333d96",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9802,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:04:13+00:00"
+  },
+  "vortex-warp-scc": {
+    "label": "Vortex Warp (SCC)",
+    "hash": "013d1052b96175f5",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "vortex-warp",
+          "name": "Vortex Warp",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9790,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:04:16+00:00"
+  },
+  "wither-and-bloom-scc": {
+    "label": "Wither and Bloom (SCC)",
+    "hash": "828b267b19de6a81",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "wither-and-bloom",
+          "name": "Wither and Bloom",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "10-foot-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "necrotic",
+                  "per_slot": "1d6"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10030,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:04:20+00:00"
+  }
+}

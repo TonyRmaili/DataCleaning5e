@@ -1,0 +1,688 @@
+{
+  "banner-of-the-krig-rune-skt": {
+    "label": "Banner of the Krig Rune (SKT)",
+    "hash": "648e4be021b50960",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mark-of-courage",
+          "name": "Mark of Courage",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "short"
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "defenses": {
+                "condition_immune": [
+                  "frightened"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "sentinel-standard",
+          "name": "Sentinel Standard",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "standard-s-shield",
+          "name": "Standard's Shield",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "short"
+          },
+          "toggle": {
+            "uses_charge": true
+          }
+        },
+        {
+          "id": "gift-of-battle",
+          "name": "Gift of Battle",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "500-foot-radius sphere"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9478,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:32:28+00:00"
+  },
+  "blod-stone-skt": {
+    "label": "Blod Stone (SKT)",
+    "hash": "a3efbd3d051a9e77",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "blod-stone",
+          "name": "Blod Stone",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8283,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:32:37+00:00"
+  },
+  "claw-of-the-wyrm-rune-skt": {
+    "label": "Claw of the Wyrm Rune (SKT)",
+    "hash": "b55c8e4d6412edc4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wyrmslayer",
+          "name": "Wyrmslayer",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 3,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none"
+            }
+          }
+        },
+        {
+          "id": "wyrm-shield",
+          "name": "Wyrm Shield",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "wyrm-ward",
+          "name": "Wyrm Ward",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft.",
+            "area": "100-foot-radius sphere"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8707,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:32:40+00:00"
+  },
+  "clockwork-dog-skt": {
+    "label": "Clockwork Dog (SKT)",
+    "hash": "7a157a5442483e8a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "clockwork-dog",
+          "name": "Clockwork Dog",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8181,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:32:45+00:00"
+  },
+  "conch-of-teleportation-skt": {
+    "label": "Conch of Teleportation (SKT)",
+    "hash": "20bfdba213139930",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "conch-of-teleportation",
+          "name": "Conch of Teleportation",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8871,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:32:48+00:00"
+  },
+  "dragon-thighbone-club-skt": {
+    "label": "Dragon Thighbone Club (SKT)",
+    "hash": "50c698f361ec0035",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dragon-thighbone-club",
+          "name": "Dragon Thighbone Club",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "bludgeoning",
+                  "condition": "against a creature of the dragon type"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8432,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:32:55+00:00"
+  },
+  "faerie-dust-skt": {
+    "label": "Faerie Dust (SKT)",
+    "hash": "200520b52deb1285",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "faerie-dust",
+          "name": "Faerie Dust",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8923,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:33:00+00:00"
+  },
+  "gavel-of-the-venn-rune-skt": {
+    "label": "Gavel of the Venn Rune (SKT)",
+    "hash": "3f9c68799fedcad9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "arbiters-shield",
+          "name": "Arbiters Shield",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "bond-of-amity",
+          "name": "Bond of Amity",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          }
+        },
+        {
+          "id": "gift-of-truth",
+          "name": "Gift of Truth",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9535,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:33:05+00:00"
+  },
+  "gurts-greataxe-skt": {
+    "label": "Gurt's Greataxe (SKT)",
+    "hash": "4c21767878eaeb06",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "gurt-s-greataxe",
+          "name": "Gurt's Greataxe",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9139,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:33:16+00:00"
+  },
+  "ingot-of-the-skold-rune-skt": {
+    "label": "Ingot of the Skold Rune (SKT)",
+    "hash": "51740003c2adfad6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "shield-bond",
+          "name": "Shield Bond",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "short"
+          },
+          "action": {
+            "range": "30 ft."
+          }
+        },
+        {
+          "id": "shield-ward",
+          "name": "Shield Ward",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "shield",
+          "name": "Shield",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9660,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:33:25+00:00"
+  },
+  "korolnor-scepter-skt": {
+    "label": "Korolnor Scepter (SKT)",
+    "hash": "48ec3be293501660",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "korolnor-scepter",
+          "name": "Korolnor Scepter",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 18969,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:33:36+00:00"
+  },
+  "navigation-orb-skt": {
+    "label": "Navigation Orb (SKT)",
+    "hash": "6574b58a81e39b77",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "navigation-orb",
+          "name": "Navigation Orb",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8489,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:33:57+00:00"
+  },
+  "opal-of-the-ild-rune-skt": {
+    "label": "Opal of the Ild Rune (SKT)",
+    "hash": "c8afe09dd78c4525",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ignite",
+          "name": "Ignite",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "10 ft.",
+            "area": "circle no larger than 1 ft. in diameter"
+          }
+        },
+        {
+          "id": "fire-tamer",
+          "name": "Fire Tamer",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "10 ft."
+          }
+        },
+        {
+          "id": "gift-of-flame",
+          "name": "Gift of Flame",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "weapon",
+          "name": "Weapon",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9746,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:34:01+00:00"
+  },
+  "orb-of-the-stein-rune-skt": {
+    "label": "Orb of the Stein Rune (SKT)",
+    "hash": "2d875ba6ae97b02c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "indomitable-stand",
+          "name": "Indomitable Stand",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "10 ft.",
+            "save": {
+              "ability": "str",
+              "dc": 12,
+              "on_success": "none"
+            }
+          }
+        },
+        {
+          "id": "gift-of-stone",
+          "name": "Gift of Stone",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9925,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:34:13+00:00"
+  },
+  "pennant-of-the-vind-rune-skt": {
+    "label": "Pennant of the Vind Rune (SKT)",
+    "hash": "d979443d3523f5cd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wind-step",
+          "name": "Wind Step",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "20 ft."
+          }
+        },
+        {
+          "id": "comforting-wind",
+          "name": "Comforting Wind",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "winds-grasp",
+          "name": "Winds Grasp",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "short"
+          }
+        },
+        {
+          "id": "gift-of-wind",
+          "name": "Gift of Wind",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9206,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:34:26+00:00"
+  },
+  "potion-of-giant-size-skt": {
+    "label": "Potion of Giant Size (SKT)",
+    "hash": "71b562f677265997",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-giant-size",
+          "name": "Potion of Giant Size",
+          "level": 1,
+          "category": "traits",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8732,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:34:33+00:00"
+  },
+  "robe-of-serpents-skt": {
+    "label": "Robe of Serpents (SKT)",
+    "hash": "fc8c8f79da1201de",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "robe-of-serpents",
+          "name": "Robe of Serpents",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8330,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:34:39+00:00"
+  },
+  "rod-of-the-vonindod-skt": {
+    "label": "Rod of the Vonindod (SKT)",
+    "hash": "e99b47c0f65d5ed5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "rod-of-the-vonindod",
+          "name": "Rod of the Vonindod",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8559,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:34:43+00:00"
+  },
+  "shard-of-the-ise-rune-skt": {
+    "label": "Shard of the Ise Rune (SKT)",
+    "hash": "9dce9e5a4f3002ac",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "frigid-touch",
+          "name": "Frigid Touch",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "short"
+          },
+          "action": {
+            "range": "touch",
+            "area": "10-foot-radius sphere"
+          }
+        },
+        {
+          "id": "icy-mantle",
+          "name": "Icy Mantle",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "short"
+          },
+          "action": {
+            "range": "touch"
+          }
+        },
+        {
+          "id": "gift-of-frost",
+          "name": "Gift of Frost",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9639,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:34:48+00:00"
+  },
+  "wyrmskull-throne-skt": {
+    "label": "Wyrmskull Throne (SKT)",
+    "hash": "1156f67cd7a6254b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wyrmskull-throne",
+          "name": "Wyrmskull Throne",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "properties-of-the-throne",
+          "name": "Properties of the Throne",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "destroying-the-throne",
+          "name": "Destroying the Throne",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": 21,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "20d6",
+                  "type": "slashing"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10841,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:34:58+00:00"
+  }
+}

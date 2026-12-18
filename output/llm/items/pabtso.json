@@ -1,0 +1,580 @@
+{
+  "bracers-of-celerity-pabtso": {
+    "label": "Bracers of Celerity (PaBTSO)",
+    "hash": "44ba698b19f8cf36",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bracers-of-celerity",
+          "name": "Bracers of Celerity",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8226,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:27:57+00:00"
+  },
+  "cape-of-enlargement-pabtso": {
+    "label": "Cape of Enlargement (PaBTSO)",
+    "hash": "ee51b839933ff7b5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "cape-of-enlargement",
+          "name": "Cape of Enlargement",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "bonus": "pb",
+                  "type": "weapon"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "uses_charge": true
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8641,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:28:01+00:00"
+  },
+  "dragonguard-pabtso": {
+    "label": "Dragonguard (PaBTSO)",
+    "hash": "f663543cc7dac667",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dragonguard",
+          "name": "Dragonguard",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8112,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:28:06+00:00"
+  },
+  "flayer-slayer-pabtso": {
+    "label": "Flayer Slayer (PaBTSO)",
+    "hash": "6d117ec8ee0fbc0d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "flayer-slayer",
+          "name": "Flayer Slayer",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d12",
+                  "type": "slashing",
+                  "condition": "against an Aberration"
+                }
+              ]
+            },
+            "save": {
+              "ability": "str",
+              "dc": 15,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8274,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:28:08+00:00"
+  },
+  "hew-pabtso": {
+    "label": "Hew (PaBTSO)",
+    "hash": "15acae6e9aa6430f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hew",
+          "name": "Hew",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8151,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:28:11+00:00"
+  },
+  "lightbringer-pabtso": {
+    "label": "Lightbringer (PaBTSO)",
+    "hash": "fcd7212b3c4d18c5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lightbringer",
+          "name": "Lightbringer",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "radiant",
+                  "condition": "extra against Undead"
+                }
+              ]
+            }
+          },
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8273,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:24:37+00:00"
+  },
+  "luminous-war-pick-pabtso": {
+    "label": "Luminous War Pick (PaBTSO)",
+    "hash": "ac11a5c9c802dfd0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8299,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:24:44+00:00"
+  },
+  "mind-crystal-careful-pabtso": {
+    "label": "Mind Crystal (Careful) (PaBTSO)",
+    "hash": "1630f9eba3eb9a66",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "modify-spell",
+          "name": "Modify Spell",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8781,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:24:50+00:00"
+  },
+  "mind-crystal-distant-pabtso": {
+    "label": "Mind Crystal (Distant) (PaBTSO)",
+    "hash": "3aff873035366ec1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "modify-spell",
+          "name": "Modify Spell",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8334,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:24:56+00:00"
+  },
+  "mind-crystal-empowered-pabtso": {
+    "label": "Mind Crystal (Empowered) (PaBTSO)",
+    "hash": "23060c3ddec26b29",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "modify-spell",
+          "name": "Modify Spell",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8297,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:25:00+00:00"
+  },
+  "mind-crystal-extended-pabtso": {
+    "label": "Mind Crystal (Extended) (PaBTSO)",
+    "hash": "6c568a2ea3d05f94",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "modify-spell",
+          "name": "Modify Spell",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8285,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:25:03+00:00"
+  },
+  "mind-crystal-heightened-pabtso": {
+    "label": "Mind Crystal (Heightened) (PaBTSO)",
+    "hash": "86233a3bc2f6e5a0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "modify-spell",
+          "name": "Modify Spell",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8259,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:25:07+00:00"
+  },
+  "mind-crystal-quickened-pabtso": {
+    "label": "Mind Crystal (Quickened) (PaBTSO)",
+    "hash": "c99d84c0ddafd3ce",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "modify-spell",
+          "name": "Modify Spell",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8395,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:25:11+00:00"
+  },
+  "mind-crystal-subtle-pabtso": {
+    "label": "Mind Crystal (Subtle) (PaBTSO)",
+    "hash": "8547d57011f8917e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "modify-spell",
+          "name": "Modify Spell",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8196,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:25:15+00:00"
+  },
+  "mindblasting-cap-pabtso": {
+    "label": "Mindblasting Cap (PaBTSO)",
+    "hash": "c0f754ce45f9911e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mindblasting-cap",
+          "name": "Mindblasting Cap",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "60-foot cone",
+            "save": {
+              "ability": "int",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "5d8",
+                  "type": "psychic"
+                }
+              ],
+              "conditions": [
+                "stunned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8252,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:25:17+00:00"
+  },
+  "mindguard-crown-pabtso": {
+    "label": "Mindguard Crown (PaBTSO)",
+    "hash": "1afbba79e983fc11",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mindguard-crown",
+          "name": "Mindguard Crown",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8021,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:25:20+00:00"
+  },
+  "mudslick-tower-pabtso": {
+    "label": "Mudslick Tower (PaBTSO)",
+    "hash": "bbfaafa535e62dd3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mudslick-tower",
+          "name": "Mudslick Tower",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot square",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "10d10",
+                  "type": "bludgeoning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9186,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:25:23+00:00"
+  },
+  "netherese-ring-of-protection-pabtso": {
+    "label": "Netherese Ring of Protection (PaBTSO)",
+    "hash": "50b020fc6ac489fd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "netherese-ring-of-protection",
+          "name": "Netherese Ring of Protection",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8262,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:25:30+00:00"
+  },
+  "potion-of-psionic-fortitude-pabtso": {
+    "label": "Potion of Psionic Fortitude (PaBTSO)",
+    "hash": "5ca52f0bb8b06135",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-psionic-fortitude",
+          "name": "Potion of Psionic Fortitude",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8174,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:25:33+00:00"
+  },
+  "ring-of-the-orator-pabtso": {
+    "label": "Ring of the Orator (PaBTSO)",
+    "hash": "ef3a819f06c2c72e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ring-of-the-orator",
+          "name": "Ring of the Orator",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "1 mile"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8256,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:25:37+00:00"
+  },
+  "spider-staff-pabtso": {
+    "label": "Spider Staff (PaBTSO)",
+    "hash": "8903cb74b3c73ab1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spider-staff",
+          "name": "Spider Staff",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "poison"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8291,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:25:40+00:00"
+  },
+  "staff-of-defense-pabtso": {
+    "label": "Staff of Defense (PaBTSO)",
+    "hash": "ae3a4298959b93a3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8092,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:25:43+00:00"
+  },
+  "statuette-of-augury-pabtso": {
+    "label": "Statuette of Augury (PaBTSO)",
+    "hash": "c7e845592611ed76",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8320,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:25:44+00:00"
+  }
+}

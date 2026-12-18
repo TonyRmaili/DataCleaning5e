@@ -1,0 +1,429 @@
+{
+  "alchemists-doom-scc": {
+    "label": "Alchemist's Doom (SCC)",
+    "hash": "964cab5a620e7999",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "alchemist-s-doom",
+          "name": "Alchemist's Doom",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "20 ft.",
+            "attack": {
+              "kind": "ranged",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "fire",
+                  "condition": "at the start of each of its turns"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8318,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:31:06+00:00"
+  },
+  "bottle-of-boundless-coffee-scc": {
+    "label": "Bottle of Boundless Coffee (SCC)",
+    "hash": "3c569e79fc0fc7d2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bottle-of-boundless-coffee",
+          "name": "Bottle of Boundless Coffee",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8197,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:31:10+00:00"
+  },
+  "catapult-munition-scc": {
+    "label": "Catapult Munition (SCC)",
+    "hash": "84bd5b84c6666640",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "catapult-munition",
+          "name": "Catapult Munition",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft.",
+            "area": "15-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": 14,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "10d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8263,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:31:13+00:00"
+  },
+  "cuddly-strixhaven-mascot-scc": {
+    "label": "Cuddly Strixhaven Mascot (SCC)",
+    "hash": "7f0a87bef32df667",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "cuddly-strixhaven-mascot",
+          "name": "Cuddly Strixhaven Mascot",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8890,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:31:16+00:00"
+  },
+  "lorehold-primer-scc": {
+    "label": "Lorehold Primer (SCC)",
+    "hash": "1fc7a601b18b444a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lorehold-primer",
+          "name": "Lorehold Primer",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "check.history",
+              "add": "1d4"
+            },
+            {
+              "target": "check.religion",
+              "add": "1d4"
+            }
+          ]
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8860,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:31:24+00:00"
+  },
+  "lorehold-trinket-scc": {
+    "label": "Lorehold Trinket (SCC)",
+    "hash": "f0a4c3a28a893a1e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8083,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:31:32+00:00"
+  },
+  "masque-charm-scc": {
+    "label": "Masque Charm (SCC)",
+    "hash": "fe50e82c8a24dd1c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "masque-charm",
+          "name": "Masque Charm",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8494,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:31:33+00:00"
+  },
+  "murgaxors-elixir-of-life-scc": {
+    "label": "Murgaxor's Elixir of Life (SCC)",
+    "hash": "9702030b8381e536",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "murgaxor-s-elixir-of-life",
+          "name": "Murgaxor's Elixir of Life",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8032,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:31:38+00:00"
+  },
+  "murgaxors-orb-scc": {
+    "label": "Murgaxor's Orb (SCC)",
+    "hash": "05b2ba1731222b98",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "unconsciousness",
+          "name": "Unconsciousness",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "visions-of-terror",
+          "name": "Visions of Terror",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "magical-signature",
+          "name": "Magical Signature",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "common"
+        ],
+        "senses": {
+          "darkvision": 30
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9838,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:31:40+00:00"
+  },
+  "prismari-primer-scc": {
+    "label": "Prismari Primer (SCC)",
+    "hash": "046a8135fb43e59e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "prismari-primer",
+          "name": "Prismari Primer",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8938,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:31:52+00:00"
+  },
+  "prismari-trinket-scc": {
+    "label": "Prismari Trinket (SCC)",
+    "hash": "5ddc277ff4fab822",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8076,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:32:01+00:00"
+  },
+  "quandrix-primer-scc": {
+    "label": "Quandrix Primer (SCC)",
+    "hash": "f36acc0cf37b92e1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "quandrix-primer",
+          "name": "Quandrix Primer",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8464,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:32:02+00:00"
+  },
+  "quandrix-trinket-scc": {
+    "label": "Quandrix Trinket (SCC)",
+    "hash": "cc30b3502f0c3382",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8122,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:32:06+00:00"
+  },
+  "silverquill-primer-scc": {
+    "label": "Silverquill Primer (SCC)",
+    "hash": "fc4e32807ffb24b4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "silverquill-primer",
+          "name": "Silverquill Primer",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8495,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:32:08+00:00"
+  },
+  "silverquill-trinket-scc": {
+    "label": "Silverquill Trinket (SCC)",
+    "hash": "626dfd9fc7b9fc97",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8100,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:32:13+00:00"
+  },
+  "strixhaven-pennant-scc": {
+    "label": "Strixhaven Pennant (SCC)",
+    "hash": "3e0ce363cbccae52",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8232,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:32:15+00:00"
+  },
+  "witherbloom-primer-scc": {
+    "label": "Witherbloom Primer (SCC)",
+    "hash": "fff461888ed10993",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "witherbloom-primer",
+          "name": "Witherbloom Primer",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8515,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:32:19+00:00"
+  },
+  "witherbloom-trinket-scc": {
+    "label": "Witherbloom Trinket (SCC)",
+    "hash": "b10e3fbbc0866ac6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8071,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:32:24+00:00"
+  }
+}

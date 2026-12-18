@@ -1,0 +1,189 @@
+{
+  "distort-value-ai": {
+    "label": "Distort Value (AI)",
+    "hash": "ec375a21b3cd4f7c",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9775,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:57:59+00:00"
+  },
+  "fast-friends-ai": {
+    "label": "Fast Friends (AI)",
+    "hash": "b5c3158d29edfeee",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "fast-friends",
+          "name": "Fast Friends",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "charmed"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9933,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:58:01+00:00"
+  },
+  "gift-of-gab-ai": {
+    "label": "Gift of Gab (AI)",
+    "hash": "7eed161a92ca4fe1",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9778,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:58:04+00:00"
+  },
+  "incite-greed-ai": {
+    "label": "Incite Greed (AI)",
+    "hash": "1eec01e451a35172",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "incite-greed",
+          "name": "Incite Greed",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "charmed"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9821,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:58:08+00:00"
+  },
+  "jims-glowing-coin-ai": {
+    "label": "Jim's Glowing Coin (AI)",
+    "hash": "a6ca6008cea62875",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "jim-s-glowing-coin",
+          "name": "Jim's Glowing Coin",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot radius",
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10032,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:58:11+00:00"
+  },
+  "jims-magic-missile-ai": {
+    "label": "Jim's Magic Missile (AI)",
+    "hash": "d0ef7aec8f631831",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "jim-s-magic-missile",
+          "name": "Jim's Magic Missile",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "2d4",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10121,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:58:16+00:00"
+  },
+  "motivational-speech-ai": {
+    "label": "Motivational Speech (AI)",
+    "hash": "88cccf2c4c85a0ca",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "motivational-speech",
+          "name": "Motivational Speech",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "temp_hp": 5,
+            "temp_hp_per_slot": "5"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "feature 'Motivational Speech'.temp_hp_per_slot: '5' is not dice like '2d6'",
+      "per_slot \"5\" isn't in the higher-level text (this spell doesn't upcast that way)"
+    ],
+    "tokens": 20642,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:58:21+00:00"
+  }
+}

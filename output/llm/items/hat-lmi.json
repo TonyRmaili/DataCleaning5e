@@ -1,0 +1,145 @@
+{
+  "helm-of-disjunction-hat-lmi": {
+    "label": "Helm of Disjunction (HAT-LMI)",
+    "hash": "0093d6d02b56b055",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "magic-item-disjunction",
+          "name": "Magic Item Disjunction",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "spell-disjunction",
+          "name": "Spell Disjunction",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "wave-of-force",
+          "name": "Wave of Force",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot-radius sphere",
+            "save": {
+              "ability": "str",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9145,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:12:44+00:00"
+  },
+  "hither-thither-staff-hat-lmi": {
+    "label": "Hither-Thither Staff (HAT-LMI)",
+    "hash": "e4c74ea532a69763",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hither-thither-staff",
+          "name": "Hither-Thither Staff",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "1,500 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8850,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:12:51+00:00"
+  },
+  "horn-of-beckoning-death-hat-lmi": {
+    "label": "Horn of Beckoning Death (HAT-LMI)",
+    "hash": "656dc07cc1da3f7c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "horn-of-beckoning-death",
+          "name": "Horn of Beckoning Death",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot-radius sphere"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8369,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:12:57+00:00"
+  },
+  "red-wizard-blade-hat-lmi": {
+    "label": "Red Wizard Blade (HAT-LMI)",
+    "hash": "92c634037b95a53a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "red-wizard-blade",
+          "name": "Red Wizard Blade",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "3d12",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8299,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:13:00+00:00"
+  },
+  "tablet-of-reawakening-hat-lmi": {
+    "label": "Tablet of Reawakening (HAT-LMI)",
+    "hash": "473bf4867a42efd1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8026,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:13:22+00:00"
+  }
+}

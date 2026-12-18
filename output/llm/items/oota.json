@@ -1,0 +1,465 @@
+{
+  "dawnbringer-oota": {
+    "label": "Dawnbringer (OotA)",
+    "hash": "debe6cae75956067",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dawnbringer",
+          "name": "Dawnbringer",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "radiant",
+                  "condition": "when you hit an undead"
+                }
+              ]
+            }
+          },
+          "toggle": true
+        },
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "common"
+        ],
+        "senses": {
+          "darkvision": 120
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 20332,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:25:42+00:00"
+  },
+  "gravenhollow-compass-ring-oota": {
+    "label": "Gravenhollow Compass Ring (OotA)",
+    "hash": "be1873575ecc210e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "gravenhollow-compass-ring",
+          "name": "Gravenhollow Compass Ring",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8072,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:26:09+00:00"
+  },
+  "piwafwi-cloak-of-elvenkind-oota": {
+    "label": "Piwafwi (Cloak of Elvenkind) (OotA)",
+    "hash": "3493e44353fb3e81",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "piwafwi-cloak-of-elvenkind",
+          "name": "Piwafwi (Cloak of Elvenkind)",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8484,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:26:11+00:00"
+  },
+  "piwafwi-of-fire-resistance-oota": {
+    "label": "Piwafwi of Fire Resistance (OotA)",
+    "hash": "da3d3fc053c2ef35",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "piwafwi-of-fire-resistance",
+          "name": "Piwafwi of Fire Resistance",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8685,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:26:16+00:00"
+  },
+  "spell-gem-amber-oota": {
+    "label": "Spell Gem (Amber) (OotA)",
+    "hash": "1cd47f7cea669ead",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spell-gem-amber",
+          "name": "Spell Gem (Amber)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9442,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:26:22+00:00"
+  },
+  "spell-gem-bloodstone-oota": {
+    "label": "Spell Gem (Bloodstone) (OotA)",
+    "hash": "a93f91f670b1f4b5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spell-gem-bloodstone",
+          "name": "Spell Gem (Bloodstone)",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9588,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:26:31+00:00"
+  },
+  "spell-gem-diamond-oota": {
+    "label": "Spell Gem (Diamond) (OotA)",
+    "hash": "20e123ced072f3f5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spell-gem-diamond",
+          "name": "Spell Gem (Diamond)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8984,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:26:40+00:00"
+  },
+  "spell-gem-jade-oota": {
+    "label": "Spell Gem (Jade) (OotA)",
+    "hash": "23ee6c0b333f24e1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spell-gem-jade",
+          "name": "Spell Gem (Jade)",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9584,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:26:46+00:00"
+  },
+  "spell-gem-lapis-lazuli-oota": {
+    "label": "Spell Gem (Lapis lazuli) (OotA)",
+    "hash": "24f02407b1921dfb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spell-gem-lapis-lazuli",
+          "name": "Spell Gem (Lapis lazuli)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8814,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:26:57+00:00"
+  },
+  "spell-gem-obsidian-oota": {
+    "label": "Spell Gem (Obsidian) (OotA)",
+    "hash": "702002faede2b65f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spell-gem-obsidian",
+          "name": "Spell Gem (Obsidian)",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9540,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:27:02+00:00"
+  },
+  "spell-gem-quartz-oota": {
+    "label": "Spell Gem (Quartz) (OotA)",
+    "hash": "142ae2a9b0ec81a7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spell-gem-quartz",
+          "name": "Spell Gem (Quartz)",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9318,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:27:12+00:00"
+  },
+  "spell-gem-ruby-oota": {
+    "label": "Spell Gem (Ruby) (OotA)",
+    "hash": "eaf87c3c78872996",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spell-gem-ruby",
+          "name": "Spell Gem (Ruby)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9409,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:27:21+00:00"
+  },
+  "spell-gem-star-ruby-oota": {
+    "label": "Spell Gem (Star ruby) (OotA)",
+    "hash": "5a1bb3a4d55673bf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spell-gem-star-ruby",
+          "name": "Spell Gem (Star ruby)",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9538,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:27:30+00:00"
+  },
+  "spell-gem-topaz-oota": {
+    "label": "Spell Gem (Topaz) (OotA)",
+    "hash": "a2913fe24eb6a093",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spell-gem-topaz",
+          "name": "Spell Gem (Topaz)",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9525,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:27:40+00:00"
+  },
+  "stonespeaker-crystal-oota": {
+    "label": "Stonespeaker Crystal (OotA)",
+    "hash": "35b0da85edc6ae5b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "stonespeaker-crystal",
+          "name": "Stonespeaker Crystal",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8465,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:27:50+00:00"
+  },
+  "wand-of-viscid-globs-oota": {
+    "label": "Wand of Viscid Globs (OotA)",
+    "hash": "1c56109ca7819935",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wand-of-viscid-globs",
+          "name": "Wand of Viscid Globs",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft.",
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8556,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:27:54+00:00"
+  },
+  "hooked-shortspear-oota": {
+    "label": "Hooked Shortspear (OotA)",
+    "hash": "835a422b30caed10",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hooked-shortspear",
+          "name": "Hooked Shortspear",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "str",
+              "dc": "8 + str_mod + pb",
+              "on_success": "none",
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8473,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:11+00:00"
+  },
+  "light-repeating-crossbow-oota": {
+    "label": "Light Repeating Crossbow (OotA)",
+    "hash": "1231266ddb2fe871",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "light-repeating-crossbow",
+          "name": "Light Repeating Crossbow",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8158,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:16+00:00"
+  }
+}

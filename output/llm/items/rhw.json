@@ -1,0 +1,101 @@
+{
+  "ebonbane-rhw": {
+    "label": "Ebonbane (RHW)",
+    "hash": "51c1364378533672",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bound-to-the-shadowlands",
+          "name": "Bound to the Shadowlands",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "insatiable-rage",
+          "name": "Insatiable Rage",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "magic-weapon",
+          "name": "Magic Weapon",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "necrotic",
+                  "condition": "when you hit a Celestial or a Humanoid"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "ebonbane",
+          "name": "Ebonbane",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "destroying-ebonbane",
+          "name": "Destroying Ebonbane",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "common"
+        ],
+        "senses": {
+          "truesight": 120
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 10004,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:29:17+00:00"
+  },
+  "harkons-bite-rhw": {
+    "label": "Harkon's Bite (RHW)",
+    "hash": "5011505659c4f143",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "harkon-s-bite",
+          "name": "Harkon's Bite",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8572,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:29:29+00:00"
+  }
+}

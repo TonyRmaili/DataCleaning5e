@@ -1,0 +1,358 @@
+{
+  "blue-dragon-mask-rotos": {
+    "label": "Blue Dragon Mask (RoTOS)",
+    "hash": "3348127d5bbb464c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "damage-absorption",
+          "name": "Damage Absorption",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "draconic-majesty",
+          "name": "Draconic Majesty",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "ac",
+              "add": "cha_mod",
+              "requires": [
+                "no_armor"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dragon-breath",
+          "name": "Dragon Breath",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dragon-sight",
+          "name": "Dragon Sight",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dragon-tongue",
+          "name": "Dragon Tongue",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "legendary-resistance",
+          "name": "Legendary Resistance",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "lingering-shock",
+          "name": "Lingering Shock",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "draconic"
+        ],
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9921,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:29:57+00:00"
+  },
+  "green-dragon-mask-rotos": {
+    "label": "Green Dragon Mask (RoTOS)",
+    "hash": "736bc5e3f462ae3b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "damage-absorption",
+          "name": "Damage Absorption",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "draconic-majesty",
+          "name": "Draconic Majesty",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "ac",
+              "add": "cha_mod",
+              "requires": [
+                "no_armor"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dragon-breath",
+          "name": "Dragon Breath",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dragon-sight",
+          "name": "Dragon Sight",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "senses": {
+                "blindsight": 30
+              }
+            }
+          }
+        },
+        {
+          "id": "dragon-tongue",
+          "name": "Dragon Tongue",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "legendary-resistance",
+          "name": "Legendary Resistance",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "water-breathing",
+          "name": "Water Breathing",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "draconic"
+        ],
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9710,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:30:09+00:00"
+  },
+  "red-dragon-mask-rotos": {
+    "label": "Red Dragon Mask (RoTOS)",
+    "hash": "7a1833a32bd7c036",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "damage-absorption",
+          "name": "Damage Absorption",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "draconic-majesty",
+          "name": "Draconic Majesty",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "ac",
+              "add": "cha_mod",
+              "requires": [
+                "no_armor"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dragon-breath",
+          "name": "Dragon Breath",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dragon-sight",
+          "name": "Dragon Sight",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "senses": {
+                "blindsight": 30
+              }
+            }
+          }
+        },
+        {
+          "id": "dragon-tongue",
+          "name": "Dragon Tongue",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "legendary-resistance",
+          "name": "Legendary Resistance",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "dragon-fire",
+          "name": "Dragon Fire",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "draconic"
+        ],
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9498,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:30:21+00:00"
+  },
+  "white-dragon-mask-rotos": {
+    "label": "White Dragon Mask (RoTOS)",
+    "hash": "8a01124b4de3df62",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "damage-absorption",
+          "name": "Damage Absorption",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "draconic-majesty",
+          "name": "Draconic Majesty",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "ac",
+              "add": "cha_mod",
+              "requires": [
+                "no_armor"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dragon-breath",
+          "name": "Dragon Breath",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dragon-sight",
+          "name": "Dragon Sight",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "senses": {
+                "blindsight": 30
+              }
+            }
+          }
+        },
+        {
+          "id": "dragon-tongue",
+          "name": "Dragon Tongue",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "legendary-resistance",
+          "name": "Legendary Resistance",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "winter-s-fury",
+          "name": "Winter's Fury",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "cold",
+                  "condition": "While your current hit points are equal to or less than half your hit point maximum"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "draconic"
+        ],
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9774,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:30:31+00:00"
+  }
+}

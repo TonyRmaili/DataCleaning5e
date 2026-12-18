@@ -1,0 +1,496 @@
+{
+  "adventurers-ring-frhof": {
+    "label": "Adventurer's Ring (FRHoF)",
+    "hash": "4fe1176176a093bf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "adventurer-s-ring",
+          "name": "Adventurer's Ring",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8380,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:41+00:00"
+  },
+  "axe-beak-frhof": {
+    "label": "Axe Beak (FRHoF)",
+    "hash": "a436d9069bc89abd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7936,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:45+00:00"
+  },
+  "bright-fungal-cloak-frhof": {
+    "label": "Bright Fungal Cloak (FRHoF)",
+    "hash": "ac0116b538526c4a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8227,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:47+00:00"
+  },
+  "covered-wagon-frhof": {
+    "label": "Covered Wagon (FRHoF)",
+    "hash": "6ca37d75ef45ccba",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "covered-wagon",
+          "name": "Covered Wagon",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8034,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:50+00:00"
+  },
+  "cult-of-the-dragon-trinket-frhof": {
+    "label": "Cult of the Dragon Trinket (FRHoF)",
+    "hash": "2ecbfa5c271032e7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8023,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:52+00:00"
+  },
+  "desert-clothing-frhof": {
+    "label": "Desert Clothing (FRHoF)",
+    "hash": "84a370af2bee3ac0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "desert-clothing",
+          "name": "Desert Clothing",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7990,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:53+00:00"
+  },
+  "devil-mask-frhof": {
+    "label": "Devil Mask (FRHoF)",
+    "hash": "a2b1ab1a962a8a17",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "devil-mask",
+          "name": "Devil Mask",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8025,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:55+00:00"
+  },
+  "emerald-enclave-trinket-frhof": {
+    "label": "Emerald Enclave Trinket (FRHoF)",
+    "hash": "cd9738a9fe1219e9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8034,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:57+00:00"
+  },
+  "flying-snake-frhof": {
+    "label": "Flying Snake (FRHoF)",
+    "hash": "efd5c20a17bf97de",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7947,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:10:59+00:00"
+  },
+  "garb-of-light-and-shadow-frhof": {
+    "label": "Garb of Light and Shadow (FRHoF)",
+    "hash": "95acc35f47b1a932",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "garb-of-light-and-shadow",
+          "name": "Garb of Light and Shadow",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8045,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:11:00+00:00"
+  },
+  "genie-robe-frhof": {
+    "label": "Genie Robe (FRHoF)",
+    "hash": "9de2c7ccc1ea81bb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "genie-robe",
+          "name": "Genie Robe",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8020,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:11:02+00:00"
+  },
+  "harper-trinket-frhof": {
+    "label": "Harper Trinket (FRHoF)",
+    "hash": "835f09a5d60957c1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8006,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:11:05+00:00"
+  },
+  "locking-spellbook-frhof": {
+    "label": "Locking Spellbook (FRHoF)",
+    "hash": "c82246843f41ccef",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "locking-spellbook",
+          "name": "Locking Spellbook",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8162,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:11:06+00:00"
+  },
+  "lords-alliance-trinket-frhof": {
+    "label": "Lords' Alliance Trinket (FRHoF)",
+    "hash": "47ee6e3629c48727",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8035,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:11:08+00:00"
+  },
+  "monster-camouflage-frhof": {
+    "label": "Monster Camouflage (FRHoF)",
+    "hash": "3475177f57fdcdc6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "monster-camouflage",
+          "name": "Monster Camouflage",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8074,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:11:10+00:00"
+  },
+  "order-of-the-gauntlet-trinket-frhof": {
+    "label": "Order of the Gauntlet Trinket (FRHoF)",
+    "hash": "a1a16470669348ea",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8025,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:11:12+00:00"
+  },
+  "prosthetic-limb-frhof": {
+    "label": "Prosthetic Limb (FRHoF)",
+    "hash": "0a5cdb2e8898b2c2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "prosthetic-limb",
+          "name": "Prosthetic Limb",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8294,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:11:14+00:00"
+  },
+  "purple-dragon-knight-trinket-frhof": {
+    "label": "Purple Dragon Knight Trinket (FRHoF)",
+    "hash": "655c5bf005e1d4a8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8046,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:11:17+00:00"
+  },
+  "red-wizard-trinket-frhof": {
+    "label": "Red Wizard Trinket (FRHoF)",
+    "hash": "b509d0bcde431f9c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8023,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:11:19+00:00"
+  },
+  "sled-dog-frhof": {
+    "label": "Sled Dog (FRHoF)",
+    "hash": "ba8798c5656725cb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sled-dog",
+          "name": "Sled Dog",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8060,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:11:21+00:00"
+  },
+  "thayan-spell-tattoo-frhof": {
+    "label": "Thayan Spell Tattoo (FRHoF)",
+    "hash": "0da0bb5ea60cfdf2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "thayan-spell-tattoo",
+          "name": "Thayan Spell Tattoo",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8760,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:11:23+00:00"
+  },
+  "warm-fungal-clothing-frhof": {
+    "label": "Warm Fungal Clothing (FRHoF)",
+    "hash": "5fdf6409071f4fed",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "warm-fungal-clothing",
+          "name": "Warm Fungal Clothing",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8115,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:11:28+00:00"
+  },
+  "winter-camouflage-frhof": {
+    "label": "Winter Camouflage (FRHoF)",
+    "hash": "ecf41928d7ddc59f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "winter-camouflage",
+          "name": "Winter Camouflage",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8033,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:11:31+00:00"
+  },
+  "zhentarim-trinket-frhof": {
+    "label": "Zhentarim Trinket (FRHoF)",
+    "hash": "fd2045c1496bb5a2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8036,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:11:33+00:00"
+  },
+  "bandore-frhof": {
+    "label": "Bandore (FRHoF)",
+    "hash": "78b10b5d2a1f504a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-10T09:55:11+00:00"
+  },
+  "cittern-frhof": {
+    "label": "Cittern (FRHoF)",
+    "hash": "e8acf43817e94169",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-10T09:55:11+00:00"
+  },
+  "yarting-frhof": {
+    "label": "Yarting (FRHoF)",
+    "hash": "9f305e3922587a0b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-10T09:55:11+00:00"
+  }
+}

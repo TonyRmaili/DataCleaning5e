@@ -1,0 +1,17 @@
+{
+  "homunculus-servant-efa": {
+    "label": "Homunculus Servant (EFA)",
+    "hash": "3ec42c953fd7a548",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9772,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:55:38+00:00"
+  }
+}

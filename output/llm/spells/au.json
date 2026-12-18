@@ -1,0 +1,1038 @@
+{
+  "aura-of-evasion-au": {
+    "label": "Aura of Evasion (AU)",
+    "hash": "bbc1e271bc9aa042",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9773,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:58:35+00:00"
+  },
+  "battle-familiar-au": {
+    "label": "Battle Familiar (AU)",
+    "hash": "de098011663463e5",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10104,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:58:39+00:00"
+  },
+  "catnap-au": {
+    "label": "Catnap (AU)",
+    "hash": "312a9ff31d754fbe",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9724,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:58:42+00:00"
+  },
+  "detonate-au": {
+    "label": "Detonate (AU)",
+    "hash": "84fa6c52646aaf2c",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "detonate",
+          "name": "Detonate",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "60-foot emanation",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "10d10",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10294,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:58:45+00:00"
+  },
+  "disruptive-tune-au": {
+    "label": "Disruptive Tune (AU)",
+    "hash": "277ac90b04ef662e",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "disruptive-tune",
+          "name": "Disruptive Tune",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9762,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:58:52+00:00"
+  },
+  "distorted-distance-au": {
+    "label": "Distorted Distance (AU)",
+    "hash": "2535ae376dd26898",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "dizzying-elongation",
+          "name": "Dizzying Elongation",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "60-foot-radius sphere",
+            "save": {
+              "ability": "int",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "2d10",
+                  "type": "psychic"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "shortened-space",
+          "name": "Shortened Space",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "speed.walk",
+                "add": 20
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10529,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:58:55+00:00"
+  },
+  "dueling-ground-au": {
+    "label": "Dueling Ground (AU)",
+    "hash": "fb282ae0d7a21e82",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9818,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:59:03+00:00"
+  },
+  "enervation-au": {
+    "label": "Enervation (AU)",
+    "hash": "fc5af24592c7caa2",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "enervation",
+          "name": "Enervation",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "damage": [
+              {
+                "dice": "2d8",
+                "type": "necrotic",
+                "condition": "on subsequent turns"
+              }
+            ],
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d8",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 21766,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:59:05+00:00"
+  },
+  "entrancing-mirrors-au": {
+    "label": "Entrancing Mirrors (AU)",
+    "hash": "dda2f9f231338846",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "entrancing-mirrors",
+          "name": "Entrancing Mirrors",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "int",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "7d6",
+                  "type": "psychic"
+                }
+              ],
+              "conditions": [
+                "stunned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9863,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:59:24+00:00"
+  },
+  "festering-blast-au": {
+    "label": "Festering Blast (AU)",
+    "hash": "10fcba7ffa9af50b",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "festering-blast",
+          "name": "Festering Blast",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "60-foot-long, 10-foot-wide line",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "4d10",
+                  "type": "necrotic"
+                },
+                {
+                  "dice": "2d10",
+                  "type": "poison",
+                  "condition": "at the start of each of its turns while Poisoned by this spell"
+                }
+              ],
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 20754,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:59:28+00:00"
+  },
+  "fractured-awareness-au": {
+    "label": "Fractured Awareness (AU)",
+    "hash": "3b05f432b5a38d7c",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "fractured-awareness",
+          "name": "Fractured Awareness",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "int",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "12d10",
+                  "type": "psychic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9831,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:59:42+00:00"
+  },
+  "grave-ground-au": {
+    "label": "Grave Ground (AU)",
+    "hash": "d971768ac64b675e",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "grave-ground",
+          "name": "Grave Ground",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "up to four 10-foot squares",
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "type": "necrotic",
+                  "per_slot": "1d6"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "per_slot \"1d6\" isn't in the higher-level text (this spell doesn't upcast that way)"
+    ],
+    "tokens": 20395,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:59:45+00:00"
+  },
+  "hindsight-au": {
+    "label": "Hindsight (AU)",
+    "hash": "e238cdf14b63b6b3",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9588,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:52:58+00:00"
+  },
+  "illusory-dragon-au": {
+    "label": "Illusory Dragon (AU)",
+    "hash": "72795c3af42fc031",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "illusory-dragon",
+          "name": "Illusory Dragon",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "frightened"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 22362,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:53:05+00:00"
+  },
+  "inflict-doubt-au": {
+    "label": "Inflict Doubt (AU)",
+    "hash": "e0b85c7345504bf1",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "inflict-doubt",
+          "name": "Inflict Doubt",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9737,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:53:31+00:00"
+  },
+  "invulnerability-au": {
+    "label": "Invulnerability (AU)",
+    "hash": "f0e984dd78365089",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "invulnerability",
+          "name": "Invulnerability",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "immune": [
+                  "acid",
+                  "bludgeoning",
+                  "cold",
+                  "fire",
+                  "force",
+                  "lightning",
+                  "necrotic",
+                  "piercing",
+                  "poison",
+                  "psychic",
+                  "radiant",
+                  "slashing",
+                  "thunder",
+                  "weapon"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10157,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:53:34+00:00"
+  },
+  "iron-body-au": {
+    "label": "Iron Body (AU)",
+    "hash": "525c57363d56561a",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "iron-body",
+          "name": "Iron Body",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "bludgeoning",
+                  "fire",
+                  "piercing",
+                  "slashing"
+                ],
+                "immune": [
+                  "poison"
+                ],
+                "condition_immune": [
+                  "paralyzed",
+                  "petrified",
+                  "poisoned"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9794,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:53:41+00:00"
+  },
+  "lightning-ring-au": {
+    "label": "Lightning Ring (AU)",
+    "hash": "e8b51e130848d9c6",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "lightning-ring",
+          "name": "Lightning Ring",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "area": "10-foot emanation",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "lightning"
+                },
+                {
+                  "dice": "3d6",
+                  "type": "thunder"
+                }
+              ],
+              "conditions": [
+                "deafened"
+              ]
+            }
+          }
+        },
+        {
+          "id": "lightning-ring-line",
+          "name": "Lightning Ring (Line)",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "60-foot-long, 5-foot-wide line",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "type": "lightning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "feature 'Lightning Ring (Line)': no **Lightning Ring (Line).** paragraph in the text"
+    ],
+    "tokens": 21465,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:53:45+00:00"
+  },
+  "moment-of-prescience-au": {
+    "label": "Moment of Prescience (AU)",
+    "hash": "727fbd80ebace805",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9767,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:54:04+00:00"
+  },
+  "mordenkainens-lucubration-au": {
+    "label": "Mordenkainen's Lucubration (AU)",
+    "hash": "c5b3e9052ffb6a0b",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9657,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:54:08+00:00"
+  },
+  "negative-energy-flood-au": {
+    "label": "Negative Energy Flood (AU)",
+    "hash": "5097177256f8a457",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "negative-energy-flood",
+          "name": "Negative Energy Flood",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "temp_hp": "3d10",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "bonus": 25,
+                  "type": "necrotic",
+                  "condition": "if the target isn't Undead",
+                  "per_slot": "1d10"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "per_slot \"1d10\" isn't in the higher-level text (this spell doesn't upcast that way)"
+    ],
+    "tokens": 20513,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:54:11+00:00"
+  },
+  "power-word-pain-au": {
+    "label": "Power Word Pain (AU)",
+    "hash": "064092eb65aeaf12",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "power-word-pain",
+          "name": "Power Word Pain",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "damage": [
+              {
+                "dice": "6d8",
+                "type": "force"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10054,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:54:23+00:00"
+  },
+  "reweave-fate-au": {
+    "label": "Reweave Fate (AU)",
+    "hash": "9aa8b92b6aaa1749",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "reweave-fate",
+          "name": "Reweave Fate",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "range": "60 ft.",
+            "temp_hp": "6d10"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9798,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:54:28+00:00"
+  },
+  "spirit-lantern-au": {
+    "label": "Spirit Lantern (AU)",
+    "hash": "874ea9f11b77e15f",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "drain-life",
+          "name": "Drain Life",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "60 ft.",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d8",
+                  "bonus": "spell_mod",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "repair-undead",
+          "name": "Repair Undead",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "60 ft.",
+            "heal": "4d8 + spell_mod"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10174,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:54:32+00:00"
+  },
+  "summon-dinosaur-au": {
+    "label": "Summon Dinosaur (AU)",
+    "hash": "3530cc4d1d30ebe9",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9721,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:54:37+00:00"
+  },
+  "summon-plant-au": {
+    "label": "Summon Plant (AU)",
+    "hash": "23f09276c6e98dbe",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9712,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:54:39+00:00"
+  },
+  "transfix-au": {
+    "label": "Transfix (AU)",
+    "hash": "d1588a34c9c17394",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "transfix",
+          "name": "Transfix",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft.",
+            "damage": [
+              {
+                "dice": "4d8",
+                "type": "psychic",
+                "condition": "if the Charmed creature ends its turn within 5 feet of you"
+              }
+            ],
+            "save": {
+              "ability": "cha",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "charmed",
+                "incapacitated"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 21257,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:54:41+00:00"
+  },
+  "uncertain-footing-au": {
+    "label": "Uncertain Footing (AU)",
+    "hash": "7ff83c5686e60e46",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "uncertain-footing",
+          "name": "Uncertain Footing",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "int",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9781,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:54:59+00:00"
+  },
+  "vision-of-elapsing-eons-au": {
+    "label": "Vision of Elapsing Eons (AU)",
+    "hash": "f3ca3aa88871c2aa",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "vision-of-elapsing-eons",
+          "name": "Vision of Elapsing Eons",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "int",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "10d12",
+                  "type": "psychic"
+                }
+              ],
+              "conditions": [
+                "paralyzed",
+                "exhaustion"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9942,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:55:02+00:00"
+  },
+  "wail-of-the-banshee-au": {
+    "label": "Wail of the Banshee (AU)",
+    "hash": "cc6af98d39aa6cae",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "wail-of-the-banshee",
+          "name": "Wail of the Banshee",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "12d10",
+                  "type": "psychic"
+                }
+              ],
+              "conditions": [
+                "deafened"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9887,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:55:07+00:00"
+  },
+  "waves-of-exhaustion-au": {
+    "label": "Waves of Exhaustion (AU)",
+    "hash": "f1a63d1433bba4b7",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "waves-of-exhaustion",
+          "name": "Waves of Exhaustion",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "area": "60-foot cone",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9884,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:55:10+00:00"
+  },
+  "wither-and-bloom-au": {
+    "label": "Wither and Bloom (AU)",
+    "hash": "5c3f9820ce34dec3",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "wither-and-bloom",
+          "name": "Wither and Bloom",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "10-foot-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "necrotic",
+                  "per_slot": "1d6"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "per_slot \"1d6\" isn't in the higher-level text (this spell doesn't upcast that way)"
+    ],
+    "tokens": 20403,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:55:15+00:00"
+  },
+  "zone-of-amicability-au": {
+    "label": "Zone of Amicability (AU)",
+    "hash": "f2079deb66419473",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9665,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:55:25+00:00"
+  }
+}

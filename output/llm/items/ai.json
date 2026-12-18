@@ -1,0 +1,835 @@
+{
+  "cartographers-map-case-ai": {
+    "label": "Cartographer's Map Case (AI)",
+    "hash": "76b57c7cb1938fc1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "map-of-shortcuts",
+          "name": "Map of Shortcuts",
+          "level": 3,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          }
+        },
+        {
+          "id": "map-of-the-moment",
+          "name": "Map of the Moment",
+          "level": 3,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8945,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:08:48+00:00"
+  },
+  "chronolometer-ai": {
+    "label": "Chronolometer (AI)",
+    "hash": "4d56f2df4c839928",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "time-bandit",
+          "name": "Time Bandit",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "fate-swap",
+          "name": "Fate Swap",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8935,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:08:54+00:00"
+  },
+  "coin-of-decisionry-ai": {
+    "label": "Coin of Decisionry (AI)",
+    "hash": "d416331027a9bcfd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "coin-of-decisionry",
+          "name": "Coin of Decisionry",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "10 ft."
+          }
+        },
+        {
+          "id": "better-odds",
+          "name": "Better Odds",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9004,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:09:00+00:00"
+  },
+  "dimensional-loop-ai": {
+    "label": "Dimensional Loop (AI)",
+    "hash": "f409155fb4e1577c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dimensional-loop",
+          "name": "Dimensional Loop",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dimensional-cloak",
+          "name": "Dimensional Cloak",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "toggle": {
+            "uses_charge": true
+          }
+        },
+        {
+          "id": "fold-space",
+          "name": "Fold Space",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9858,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:09:07+00:00"
+  },
+  "documancy-satchel-ai": {
+    "label": "Documancy Satchel (AI)",
+    "hash": "130fd07d29ee832f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "satchel-of-holding",
+          "name": "Satchel of Holding",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "scroll-humidor",
+          "name": "Scroll Humidor",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9628,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:09:20+00:00"
+  },
+  "elder-cartographers-glossography-ai": {
+    "label": "Elder Cartographer's Glossography (AI)",
+    "hash": "c8a89782cb7eb822",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "elder-cartographer-s-glossography",
+          "name": "Elder Cartographer's Glossography",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8053,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:09:32+00:00"
+  },
+  "failed-experiment-wand-ai": {
+    "label": "Failed Experiment Wand (AI)",
+    "hash": "0bc17dbc6734ddd7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8168,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:09:35+00:00"
+  },
+  "far-gear-ai": {
+    "label": "Far Gear (AI)",
+    "hash": "788d9a32a02f959d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "far-gear",
+          "name": "Far Gear",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "aberrant-ally",
+          "name": "Aberrant Ally",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "unnatural-bane",
+          "name": "Unnatural Bane",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9529,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:09:38+00:00"
+  },
+  "living-loot-satchel-ai": {
+    "label": "Living Loot Satchel (AI)",
+    "hash": "3f8da7c90766aff3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "living-loot-satchel",
+          "name": "Living Loot Satchel",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "secret-satchel",
+          "name": "Secret Satchel",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "that-thing-you-need",
+          "name": "That Thing You Need",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 5,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10706,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:09:49+00:00"
+  },
+  "obviators-lenses-ai": {
+    "label": "Obviator's Lenses (AI)",
+    "hash": "4ad5b9429bfd5444",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "obviator-s-lenses",
+          "name": "Obviator's Lenses",
+          "level": 1,
+          "category": "bonus_actions"
+        },
+        {
+          "id": "enhanced-lenses",
+          "name": "Enhanced Lenses",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "any"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19018,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:10:05+00:00"
+  },
+  "occultant-abacus-ai": {
+    "label": "Occultant Abacus (AI)",
+    "hash": "163025a123d6c2e4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "read-the-kill",
+          "name": "Read the Kill",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          }
+        },
+        {
+          "id": "eldritch-occultant",
+          "name": "Eldritch Occultant",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "bring-out-your-dead",
+          "name": "Bring Out Your Dead",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "bead-of-instant-karma",
+          "name": "Bead of Instant Karma",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "bead-of-diverted-karma",
+          "name": "Bead of Diverted Karma",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "correct-the-balance",
+          "name": "Correct the Balance",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 11045,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:10:28+00:00"
+  },
+  "orrery-of-the-wanderer-ai": {
+    "label": "Orrery of the Wanderer (AI)",
+    "hash": "868cb71e3c8dccd2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "future-echoes",
+          "name": "Future Echoes",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "ac",
+              "add": 1
+            }
+          ]
+        },
+        {
+          "id": "into-the-void",
+          "name": "Into the Void",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8956,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:10:45+00:00"
+  },
+  "piercer-ai": {
+    "label": "Piercer (AI)",
+    "hash": "411d6e0e535f572e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "piercer",
+          "name": "Piercer",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8135,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:10:48+00:00"
+  },
+  "portfolio-keeper-ai": {
+    "label": "Portfolio Keeper (AI)",
+    "hash": "fd1e2b199b4959c3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "portfolio-keeper",
+          "name": "Portfolio Keeper",
+          "level": 1,
+          "category": "bonus_actions"
+        },
+        {
+          "id": "cards-of-sending",
+          "name": "Cards of Sending",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "charming-introduction",
+          "name": "Charming Introduction",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9485,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:10:51+00:00"
+  },
+  "rotor-of-return-ai": {
+    "label": "Rotor of Return (AI)",
+    "hash": "b828ad051e82bc40",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "rotor-of-return",
+          "name": "Rotor of Return",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "borrow-object",
+          "name": "Borrow Object",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "recall-code",
+          "name": "Recall Code",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "500 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9007,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:11:01+00:00"
+  },
+  "sending-stone-ai": {
+    "label": "Sending Stone (AI)",
+    "hash": "4540019623c9f8cf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sending-stone",
+          "name": "Sending Stone",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "rumor-mill",
+          "name": "Rumor Mill",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "improved-rumor-mill",
+          "name": "Improved Rumor Mill",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9330,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:11:08+00:00"
+  },
+  "spyglass-of-clairvoyance-ai": {
+    "label": "Spyglass of Clairvoyance (AI)",
+    "hash": "d4fd8a40665f5610",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spyglass-of-clairvoyance",
+          "name": "Spyglass of Clairvoyance",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "1 mile",
+            "area": "within 3 miles of chosen point"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8525,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:11:16+00:00"
+  },
+  "timepiece-of-travel-ai": {
+    "label": "Timepiece of Travel (AI)",
+    "hash": "5ed68be70c294338",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "timepiece-of-travel",
+          "name": "Timepiece of Travel",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "turn-by-turn-directions",
+          "name": "Turn-by-Turn Directions",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "10 miles"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9449,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:11:21+00:00"
+  },
+  "travel-alchemical-kit-ai": {
+    "label": "Travel Alchemical Kit (AI)",
+    "hash": "59f7ccb60d0eba13",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "travel-alchemical-kit",
+          "name": "Travel Alchemical Kit",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "tools": [
+          "poisoners_kit"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 8238,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:11:31+00:00"
+  },
+  "trinket-ai": {
+    "label": "Trinket (AI)",
+    "hash": "3c28a5e4aaf620ae",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9246,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:11:34+00:00"
+  },
+  "voting-kit-ai": {
+    "label": "Voting Kit (AI)",
+    "hash": "1d72054b6250dcb1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "voting-kit",
+          "name": "Voting Kit",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8763,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:11:36+00:00"
+  },
+  "wheel-of-stars-ai": {
+    "label": "Wheel of Stars (AI)",
+    "hash": "d21805c8ce27624b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "portent-of-the-stars",
+          "name": "Portent of the Stars",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8382,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:11:43+00:00"
+  },
+  "whisper-jar-ai": {
+    "label": "Whisper Jar (AI)",
+    "hash": "ca44e4cdf3107088",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "whisper-jar",
+          "name": "Whisper Jar",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "whispered-encyclopedia",
+          "name": "Whispered Encyclopedia",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "whispered-warnings",
+          "name": "Whispered Warnings",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9569,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:11:47+00:00"
+  },
+  "mithral-1-armor-ai": {
+    "label": "Mithral +1 Armor (AI)",
+    "hash": "f053f907b7aabbc8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mithral-1-armor",
+          "name": "Mithral +1 Armor",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8124,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:49+00:00"
+  },
+  "vicious-1-weapon-ai": {
+    "label": "Vicious +1 Weapon (AI)",
+    "hash": "9b049e2c85ef974a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "vicious-1-weapon",
+          "name": "Vicious +1 Weapon",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "bonus": 7,
+                  "type": "weapon",
+                  "condition": "when you roll a 20 with this magic weapon"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8416,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:52+00:00"
+  }
+}

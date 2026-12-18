@@ -1,0 +1,129 @@
+{
+  "bizas-breath-jttrc": {
+    "label": "Biza's Breath (JttRC)",
+    "hash": "ad73fbd8f13c8243",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "biza-s-breath",
+          "name": "Biza's Breath",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 16,
+              "on_success": "none",
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8419,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:18:47+00:00"
+  },
+  "black-ghost-orchid-seed-jttrc": {
+    "label": "Black Ghost Orchid Seed (JttRC)",
+    "hash": "cec29ae18079bec9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "black-ghost-orchid-seed",
+          "name": "Black Ghost Orchid Seed",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 16,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8514,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:18:51+00:00"
+  },
+  "hammock-of-worlds-jttrc": {
+    "label": "Hammock of Worlds (JttRC)",
+    "hash": "f5b71a37a2b47ffd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hammock-of-worlds",
+          "name": "Hammock of Worlds",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8346,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:18:56+00:00"
+  },
+  "lesser-hammock-of-worlds-jttrc": {
+    "label": "Lesser Hammock of Worlds (JttRC)",
+    "hash": "eb7e050a33a8b339",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lesser-hammock-of-worlds",
+          "name": "Lesser Hammock of Worlds",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8224,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:19:00+00:00"
+  },
+  "white-ghost-orchid-seed-jttrc": {
+    "label": "White Ghost Orchid Seed (JttRC)",
+    "hash": "8ea47946637b8182",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "white-ghost-orchid-seed",
+          "name": "White Ghost Orchid Seed",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8292,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:19:02+00:00"
+  }
+}

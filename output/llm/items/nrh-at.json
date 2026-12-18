@@ -1,0 +1,46 @@
+{
+  "amulet-of-harmony-nrh-at": {
+    "label": "Amulet of Harmony (NRH-AT)",
+    "hash": "4145c08d8f01b35a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "amulet-of-harmony",
+          "name": "Amulet of Harmony",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 17582,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:25:23+00:00"
+  },
+  "prismatic-well-nrh-at": {
+    "label": "Prismatic Well (NRH-AT)",
+    "hash": "55a6e8ec1340506b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "prismatic-well",
+          "name": "Prismatic Well",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8058,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:25:33+00:00"
+  }
+}

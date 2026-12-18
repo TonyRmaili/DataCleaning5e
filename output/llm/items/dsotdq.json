@@ -1,0 +1,191 @@
+{
+  "fargab-dsotdq": {
+    "label": "Fargab (DSotDQ)",
+    "hash": "3ae308e2c7e5a02f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "fargab",
+          "name": "Fargab",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "18 miles"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8165,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:53:51+00:00"
+  },
+  "flying-citadel-helm-dsotdq": {
+    "label": "Flying Citadel Helm (DSotDQ)",
+    "hash": "020c87e60dc88ca2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "flying-citadel-helm",
+          "name": "Flying Citadel Helm",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "transfer-attunement",
+          "name": "Transfer Attunement",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "touch"
+          }
+        },
+        {
+          "id": "crash",
+          "name": "Crash",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "area": "on the citadel or on the ground within 120 ft. of it",
+            "save": {
+              "ability": "dex",
+              "dc": 20,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d12",
+                  "type": "bludgeoning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10291,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:53:54+00:00"
+  },
+  "kagonesti-forest-shroud-dsotdq": {
+    "label": "Kagonesti Forest Shroud (DSotDQ)",
+    "hash": "caaa66818ae323a9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "kagonesti-forest-shroud",
+          "name": "Kagonesti Forest Shroud",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8290,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:54:07+00:00"
+  },
+  "mirror-of-reflected-pasts-dsotdq": {
+    "label": "Mirror of Reflected Pasts (DSotDQ)",
+    "hash": "c8bb76702d4da3c6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mirror-of-reflected-pasts",
+          "name": "Mirror of Reflected Pasts",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "wis",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "paralyzed"
+              ]
+            }
+          },
+          "toggle": {
+            "uses_charge": true
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8954,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:54:10+00:00"
+  },
+  "narycrash-dsotdq": {
+    "label": "Narycrash (DSotDQ)",
+    "hash": "f01f1fd5a0cf1a4c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "narycrash",
+          "name": "Narycrash",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8270,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:54:16+00:00"
+  },
+  "hoopak-dsotdq": {
+    "label": "Hoopak (DSotDQ)",
+    "hash": "a407b89b46697259",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "special",
+          "name": "Special",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8593,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:55+00:00"
+  }
+}

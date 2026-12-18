@@ -1,0 +1,1794 @@
+{
+  "ashbringer-wow": {
+    "label": "Ashbringer (WoW)",
+    "hash": "4ace9942f87e56a3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "magic-weapon",
+          "name": "Magic Weapon",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d10",
+                  "type": "fire",
+                  "condition": "unless the target is Undead"
+                },
+                {
+                  "dice": "3d10",
+                  "type": "fire",
+                  "condition": "if the target is Undead"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "changing-states",
+          "name": "Changing States",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "steal-life-corrupted-state-only",
+          "name": "Steal Life (Corrupted State Only)",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "temp_hp": 20
+          }
+        },
+        {
+          "id": "wake-of-ashes-true-state-only",
+          "name": "Wake of Ashes (True State Only)",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "area": "10-foot Emanation originating from the target",
+            "save": {
+              "ability": "con",
+              "dc": 18,
+              "on_success": "none",
+              "conditions": [
+                "blinded"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "common",
+          "dwarvish"
+        ],
+        "senses": {
+          "darkvision": 120
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 10900,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:40:22+00:00"
+  },
+  "ashbringer-true-state-wow": {
+    "label": "Ashbringer (True State) (WoW)",
+    "hash": "e4c6ec6647f61430",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "magic-weapon",
+          "name": "Magic Weapon",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d10",
+                  "type": "fire",
+                  "condition": "if the target isn't Undead"
+                },
+                {
+                  "dice": "3d10",
+                  "type": "fire",
+                  "condition": "if the target is Undead"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "changing-states",
+          "name": "Changing States",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "wake-of-ashes-true-state-only",
+          "name": "Wake of Ashes (True State Only)",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "area": "10-foot Emanation",
+            "save": {
+              "ability": "con",
+              "dc": 18,
+              "on_success": "none",
+              "conditions": [
+                "blinded"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "common",
+          "dwarvish"
+        ],
+        "senses": {
+          "darkvision": 120
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 10247,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:40:39+00:00"
+  },
+  "avianas-feather-wow": {
+    "label": "Aviana's Feather (WoW)",
+    "hash": "818cf433e02856bf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "aviana-s-feather",
+          "name": "Aviana's Feather",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "grants": {
+              "speed": {
+                "fly": 80
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8334,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:40:53+00:00"
+  },
+  "cenarion-war-hippogryph-wow": {
+    "label": "Cenarion War Hippogryph (WoW)",
+    "hash": "e269426360e49840",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "cenarion-war-hippogryph",
+          "name": "Cenarion War Hippogryph",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8255,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:40:56+00:00"
+  },
+  "corrupted-ashbringer-wow": {
+    "label": "Corrupted Ashbringer (WoW)",
+    "hash": "f02ba144418488ab",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "magic-weapon",
+          "name": "Magic Weapon",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d10",
+                  "type": "fire",
+                  "condition": "if the target isn't Undead"
+                },
+                {
+                  "dice": "3d10",
+                  "type": "fire",
+                  "condition": "if the target is Undead"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "changing-states",
+          "name": "Changing States",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "steal-life-corrupted-state-only",
+          "name": "Steal Life (Corrupted State Only)",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "temp_hp": 20
+          }
+        },
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "personality",
+          "name": "Personality",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10164,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:41:00+00:00"
+  },
+  "crown-of-the-ogre-king-wow": {
+    "label": "Crown of the Ogre King (WoW)",
+    "hash": "1a8a13aba98e9fe0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "crown-of-the-ogre-king",
+          "name": "Crown of the Ogre King",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot cone",
+            "save": {
+              "ability": "str",
+              "dc": 17,
+              "on_success": "none",
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        },
+        {
+          "id": "cursed",
+          "name": "Cursed",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8288,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:41:13+00:00"
+  },
+  "defias-leather-wow": {
+    "label": "Defias Leather (WoW)",
+    "hash": "63151bfcc5383771",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mason-s-camouflage",
+          "name": "Mason's Camouflage",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8123,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:41:16+00:00"
+  },
+  "dire-wolf-wow": {
+    "label": "Dire Wolf (WoW)",
+    "hash": "ef77295c16b7bb66",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7988,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:41:19+00:00"
+  },
+  "doomhammer-wow": {
+    "label": "Doomhammer (WoW)",
+    "hash": "dee854022ab6d42d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "magic-weapon",
+          "name": "Magic Weapon",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "lightning"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "doom-winds",
+          "name": "Doom Winds",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "lava-stride",
+          "name": "Lava Stride",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "lightning-rod",
+          "name": "Lightning Rod",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9747,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:41:21+00:00"
+  },
+  "elekk-wow": {
+    "label": "Elekk (WoW)",
+    "hash": "57e2181fec1514c9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7964,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:41:33+00:00"
+  },
+  "experimental-goblin-jetpack-wow": {
+    "label": "Experimental Goblin Jetpack (WoW)",
+    "hash": "a023601fc3e15c23",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "experimental-goblin-jetpack",
+          "name": "Experimental Goblin Jetpack",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "grants": {
+              "speed": {
+                "fly": 60
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8230,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:41:35+00:00"
+  },
+  "figurine-of-wondrous-power-jeweled-panther-wow": {
+    "label": "Figurine of Wondrous Power (Jeweled Panther) (WoW)",
+    "hash": "c3b3b28273e56551",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "jeweled-panther-rare",
+          "name": "Jeweled Panther (Rare)",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 17310,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:41:38+00:00"
+  },
+  "flask-of-the-titans-wow": {
+    "label": "Flask of the Titans (WoW)",
+    "hash": "2e27b34f7feb4712",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "flask-of-the-titans",
+          "name": "Flask of the Titans",
+          "level": 1,
+          "category": "traits",
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "hp_max",
+                "add": 30
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8528,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:41:48+00:00"
+  },
+  "flying-machine-wow": {
+    "label": "Flying Machine (WoW)",
+    "hash": "4f64d45d1830aaa3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8321,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:41:54+00:00"
+  },
+  "frostmourne-wow": {
+    "label": "Frostmourne (WoW)",
+    "hash": "5c7e35f8b6126d35",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "magic-weapon",
+          "name": "Magic Weapon",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d12",
+                  "type": "cold"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "pawn-of-the-lich-king",
+          "name": "Pawn of the Lich King",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "prophecy-of-frostmourne",
+          "name": "Prophecy of Frostmourne",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "marshal-undead",
+          "name": "Marshal Undead",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "numb-to-cold",
+          "name": "Numb to Cold",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9241,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:41:58+00:00"
+  },
+  "fuel-wow": {
+    "label": "Fuel (WoW)",
+    "hash": "c00fd3b10e5a9397",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8019,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:05+00:00"
+  },
+  "giant-goat-wow": {
+    "label": "Giant Goat (WoW)",
+    "hash": "b5a8e68db3faf42f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7950,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:08+00:00"
+  },
+  "giant-hyena-wow": {
+    "label": "Giant Hyena (WoW)",
+    "hash": "6fc0c620d3085d01",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7980,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:10+00:00"
+  },
+  "giant-seahorse-wow": {
+    "label": "Giant Seahorse (WoW)",
+    "hash": "01cd70db2840b011",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7937,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:12+00:00"
+  },
+  "gnomeregan-engineering-device-wow": {
+    "label": "Gnomeregan Engineering Device (WoW)",
+    "hash": "39fbfe2b6cfdd671",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8234,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:13+00:00"
+  },
+  "goblin-jumper-cables-wow": {
+    "label": "Goblin Jumper Cables (WoW)",
+    "hash": "4a865f3475249529",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "goblin-jumper-cables",
+          "name": "Goblin Jumper Cables",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "heal": 1,
+            "damage": [
+              {
+                "dice": "2d6",
+                "type": "lightning",
+                "condition": "On a failed check"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8446,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:17+00:00"
+  },
+  "goblin-trike-wow": {
+    "label": "Goblin Trike (WoW)",
+    "hash": "657cc54d6538b8f5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "goblin-trike",
+          "name": "Goblin Trike",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8300,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:21+00:00"
+  },
+  "gryphon-wow": {
+    "label": "Gryphon (WoW)",
+    "hash": "b9dfbe708fb797b4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7968,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:25+00:00"
+  },
+  "hawkstrider-wow": {
+    "label": "Hawkstrider (WoW)",
+    "hash": "463707a04079df36",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8004,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:27+00:00"
+  },
+  "hearthstone-wow": {
+    "label": "Hearthstone (WoW)",
+    "hash": "e45105204f09f576",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hearthstone",
+          "name": "Hearthstone",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8495,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:31+00:00"
+  },
+  "helm-of-domination-wow": {
+    "label": "Helm of Domination (WoW)",
+    "hash": "6e2f90a84dd90e5b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "attuning-to-the-helm",
+          "name": "Attuning to the Helm",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "command-the-scourge",
+          "name": "Command the Scourge",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "truesight": 120
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9089,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:36+00:00"
+  },
+  "judgment-armor-wow": {
+    "label": "Judgment Armor (WoW)",
+    "hash": "ad208817fc66bd92",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "judgment-armor",
+          "name": "Judgment Armor",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8115,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:42+00:00"
+  },
+  "kodo-wow": {
+    "label": "Kodo (WoW)",
+    "hash": "2dd2a26c461597d8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7993,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:47+00:00"
+  },
+  "life-staff-of-the-web-lair-wow": {
+    "label": "Life-Staff of the Web Lair (WoW)",
+    "hash": "155033e293896dd0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "arachnid-s-grace",
+          "name": "Arachnid's Grace",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "vampiric-silk",
+          "name": "Vampiric Silk",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 18,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d10",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8751,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:49+00:00"
+  },
+  "mechano-hog-wow": {
+    "label": "Mechano-Hog (WoW)",
+    "hash": "10dbd5516445fd85",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mechano-hog",
+          "name": "Mechano-Hog",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8149,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:54+00:00"
+  },
+  "mechanostrider-wow": {
+    "label": "Mechanostrider (WoW)",
+    "hash": "51201ecf382b1abc",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7971,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:57+00:00"
+  },
+  "mekgineers-chopper-wow": {
+    "label": "Mekgineer's Chopper (WoW)",
+    "hash": "ef126d79c6378993",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mekgineer-s-chopper",
+          "name": "Mekgineer's Chopper",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8314,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:42:59+00:00"
+  },
+  "nightsaber-wow": {
+    "label": "Nightsaber (WoW)",
+    "hash": "96bf3e6533e0d1d8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7964,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:02+00:00"
+  },
+  "noggenfogger-elixir-wow": {
+    "label": "Noggenfogger Elixir (WoW)",
+    "hash": "092ead2bd0c3d7f6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "noggenfogger-elixir",
+          "name": "Noggenfogger Elixir",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8549,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:04+00:00"
+  },
+  "pandarian-dragon-turtle-wow": {
+    "label": "Pandarian Dragon Turtle (WoW)",
+    "hash": "479103215c092784",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7968,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:09+00:00"
+  },
+  "philosophers-stone-wow": {
+    "label": "Philosopher's Stone (WoW)",
+    "hash": "ced59b9b09638fbb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spellcasting-focus",
+          "name": "Spellcasting Focus",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "transmute-resources",
+          "name": "Transmute Resources",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "mixology",
+          "name": "Mixology",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8572,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:11+00:00"
+  },
+  "potion-of-mana-wow": {
+    "label": "Potion of Mana (WoW)",
+    "hash": "dbe947a47d7a8122",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-mana",
+          "name": "Potion of Mana",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8285,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:15+00:00"
+  },
+  "potion-of-mana-greater-wow": {
+    "label": "Potion of Mana (Greater) (WoW)",
+    "hash": "86ef110d9ab08652",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-mana-greater",
+          "name": "Potion of Mana (Greater)",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8354,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:19+00:00"
+  },
+  "potion-of-mana-superior-wow": {
+    "label": "Potion of Mana (Superior) (WoW)",
+    "hash": "c3ee0102c69ffe77",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-mana-superior",
+          "name": "Potion of Mana (Superior)",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8230,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:24+00:00"
+  },
+  "potion-of-rejuvenation-wow": {
+    "label": "Potion of Rejuvenation (WoW)",
+    "hash": "3774508997cc7957",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-rejuvenation",
+          "name": "Potion of Rejuvenation",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "heal": "3d4 + 3"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8110,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:27+00:00"
+  },
+  "potion-of-rejuvenation-greater-wow": {
+    "label": "Potion of Rejuvenation (Greater) (WoW)",
+    "hash": "9720a4c922fd1aae",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-rejuvenation-greater",
+          "name": "Potion of Rejuvenation (Greater)",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "heal": "6d4 + 6"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8144,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:30+00:00"
+  },
+  "potion-of-rejuvenation-superior-wow": {
+    "label": "Potion of Rejuvenation (Superior) (WoW)",
+    "hash": "2262386b35a356cd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-rejuvenation-superior",
+          "name": "Potion of Rejuvenation (Superior)",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "heal": "9d4 + 9"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8137,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:32+00:00"
+  },
+  "raptor-wow": {
+    "label": "Raptor (WoW)",
+    "hash": "2555239e84df1e8d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7956,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:35+00:00"
+  },
+  "rod-of-the-sleepwalker-wow": {
+    "label": "Rod of the Sleepwalker (WoW)",
+    "hash": "5e89878bda993210",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "duration",
+          "name": "Duration",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "immunity",
+          "name": "Immunity",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "memory",
+          "name": "Memory",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8423,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:37+00:00"
+  },
+  "shadowfang-wow": {
+    "label": "Shadowfang (WoW)",
+    "hash": "5d42f12cf5a0d25f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mark-of-the-worgen",
+          "name": "Mark of the Worgen",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "necrotic",
+                  "condition": "while transformed in this way"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8262,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:41+00:00"
+  },
+  "shalamayne-wow": {
+    "label": "Shalamayne (WoW)",
+    "hash": "316e3eeee5d19e62",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "magic-weapon",
+          "name": "Magic Weapon",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d12",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "dual-mastery",
+          "name": "Dual Mastery",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "splitting-and-reuniting-the-sword",
+          "name": "Splitting and Reuniting the Sword",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9363,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:45+00:00"
+  },
+  "shalamayne-ellemayne-wow": {
+    "label": "Shalamayne (Ellemayne) (WoW)",
+    "hash": "0f9503df0c7dd8af",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "splitting-and-reuniting-the-sword",
+          "name": "Splitting and Reuniting the Sword",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8696,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:54+00:00"
+  },
+  "shalamayne-shallator-wow": {
+    "label": "Shalamayne (Shalla'tor) (WoW)",
+    "hash": "1d03fe974c20f234",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "splitting-and-reuniting-the-sword",
+          "name": "Splitting and Reuniting the Sword",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8511,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:43:59+00:00"
+  },
+  "staff-of-light-and-shadow-wow": {
+    "label": "Staff of Light and Shadow (WoW)",
+    "hash": "f3dd0966b5649185",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "staff-of-light-and-shadow",
+          "name": "Staff of Light and Shadow",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "shadow-mana",
+          "name": "Shadow Mana",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "light-blessed-healing",
+          "name": "Light-Blessed Healing",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9702,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:44:02+00:00"
+  },
+  "staff-of-light-and-shadow-anathema-wow": {
+    "label": "Staff of Light and Shadow (Anathema) (WoW)",
+    "hash": "823ef9f391f61076",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "staff-of-light-and-shadow-anathema",
+          "name": "Staff of Light and Shadow (Anathema)",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "shadow-mana",
+          "name": "Shadow Mana",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8644,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:44:14+00:00"
+  },
+  "staff-of-light-and-shadow-benediction-wow": {
+    "label": "Staff of Light and Shadow (Benediction) (WoW)",
+    "hash": "c33f8e10375481cf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "light-blessed-healing",
+          "name": "Light-Blessed Healing",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8567,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:44:20+00:00"
+  },
+  "steamwheedle-apparatus-wow": {
+    "label": "Steamwheedle Apparatus (WoW)",
+    "hash": "ad89e9404b5e1d23",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "steamwheedle-apparatus",
+          "name": "Steamwheedle Apparatus",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft.",
+            "attack": {
+              "kind": "melee",
+              "bonus": 8,
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "bludgeoning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9426,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:44:25+00:00"
+  },
+  "sulfuras-hand-of-ragnaros-wow": {
+    "label": "Sulfuras, Hand of Ragnaros (WoW)",
+    "hash": "25a1fa96e6e7b6ff",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "magic-weapon",
+          "name": "Magic Weapon",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d10",
+                  "type": "fire"
+                },
+                {
+                  "dice": "1d10",
+                  "type": "fire",
+                  "condition": "at the start of each of its turns while burning"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "boiling-point",
+          "name": "Boiling Point",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "1 mile",
+            "damage": [
+              {
+                "dice": "2d10",
+                "type": "fire",
+                "condition": "enters the boiling water or starts its turn there"
+              }
+            ]
+          }
+        },
+        {
+          "id": "eruption",
+          "name": "Eruption",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "120 feet",
+            "area": "10-foot-radius, 60-foot-high Cylinder",
+            "save": {
+              "ability": "dex",
+              "dc": 18,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "9d10",
+                  "type": "fire"
+                },
+                {
+                  "dice": "9d10",
+                  "type": "bludgeoning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9933,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:44:33+00:00"
+  },
+  "talbuk-wow": {
+    "label": "Talbuk (WoW)",
+    "hash": "961880527da0935b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7941,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:44:45+00:00"
+  },
+  "trolls-blood-elixir-wow": {
+    "label": "Troll's Blood Elixir (WoW)",
+    "hash": "c7d496394180884f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "troll-s-blood-elixir",
+          "name": "Troll's Blood Elixir",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "heal": 2
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8194,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:44:47+00:00"
+  },
+  "trolls-blood-elixir-greater-wow": {
+    "label": "Troll's Blood Elixir (Greater) (WoW)",
+    "hash": "ec798e3e0698d3ac",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "troll-s-blood-elixir-greater",
+          "name": "Troll's Blood Elixir (Greater)",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "heal": 4
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8211,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:44:50+00:00"
+  },
+  "trolls-blood-elixir-superior-wow": {
+    "label": "Troll's Blood Elixir (Superior) (WoW)",
+    "hash": "c477690c5399b0bd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "troll-s-blood-elixir-superior",
+          "name": "Troll's Blood Elixir (Superior)",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "heal": 6
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8228,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:44:52+00:00"
+  },
+  "trolls-blood-elixir-supreme-wow": {
+    "label": "Troll's Blood Elixir (Supreme) (WoW)",
+    "hash": "eec29ca43c447693",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "troll-s-blood-elixir-supreme",
+          "name": "Troll's Blood Elixir (Supreme)",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "heal": 8
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8292,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:44:56+00:00"
+  },
+  "twin-blades-of-azzinoth-wow": {
+    "label": "Twin Blades of Azzinoth (WoW)",
+    "hash": "0edc5c9c03d45c36",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "magic-weapons",
+          "name": "Magic Weapons",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "psychic",
+                  "condition": "if the target is a Fiend"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "fel-synchronization",
+          "name": "Fel Synchronization",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "wis",
+              "dc": 18,
+              "on_success": "none",
+              "conditions": [
+                "stunned"
+              ]
+            }
+          }
+        },
+        {
+          "id": "flames-of-azzinoth",
+          "name": "Flames of Azzinoth",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9570,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:44:59+00:00"
+  },
+  "vithrak-gaze-of-the-deadman-wow": {
+    "label": "Vithrak, Gaze of the Deadman (WoW)",
+    "hash": "679e1bc1590e58cf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "vithrak-gaze-of-the-deadman",
+          "name": "Vithrak, Gaze of the Deadman",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "120 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8181,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:45:09+00:00"
+  },
+  "warhorse-wow": {
+    "label": "Warhorse (WoW)",
+    "hash": "1f545281789156ee",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7962,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:45:12+00:00"
+  },
+  "warhorse-skeleton-wow": {
+    "label": "Warhorse Skeleton (WoW)",
+    "hash": "d403565d378cddf3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7999,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:45:14+00:00"
+  },
+  "wind-rider-wow": {
+    "label": "Wind Rider (WoW)",
+    "hash": "c69601db2d639140",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7951,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:45:16+00:00"
+  },
+  "zhevra-wow": {
+    "label": "Zhevra (WoW)",
+    "hash": "476d6589d00989da",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7940,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:45:19+00:00"
+  }
+}

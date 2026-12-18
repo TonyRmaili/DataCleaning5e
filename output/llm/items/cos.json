@@ -1,0 +1,401 @@
+{
+  "blood-spear-cos": {
+    "label": "Blood Spear (CoS)",
+    "hash": "d28e4e819fd170c8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "blood-spear",
+          "name": "Blood Spear",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "temp_hp": "2d6",
+            "attack": {
+              "kind": "melee"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8413,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:25:14+00:00"
+  },
+  "crusaders-shortsword-cos": {
+    "label": "Crusader's Shortsword (CoS)",
+    "hash": "9bb45e0cbbaf2711",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8393,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:25:20+00:00"
+  },
+  "green-copper-ewer-cos": {
+    "label": "Green Copper Ewer (CoS)",
+    "hash": "1bd20f55a4613ab5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "green-copper-ewer",
+          "name": "Green Copper Ewer",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8204,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:25:23+00:00"
+  },
+  "gulthias-staff-cos": {
+    "label": "Gulthias Staff (CoS)",
+    "hash": "e8e4869fc8ce6180",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "gulthias-staff",
+          "name": "Gulthias Staff",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "vampiric-strike",
+          "name": "Vampiric Strike",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "blight-bane",
+          "name": "Blight Bane",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9176,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:25:26+00:00"
+  },
+  "holy-symbol-of-ravenkind-cos": {
+    "label": "Holy Symbol of Ravenkind (CoS)",
+    "hash": "8485300f52922a54",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hold-vampires",
+          "name": "Hold Vampires",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot radius",
+            "save": {
+              "ability": "wis",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "paralyzed"
+              ]
+            }
+          }
+        },
+        {
+          "id": "turn-undead",
+          "name": "Turn Undead",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "sunlight",
+          "name": "Sunlight",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9241,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:25:33+00:00"
+  },
+  "icon-of-ravenloft-cos": {
+    "label": "Icon of Ravenloft (CoS)",
+    "hash": "8a6da415232bcec0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "icon-of-ravenloft",
+          "name": "Icon of Ravenloft",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "augury",
+          "name": "Augury",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "bane-of-the-undead",
+          "name": "Bane of the Undead",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "cure-wounds",
+          "name": "Cure Wounds",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft.",
+            "heal": "3d8 + 3"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9195,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:25:41+00:00"
+  },
+  "jakarions-staff-of-frost-cos": {
+    "label": "Jakarion's Staff of Frost (CoS)",
+    "hash": "07d07eaeda08cdd7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "jakarion-s-staff-of-frost",
+          "name": "Jakarion's Staff of Frost",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8525,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:25:48+00:00"
+  },
+  "saint-markovias-thighbone-cos": {
+    "label": "Saint Markovia's Thighbone (CoS)",
+    "hash": "b35d2288ed698641",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "saint-markovia-s-thighbone",
+          "name": "Saint Markovia's Thighbone",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "radiant"
+                }
+              ]
+            },
+            "save": {
+              "ability": "wis",
+              "dc": 15,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9131,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:25:52+00:00"
+  },
+  "shield-of-the-silver-dragon-cos": {
+    "label": "Shield of the Silver Dragon (CoS)",
+    "hash": "e80ad085e7ab54af",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "shield-of-the-silver-dragon",
+          "name": "Shield of the Silver Dragon",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "initiative",
+              "add": 2
+            }
+          ]
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8421,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:25:58+00:00"
+  },
+  "statuette-of-saint-markovia-cos": {
+    "label": "Statuette of Saint Markovia (CoS)",
+    "hash": "00b06e302f08715d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7956,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:26:02+00:00"
+  },
+  "sunsword-cos": {
+    "label": "Sunsword (CoS)",
+    "hash": "bda8163168cad98c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sunsword",
+          "name": "Sunsword",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "radiant",
+                  "condition": "when you hit an undead"
+                }
+              ]
+            }
+          },
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19960,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:26:04+00:00"
+  },
+  "tome-of-strahd-cos": {
+    "label": "Tome of Strahd (CoS)",
+    "hash": "80d41ff7e6b52532",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8024,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:26:25+00:00"
+  },
+  "trinket-cos": {
+    "label": "Trinket (CoS)",
+    "hash": "a545ca91bd7960d1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8851,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:26:27+00:00"
+  },
+  "yester-hill-axe-cos": {
+    "label": "Yester Hill Axe (CoS)",
+    "hash": "2f46904d1a53d253",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "yester-hill-axe",
+          "name": "Yester Hill Axe",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "slashing",
+                  "condition": "when the axe hits a plant"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8461,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:26:29+00:00"
+  }
+}

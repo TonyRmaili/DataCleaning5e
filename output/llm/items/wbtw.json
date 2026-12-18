@@ -1,0 +1,593 @@
+{
+  "black-chromatic-rose-wbtw": {
+    "label": "Black Chromatic Rose (WBtW)",
+    "hash": "ef2b0333df8aa77e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "black-chromatic-rose",
+          "name": "Black Chromatic Rose",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot cone",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "type": "acid"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 17203,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:33:53+00:00"
+  },
+  "blue-chromatic-rose-wbtw": {
+    "label": "Blue Chromatic Rose (WBtW)",
+    "hash": "0c3540b74959f21d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "blue-chromatic-rose",
+          "name": "Blue Chromatic Rose",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot cone",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "type": "lightning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8256,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:34:04+00:00"
+  },
+  "bobbing-lily-pad-wbtw": {
+    "label": "Bobbing Lily Pad (WBtW)",
+    "hash": "c4c004443412380c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8349,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:34:07+00:00"
+  },
+  "dust-of-corrosion-wbtw": {
+    "label": "Dust of Corrosion (WBtW)",
+    "hash": "4940fac2f1d65bb4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dust-of-corrosion",
+          "name": "Dust of Corrosion",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "10-foot cube",
+            "save": {
+              "ability": "con",
+              "dc": 13,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d8",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8408,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:34:12+00:00"
+  },
+  "eldritch-staff-wbtw": {
+    "label": "Eldritch Staff (WBtW)",
+    "hash": "c1941b4a64ae74c9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "eldritch-attack",
+          "name": "Eldritch Attack",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "lightning"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "eldritch-escape",
+          "name": "Eldritch Escape",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8903,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:34:15+00:00"
+  },
+  "feywild-trinket-wbtw": {
+    "label": "Feywild Trinket (WBtW)",
+    "hash": "326357463f913fba",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9455,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:34:22+00:00"
+  },
+  "green-chromatic-rose-wbtw": {
+    "label": "Green Chromatic Rose (WBtW)",
+    "hash": "581c529e020f123c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "green-chromatic-rose",
+          "name": "Green Chromatic Rose",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot cone",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "type": "poison"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8566,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:34:24+00:00"
+  },
+  "iggwilvs-cauldron-wbtw": {
+    "label": "Iggwilv's Cauldron (WBtW)",
+    "hash": "1514debd49e035b9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "attunement",
+          "name": "Attunement",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "gold-cauldron",
+          "name": "Gold Cauldron",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "iron-cauldron",
+          "name": "Iron Cauldron",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 11568,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:34:30+00:00"
+  },
+  "ornithopter-of-flying-wbtw": {
+    "label": "Ornithopter of Flying (WBtW)",
+    "hash": "b2048b43b6189a0d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ornithopter-of-flying",
+          "name": "Ornithopter of Flying",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8934,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:34:46+00:00"
+  },
+  "pixie-dust-wbtw": {
+    "label": "Pixie Dust (WBtW)",
+    "hash": "88b6940e382a6801",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pixie-dust",
+          "name": "Pixie Dust",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft."
+          },
+          "toggle": {
+            "grants": {
+              "speed": {
+                "fly": 30
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8722,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:34:55+00:00"
+  },
+  "potion-of-advantage-wbtw": {
+    "label": "Potion of Advantage (WBtW)",
+    "hash": "9da7d4275b3707ce",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-advantage",
+          "name": "Potion of Advantage",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8521,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:35:02+00:00"
+  },
+  "red-chromatic-rose-wbtw": {
+    "label": "Red Chromatic Rose (WBtW)",
+    "hash": "3db9f201c756a928",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "red-chromatic-rose",
+          "name": "Red Chromatic Rose",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot cone",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8580,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:35:08+00:00"
+  },
+  "scissors-of-shadow-snipping-wbtw": {
+    "label": "Scissors of Shadow Snipping (WBtW)",
+    "hash": "25970ea771395e7b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "scissors-of-shadow-snipping",
+          "name": "Scissors of Shadow Snipping",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "5 ft.",
+            "save": {
+              "ability": "cha",
+              "dc": 15,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9257,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:35:15+00:00"
+  },
+  "snicker-snack-wbtw": {
+    "label": "Snicker-Snack (WBtW)",
+    "hash": "dfa6f2ff1eea2425",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "snicker-snack",
+          "name": "Snicker-Snack",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "bonus": "pb + cha_mod",
+              "damage": [
+                {
+                  "bonus": "cha_mod",
+                  "type": "weapon"
+                },
+                {
+                  "dice": "6d8",
+                  "type": "slashing",
+                  "condition": "on a 20, if the creature is immune to the decapitation effect"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "weapons": [
+          "greatsword"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 10679,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:35:25+00:00"
+  },
+  "steel-wbtw": {
+    "label": "Steel (WBtW)",
+    "hash": "710c93acf201c871",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8242,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:35:44+00:00"
+  },
+  "white-chromatic-rose-wbtw": {
+    "label": "White Chromatic Rose (WBtW)",
+    "hash": "726f02a5f73a3980",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "white-chromatic-rose",
+          "name": "White Chromatic Rose",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot cone",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "type": "cold"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8450,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:35:47+00:00"
+  },
+  "witchlight-vane-wbtw": {
+    "label": "Witchlight Vane (WBtW)",
+    "hash": "285aeeeafdc16dc4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "magic-weapon",
+          "name": "Magic Weapon",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "radiant"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "sense-mood",
+          "name": "Sense Mood",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9185,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:35:54+00:00"
+  },
+  "witchlight-watch-wbtw": {
+    "label": "Witchlight Watch (WBtW)",
+    "hash": "4860dd0e50621b88",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "carnival-setup-and-takedown",
+          "name": "Carnival Setup and Takedown",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "additional-properties",
+          "name": "Additional Properties",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9088,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:36:02+00:00"
+  },
+  "woodcutters-axe-wbtw": {
+    "label": "Woodcutter's Axe (WBtW)",
+    "hash": "9115d9de4a3c6926",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "woodcutter-s-axe",
+          "name": "Woodcutter's Axe",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "slashing",
+                  "condition": "against a plant or wooden object that isn't being worn or carried"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8193,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:36:10+00:00"
+  }
+}

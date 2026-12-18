@@ -1,0 +1,86 @@
+{
+  "elven-trinket-mtf": {
+    "label": "Elven Trinket (MTF)",
+    "hash": "ae031f58c6ac2134",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8433,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:24:44+00:00"
+  },
+  "greater-silver-sword-mtf": {
+    "label": "Greater Silver Sword (MTF)",
+    "hash": "b928f5c6fd861e0d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "greater-silver-sword",
+          "name": "Greater Silver Sword",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8352,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:24:47+00:00"
+  },
+  "infernal-tack-mtf": {
+    "label": "Infernal Tack (MTF)",
+    "hash": "9495fad23077d402",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "infernal-tack",
+          "name": "Infernal Tack",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "20 feet"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8313,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:24:51+00:00"
+  },
+  "silver-sword-mtf": {
+    "label": "Silver Sword (MTF)",
+    "hash": "22bcf42fa654f00c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "silver-sword",
+          "name": "Silver Sword",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8129,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:24:54+00:00"
+  }
+}

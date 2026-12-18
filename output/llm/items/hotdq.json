@@ -1,0 +1,229 @@
+{
+  "black-dragon-mask-hotdq": {
+    "label": "Black Dragon Mask (HotDQ)",
+    "hash": "09c10b9265aedfb6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "damage-absorption",
+          "name": "Damage Absorption",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "draconic-majesty",
+          "name": "Draconic Majesty",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "ac",
+              "add": "cha_mod",
+              "requires": [
+                "no_armor"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dragon-breath",
+          "name": "Dragon Breath",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dragon-sight",
+          "name": "Dragon Sight",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dragon-tongue",
+          "name": "Dragon Tongue",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "legendary-resistance",
+          "name": "Legendary Resistance",
+          "level": 1,
+          "category": "reactions"
+        },
+        {
+          "id": "water-breathing",
+          "name": "Water Breathing",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "draconic"
+        ],
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 10168,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:13:30+00:00"
+  },
+  "dragongleam-hotdq": {
+    "label": "Dragongleam (HotDQ)",
+    "hash": "4cd978f27cea014f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7980,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:13:44+00:00"
+  },
+  "hazirawn-hotdq": {
+    "label": "Hazirawn (HotDQ)",
+    "hash": "27163b3bcfffcb06",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hazirawn",
+          "name": "Hazirawn",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "necrotic",
+                  "condition": "if you are not attuned to Hazirawn"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "increased-potency",
+          "name": "Increased Potency",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "necrotic",
+                  "condition": "while you are attuned to this weapon"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "wounding",
+          "name": "Wounding",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9535,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:13:46+00:00"
+  },
+  "insignia-of-claws-hotdq": {
+    "label": "Insignia of Claws (HotDQ)",
+    "hash": "7620bc7fe5c4210f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "insignia-of-claws",
+          "name": "Insignia of Claws",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8242,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:00+00:00"
+  },
+  "tankard-of-plenty-hotdq": {
+    "label": "Tankard of Plenty (HotDQ)",
+    "hash": "5c796d98cb05129e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "tankard-of-plenty",
+          "name": "Tankard of Plenty",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 3,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8231,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:05+00:00"
+  },
+  "wand-of-winter-hotdq": {
+    "label": "Wand of Winter (HotDQ)",
+    "hash": "4b0484a5a90cea9e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wand-of-winter",
+          "name": "Wand of Winter",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8360,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:08+00:00"
+  }
+}

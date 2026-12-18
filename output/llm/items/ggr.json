@@ -1,0 +1,929 @@
+{
+  "azorius-guild-signet-ggr": {
+    "label": "Azorius Guild Signet (GGR)",
+    "hash": "9d05acee62a309d0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8058,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:13:54+00:00"
+  },
+  "azorius-keyrune-ggr": {
+    "label": "Azorius Keyrune (GGR)",
+    "hash": "725ced569538091b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "azorius-keyrune",
+          "name": "Azorius Keyrune",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8926,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:10:09+00:00"
+  },
+  "boros-guild-signet-ggr": {
+    "label": "Boros Guild Signet (GGR)",
+    "hash": "676876c82d29c795",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8065,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:10:18+00:00"
+  },
+  "boros-keyrune-ggr": {
+    "label": "Boros Keyrune (GGR)",
+    "hash": "4f7c0ada6db927c1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "boros-keyrune",
+          "name": "Boros Keyrune",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8533,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:10:22+00:00"
+  },
+  "copper-alms-coin-ggr": {
+    "label": "Copper Alms-Coin (GGR)",
+    "hash": "18a2899cc025d80f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-07T11:10:26+00:00"
+  },
+  "copper-zib-ggr": {
+    "label": "Copper Zib (GGR)",
+    "hash": "5c4c931dc8f45c16",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-07T11:10:26+00:00"
+  },
+  "dimir-guild-signet-ggr": {
+    "label": "Dimir Guild Signet (GGR)",
+    "hash": "820d8aab337bc733",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8067,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:10:26+00:00"
+  },
+  "dimir-keyrune-ggr": {
+    "label": "Dimir Keyrune (GGR)",
+    "hash": "ab388429b6ea5627",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dimir-keyrune",
+          "name": "Dimir Keyrune",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8503,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:10:28+00:00"
+  },
+  "electrum-50-zib-coin-ggr": {
+    "label": "Electrum 50-Zib Coin (GGR)",
+    "hash": "3da7bf02ea028865",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-07T11:10:34+00:00"
+  },
+  "gold-5-zino-coin-ggr": {
+    "label": "Gold 5-Zino Coin (GGR)",
+    "hash": "d7fb9c67ea7e7049",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-07T11:10:34+00:00"
+  },
+  "gold-zino-ggr": {
+    "label": "Gold Zino (GGR)",
+    "hash": "38946e2c1266d1c4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-07T11:10:34+00:00"
+  },
+  "golgari-guild-signet-ggr": {
+    "label": "Golgari Guild Signet (GGR)",
+    "hash": "2632b0839ae91b3b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8067,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:10:34+00:00"
+  },
+  "golgari-keyrune-ggr": {
+    "label": "Golgari Keyrune (GGR)",
+    "hash": "d526275d61d0c08c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "golgari-keyrune",
+          "name": "Golgari Keyrune",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8575,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:10:36+00:00"
+  },
+  "gruul-guild-signet-ggr": {
+    "label": "Gruul Guild Signet (GGR)",
+    "hash": "84d7740494c9d7dd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8065,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:10:40+00:00"
+  },
+  "gruul-keyrune-ggr": {
+    "label": "Gruul Keyrune (GGR)",
+    "hash": "142f2567a22e564d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "gruul-keyrune",
+          "name": "Gruul Keyrune",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8440,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:10:42+00:00"
+  },
+  "illusionists-bracers-ggr": {
+    "label": "Illusionist's Bracers (GGR)",
+    "hash": "f4fa31b2487577e5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "illusionist-s-bracers",
+          "name": "Illusionist's Bracers",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8376,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:10:45+00:00"
+  },
+  "izzet-guild-signet-ggr": {
+    "label": "Izzet Guild Signet (GGR)",
+    "hash": "4866e61a6d798c48",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8062,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:10:49+00:00"
+  },
+  "izzet-keyrune-ggr": {
+    "label": "Izzet Keyrune (GGR)",
+    "hash": "32d1880f45663075",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "izzet-keyrune",
+          "name": "Izzet Keyrune",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8619,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:10:51+00:00"
+  },
+  "mizzium-apparatus-ggr": {
+    "label": "Mizzium Apparatus (GGR)",
+    "hash": "dd4e6f26c71f67ed",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mizzium-apparatus",
+          "name": "Mizzium Apparatus",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8872,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:10:55+00:00"
+  },
+  "mizzium-mortar-ggr": {
+    "label": "Mizzium Mortar (GGR)",
+    "hash": "5f9c3d9d3c75180a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "molten-spray",
+          "name": "Molten Spray",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot cone",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "5d4",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "mizzium-bombard",
+          "name": "Mizzium Bombard",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft.",
+            "area": "20-foot-radius, 40-foot-high cylinder",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "5d8",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8511,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:10:59+00:00"
+  },
+  "moodmark-paint-ggr": {
+    "label": "Moodmark Paint (GGR)",
+    "hash": "49793510035705b4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "moodmark-paint",
+          "name": "Moodmark Paint",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8397,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:02+00:00"
+  },
+  "orzhov-guild-signet-ggr": {
+    "label": "Orzhov Guild Signet (GGR)",
+    "hash": "caa5331cb354364d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8078,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:06+00:00"
+  },
+  "orzhov-keyrune-ggr": {
+    "label": "Orzhov Keyrune (GGR)",
+    "hash": "e0cdd0796840f39a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orzhov-keyrune",
+          "name": "Orzhov Keyrune",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8471,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:08+00:00"
+  },
+  "pariahs-shield-ggr": {
+    "label": "Pariah's Shield (GGR)",
+    "hash": "5e063cdf48617a86",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pariah-s-shield",
+          "name": "Pariah's Shield",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8386,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:11+00:00"
+  },
+  "peregrine-mask-ggr": {
+    "label": "Peregrine Mask (GGR)",
+    "hash": "b9d1bba4cefb19c2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "peregrine-mask",
+          "name": "Peregrine Mask",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8031,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:15+00:00"
+  },
+  "platinum-10-zino-coin-ggr": {
+    "label": "Platinum 10-Zino Coin (GGR)",
+    "hash": "0463125176336736",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-07T11:11:17+00:00"
+  },
+  "platinum-100-zino-coin-ggr": {
+    "label": "Platinum 100-Zino Coin (GGR)",
+    "hash": "3a611d7ee6894eda",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-07T11:11:17+00:00"
+  },
+  "pyroconverger-ggr": {
+    "label": "Pyroconverger (GGR)",
+    "hash": "faf68b9831133f57",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pyroconverger",
+          "name": "Pyroconverger",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "10-foot cone",
+            "save": {
+              "ability": "dex",
+              "dc": 13,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8385,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:17+00:00"
+  },
+  "rakdos-guild-signet-ggr": {
+    "label": "Rakdos Guild Signet (GGR)",
+    "hash": "d067c476361d5e06",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8093,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:21+00:00"
+  },
+  "rakdos-keyrune-ggr": {
+    "label": "Rakdos Keyrune (GGR)",
+    "hash": "220b6365904cec8f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "rakdos-keyrune",
+          "name": "Rakdos Keyrune",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8360,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:22+00:00"
+  },
+  "rakdos-riteknife-ggr": {
+    "label": "Rakdos Riteknife (GGR)",
+    "hash": "229de089b0cfa20e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "rakdos-riteknife",
+          "name": "Rakdos Riteknife",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d4",
+                  "type": "necrotic",
+                  "condition": "for each soul imprisoned in the dagger"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "siphon-vitality",
+          "name": "Siphon Vitality",
+          "level": 1,
+          "category": "bonus_actions"
+        },
+        {
+          "id": "annihilation",
+          "name": "Annihilation",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9898,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:25+00:00"
+  },
+  "selesnya-guild-signet-ggr": {
+    "label": "Selesnya Guild Signet (GGR)",
+    "hash": "9044f38e0e9a39b2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8057,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:38+00:00"
+  },
+  "selesnya-keyrune-ggr": {
+    "label": "Selesnya Keyrune (GGR)",
+    "hash": "e372b5307488c32b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "selesnya-keyrune",
+          "name": "Selesnya Keyrune",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8539,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:39+00:00"
+  },
+  "silver-25-zib-coin-ggr": {
+    "label": "Silver 25-Zib Coin (GGR)",
+    "hash": "789e26021352562e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-07T11:11:43+00:00"
+  },
+  "simic-guild-signet-ggr": {
+    "label": "Simic Guild Signet (GGR)",
+    "hash": "7f4db3956a9fa8b9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8066,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:43+00:00"
+  },
+  "simic-keyrune-ggr": {
+    "label": "Simic Keyrune (GGR)",
+    "hash": "c9e3f3ce963f91a5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "simic-keyrune",
+          "name": "Simic Keyrune",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8536,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:45+00:00"
+  },
+  "skyblinder-staff-ggr": {
+    "label": "Skyblinder Staff (GGR)",
+    "hash": "27a6388013d8bae8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "skyblinder-staff",
+          "name": "Skyblinder Staff",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "blinded"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8250,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:49+00:00"
+  },
+  "spies-murmur-ggr": {
+    "label": "Spies' Murmur (GGR)",
+    "hash": "efe08d9eeb708497",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spies-murmur",
+          "name": "Spies' Murmur",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8243,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:52+00:00"
+  },
+  "sunforger-ggr": {
+    "label": "Sunforger (GGR)",
+    "hash": "60c5e978922c7a89",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sunforger",
+          "name": "Sunforger",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "short"
+          },
+          "action": {
+            "range": "120 ft.",
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8434,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:55+00:00"
+  },
+  "sword-of-the-paruns-ggr": {
+    "label": "Sword of the Paruns (GGR)",
+    "hash": "8d208232ee624375",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sword-of-the-paruns",
+          "name": "Sword of the Paruns",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8420,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:11:59+00:00"
+  },
+  "voyager-staff-ggr": {
+    "label": "Voyager Staff (GGR)",
+    "hash": "3264cb4764e514e8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8097,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:12:04+00:00"
+  },
+  "mizzium-armor-ggr": {
+    "label": "Mizzium Armor (GGR)",
+    "hash": "7093a3cae9caf112",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mizzium-armor",
+          "name": "Mizzium Armor",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8076,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:32:53+00:00"
+  }
+}

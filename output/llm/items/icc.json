@@ -1,0 +1,738 @@
+{
+  "ashen-band-of-courage-icc": {
+    "label": "Ashen Band of Courage (ICC)",
+    "hash": "bfbfa93968c41117",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ashen-band-of-courage",
+          "name": "Ashen Band of Courage",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8054,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:11+00:00"
+  },
+  "ashen-band-of-destruction-icc": {
+    "label": "Ashen Band of Destruction (ICC)",
+    "hash": "26abad225639033c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8004,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:14+00:00"
+  },
+  "ashen-band-of-endless-courage-icc": {
+    "label": "Ashen Band of Endless Courage (ICC)",
+    "hash": "9d1f6e311cab50d9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8069,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:15+00:00"
+  },
+  "ashen-band-of-endless-destruction-icc": {
+    "label": "Ashen Band of Endless Destruction (ICC)",
+    "hash": "7a1821e0258eae46",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ashen-band-of-endless-destruction",
+          "name": "Ashen Band of Endless Destruction",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8693,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:17+00:00"
+  },
+  "ashen-band-of-endless-might-icc": {
+    "label": "Ashen Band of Endless Might (ICC)",
+    "hash": "0655f3ce7995f931",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ashen-band-of-endless-might",
+          "name": "Ashen Band of Endless Might",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8157,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:23+00:00"
+  },
+  "ashen-band-of-endless-vengeance-icc": {
+    "label": "Ashen Band of Endless Vengeance (ICC)",
+    "hash": "762d94f0819a7806",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ashen-band-of-endless-vengeance",
+          "name": "Ashen Band of Endless Vengeance",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8253,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:25+00:00"
+  },
+  "ashen-band-of-endless-wisdom-icc": {
+    "label": "Ashen Band of Endless Wisdom (ICC)",
+    "hash": "fada7d28194fba46",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ashen-band-of-endless-wisdom",
+          "name": "Ashen Band of Endless Wisdom",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8408,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:28+00:00"
+  },
+  "ashen-band-of-greater-courage-icc": {
+    "label": "Ashen Band of Greater Courage (ICC)",
+    "hash": "b463094f204c124c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ashen-band-of-greater-courage",
+          "name": "Ashen Band of Greater Courage",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8277,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:32+00:00"
+  },
+  "ashen-band-of-greater-destruction-icc": {
+    "label": "Ashen Band of Greater Destruction (ICC)",
+    "hash": "fe4b250766314948",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8001,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:35+00:00"
+  },
+  "ashen-band-of-greater-might-icc": {
+    "label": "Ashen Band of Greater Might (ICC)",
+    "hash": "773da9bf9abf023e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8022,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:37+00:00"
+  },
+  "ashen-band-of-greater-vengeance-icc": {
+    "label": "Ashen Band of Greater Vengeance (ICC)",
+    "hash": "c77413419ce945f8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ashen-band-of-greater-vengeance",
+          "name": "Ashen Band of Greater Vengeance",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8216,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:39+00:00"
+  },
+  "ashen-band-of-greater-wisdom-icc": {
+    "label": "Ashen Band of Greater Wisdom (ICC)",
+    "hash": "5d721b8fec9027ef",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ashen-band-of-greater-wisdom",
+          "name": "Ashen Band of Greater Wisdom",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8168,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:42+00:00"
+  },
+  "ashen-band-of-might-icc": {
+    "label": "Ashen Band of Might (ICC)",
+    "hash": "e35ccfba0aed49f8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8011,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:45+00:00"
+  },
+  "ashen-band-of-unmatched-courage-icc": {
+    "label": "Ashen Band of Unmatched Courage (ICC)",
+    "hash": "2228c6cffa73d03f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ashen-band-of-unmatched-courage",
+          "name": "Ashen Band of Unmatched Courage",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8126,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:46+00:00"
+  },
+  "ashen-band-of-unmatched-destruction-icc": {
+    "label": "Ashen Band of Unmatched Destruction (ICC)",
+    "hash": "fac10849d029767f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ashen-band-of-unmatched-destruction",
+          "name": "Ashen Band of Unmatched Destruction",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8102,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:48+00:00"
+  },
+  "ashen-band-of-unmatched-might-icc": {
+    "label": "Ashen Band of Unmatched Might (ICC)",
+    "hash": "49425cc9c5564d1a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ashen-band-of-unmatched-might",
+          "name": "Ashen Band of Unmatched Might",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8169,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:50+00:00"
+  },
+  "ashen-band-of-unmatched-vengeance-icc": {
+    "label": "Ashen Band of Unmatched Vengeance (ICC)",
+    "hash": "0ce0d98c3f34d5a2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ashen-band-of-unmatched-vengeance",
+          "name": "Ashen Band of Unmatched Vengeance",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8181,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:53+00:00"
+  },
+  "ashen-band-of-unmatched-wisdom-icc": {
+    "label": "Ashen Band of Unmatched Wisdom (ICC)",
+    "hash": "f9412ecd3f19ee0b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ashen-band-of-unmatched-wisdom",
+          "name": "Ashen Band of Unmatched Wisdom",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8195,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:56+00:00"
+  },
+  "ashen-band-of-vengeance-icc": {
+    "label": "Ashen Band of Vengeance (ICC)",
+    "hash": "b5682b92dc09a497",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ashen-band-of-vengeance",
+          "name": "Ashen Band of Vengeance",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8159,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:14:58+00:00"
+  },
+  "ashen-band-of-wisdom-icc": {
+    "label": "Ashen Band of Wisdom (ICC)",
+    "hash": "3135390c2d29e982",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ashen-band-of-wisdom",
+          "name": "Ashen Band of Wisdom",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8066,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:15:01+00:00"
+  },
+  "bauble-of-true-blood-icc": {
+    "label": "Bauble of True Blood (ICC)",
+    "hash": "f67d24537e1eaa1f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8084,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:15:03+00:00"
+  },
+  "bloodvenom-blade-icc": {
+    "label": "Bloodvenom Blade (ICC)",
+    "hash": "26bc4f6b037e64a4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bloodvenom-blade",
+          "name": "Bloodvenom Blade",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "poison"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8226,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:15:05+00:00"
+  },
+  "fragment-of-frozen-bone-icc": {
+    "label": "Fragment of Frozen Bone (ICC)",
+    "hash": "91f53059114cd317",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "fragment-of-frozen-bone",
+          "name": "Fragment of Frozen Bone",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8216,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:15:08+00:00"
+  },
+  "invincibles-reins-icc": {
+    "label": "Invincible's Reins (ICC)",
+    "hash": "41cae54ecdf9a644",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 17725,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:15:11+00:00"
+  },
+  "lights-vengeance-icc": {
+    "label": "Light's Vengeance (ICC)",
+    "hash": "0ae00d3acbcc305c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "magic-weapon",
+          "name": "Magic Weapon",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d10",
+                  "type": "radiant",
+                  "condition": "to Undead"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "repel-undead",
+          "name": "Repel Undead",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot Emanation",
+            "save": {
+              "ability": "wis",
+              "dc": 20,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "4d8",
+                  "type": "radiant"
+                }
+              ],
+              "conditions": [
+                "frightened",
+                "incapacitated"
+              ]
+            }
+          }
+        },
+        {
+          "id": "destroying-the-weapon",
+          "name": "Destroying the Weapon",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9202,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:15:23+00:00"
+  },
+  "ring-of-maddening-whispers-icc": {
+    "label": "Ring of Maddening Whispers (ICC)",
+    "hash": "ef28a754844d4fad",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ring-of-maddening-whispers",
+          "name": "Ring of Maddening Whispers",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8297,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:15:30+00:00"
+  },
+  "shadows-edge-icc": {
+    "label": "Shadow's Edge (ICC)",
+    "hash": "00aa33862037ab2a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "drain-soul",
+          "name": "Drain Soul",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "destroying-the-weapon",
+          "name": "Destroying the Weapon",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9043,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:15:33+00:00"
+  },
+  "shadowmourne-icc": {
+    "label": "Shadowmourne (ICC)",
+    "hash": "e5b31b6b1dba354a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "soul-fragments",
+          "name": "Soul Fragments",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "temp_hp": "1d12",
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d12",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "drain-soul",
+          "name": "Drain Soul",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "chaos-bane",
+          "name": "Chaos Bane",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "area": "15-foot Emanation",
+            "save": {
+              "ability": "con",
+              "dc": 21,
+              "on_success": "half"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9316,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:15:38+00:00"
+  },
+  "sundial-of-eternal-dusk-icc": {
+    "label": "Sundial of Eternal Dusk (ICC)",
+    "hash": "a0d4eaf7589f5ef1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sundial-of-eternal-dusk",
+          "name": "Sundial of Eternal Dusk",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "spellcasting-focus",
+          "name": "Spellcasting Focus",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "cloak-of-shadows",
+          "name": "Cloak of Shadows",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9238,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:15:46+00:00"
+  },
+  "thrice-fanged-signet-icc": {
+    "label": "Thrice Fanged Signet (ICC)",
+    "hash": "f224db408ccc0b11",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "thrice-fanged-signet",
+          "name": "Thrice Fanged Signet",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8255,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:15:54+00:00"
+  },
+  "tiny-abomination-in-a-jar-icc": {
+    "label": "Tiny Abomination in a Jar (ICC)",
+    "hash": "98cd0da6dc3432be",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "tiny-abomination-in-a-jar",
+          "name": "Tiny Abomination in a Jar",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8649,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:15:57+00:00"
+  }
+}

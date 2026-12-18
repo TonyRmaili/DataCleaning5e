@@ -1,0 +1,259 @@
+{
+  "flensing-claws-huge-vgm": {
+    "label": "Flensing Claws (Huge) (VGM)",
+    "hash": "142fd22587c5a603",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "flensing-claws-huge",
+          "name": "Flensing Claws (Huge)",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "bonus": "pb + str_mod",
+              "damage": [
+                {
+                  "bonus": "str_mod",
+                  "type": "weapon"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8456,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:32:56+00:00"
+  },
+  "flensing-claws-large-vgm": {
+    "label": "Flensing Claws (Large) (VGM)",
+    "hash": "58c7b287f92ca4cb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "flensing-claws-large",
+          "name": "Flensing Claws (Large)",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "bonus": "pb + str_mod"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8285,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:33:01+00:00"
+  },
+  "flensing-claws-medium-vgm": {
+    "label": "Flensing Claws (Medium) (VGM)",
+    "hash": "7ed8e71c997d975b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "flensing-claws-medium",
+          "name": "Flensing Claws (Medium)",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "bonus": "pb + str_mod"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8326,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:33:04+00:00"
+  },
+  "flensing-claws-small-vgm": {
+    "label": "Flensing Claws (Small) (VGM)",
+    "hash": "671d095b6d5c9991",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "flensing-claws-small",
+          "name": "Flensing Claws (Small)",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "bonus": "pb + str_mod"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8330,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:33:07+00:00"
+  },
+  "mind-lash-vgm": {
+    "label": "Mind Lash (VGM)",
+    "hash": "7c88998c88b3a161",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mind-lash",
+          "name": "Mind Lash",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d4",
+                  "type": "psychic",
+                  "condition": "in the hands of an illithid"
+                }
+              ]
+            },
+            "save": {
+              "ability": "wis",
+              "dc": 15,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8395,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:33:11+00:00"
+  },
+  "shield-of-far-sight-vgm": {
+    "label": "Shield of Far Sight (VGM)",
+    "hash": "8b74828303d839e2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "shield-of-far-sight",
+          "name": "Shield of Far Sight",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8589,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:33:15+00:00"
+  },
+  "survival-mantle-vgm": {
+    "label": "Survival Mantle (VGM)",
+    "hash": "81d70ea09746db3f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "survival-mantle",
+          "name": "Survival Mantle",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8117,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:33:20+00:00"
+  },
+  "mind-blade-vgm": {
+    "label": "Mind Blade (VGM)",
+    "hash": "2fe995e49b8afb67",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mind-blade",
+          "name": "Mind Blade",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "psychic",
+                  "condition": "in the hands of its intended wielder"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8238,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:33:31+00:00"
+  },
+  "mind-carapace-armor-vgm": {
+    "label": "Mind Carapace Armor (VGM)",
+    "hash": "1f7d69cabf986b15",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mind-carapace-armor",
+          "name": "Mind Carapace Armor",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8301,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:33:36+00:00"
+  }
+}

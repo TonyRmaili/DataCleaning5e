@@ -1,0 +1,456 @@
+{
+  "dark-star-egw": {
+    "label": "Dark Star (EGW)",
+    "hash": "e60c4ce5c5e271b3",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "dark-star",
+          "name": "Dark Star",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "up to 40-foot-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "8d10",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9983,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:55:42+00:00"
+  },
+  "fortunes-favor-egw": {
+    "label": "Fortune's Favor (EGW)",
+    "hash": "19336c199c203d35",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9779,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:55:45+00:00"
+  },
+  "gift-of-alacrity-egw": {
+    "label": "Gift of Alacrity (EGW)",
+    "hash": "2089fe51532d3a29",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "gift-of-alacrity",
+          "name": "Gift of Alacrity",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19385,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:55:48+00:00"
+  },
+  "gravity-fissure-egw": {
+    "label": "Gravity Fissure (EGW)",
+    "hash": "5346ba0d773463b8",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "gravity-fissure",
+          "name": "Gravity Fissure",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "100-foot-long, 5-foot-wide line",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "8d8",
+                  "type": "force",
+                  "per_slot": "1d8"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10169,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:55:55+00:00"
+  },
+  "gravity-sinkhole-egw": {
+    "label": "Gravity Sinkhole (EGW)",
+    "hash": "a9e78e3d4c8c8848",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "gravity-sinkhole",
+          "name": "Gravity Sinkhole",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "5d10",
+                  "type": "force",
+                  "per_slot": "1d10"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9857,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:56:01+00:00"
+  },
+  "immovable-object-egw": {
+    "label": "Immovable Object (EGW)",
+    "hash": "44a095a2d77637e6",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9858,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:56:04+00:00"
+  },
+  "magnify-gravity-egw": {
+    "label": "Magnify Gravity (EGW)",
+    "hash": "53de6754953c5da5",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "magnify-gravity",
+          "name": "Magnify Gravity",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "10-foot-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "force",
+                  "per_slot": "1d8"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9886,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:56:07+00:00"
+  },
+  "pulse-wave-egw": {
+    "label": "Pulse Wave (EGW)",
+    "hash": "7137cd0add18c079",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "pulse-wave",
+          "name": "Pulse Wave",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot cone",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "type": "force",
+                  "per_slot": "1d6"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9905,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:56:10+00:00"
+  },
+  "ravenous-void-egw": {
+    "label": "Ravenous Void (EGW)",
+    "hash": "accf7cfe381bbd8a",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "ravenous-void",
+          "name": "Ravenous Void",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius sphere",
+            "damage": [
+              {
+                "dice": "5d10",
+                "type": "force",
+                "condition": "when a creature enters the sphere for the first time on a turn or starts its turn there"
+              }
+            ],
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10414,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:56:13+00:00"
+  },
+  "reality-break-egw": {
+    "label": "Reality Break (EGW)",
+    "hash": "cff9294d0053d649",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "reality-break",
+          "name": "Reality Break",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 21525,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:56:20+00:00"
+  },
+  "sapping-sting-egw": {
+    "label": "Sapping Sting (EGW)",
+    "hash": "bd2d1ede5db2be09",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "sapping-sting",
+          "name": "Sapping Sting",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "1d4",
+                    "5": "2d4",
+                    "11": "3d4",
+                    "17": "4d4"
+                  },
+                  "type": "necrotic"
+                }
+              ],
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9804,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:56:41+00:00"
+  },
+  "temporal-shunt-egw": {
+    "label": "Temporal Shunt (EGW)",
+    "hash": "15ec4b4e1dc69a40",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "temporal-shunt",
+          "name": "Temporal Shunt",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9857,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:56:44+00:00"
+  },
+  "tether-essence-egw": {
+    "label": "Tether Essence (EGW)",
+    "hash": "17fb17bdb6ebc649",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "tether-essence",
+          "name": "Tether Essence",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9930,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:56:47+00:00"
+  },
+  "time-ravage-egw": {
+    "label": "Time Ravage (EGW)",
+    "hash": "59adc0ee5d27780a",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "time-ravage",
+          "name": "Time Ravage",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "10d12",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9840,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:56:51+00:00"
+  },
+  "wristpocket-egw": {
+    "label": "Wristpocket (EGW)",
+    "hash": "63d23e4d42ef9661",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9627,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:56:54+00:00"
+  }
+}

@@ -1,0 +1,594 @@
+{
+  "blade-of-disaster-tce": {
+    "label": "Blade of Disaster (TCE)",
+    "hash": "740c6d9c3ff0d295",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "blade-of-disaster",
+          "name": "Blade of Disaster",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "5 ft.",
+            "attack": {
+              "kind": "melee",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "4d12",
+                  "type": "force"
+                },
+                {
+                  "dice": "8d12",
+                  "type": "force",
+                  "condition": "on a critical hit"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10282,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:04:24+00:00"
+  },
+  "booming-blade-tce": {
+    "label": "Booming Blade (TCE)",
+    "hash": "8cb0f95fd5a916be",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "booming-blade",
+          "name": "Booming Blade",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft.",
+            "damage": [
+              {
+                "dice": {
+                  "1": "1d8",
+                  "5": "2d8",
+                  "11": "3d8",
+                  "17": "4d8"
+                },
+                "type": "thunder",
+                "condition": "if the target willingly moves 5 feet or more before the start of your next turn"
+              }
+            ],
+            "attack": {
+              "kind": "melee"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10701,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:04:30+00:00"
+  },
+  "dream-of-the-blue-veil-tce": {
+    "label": "Dream of the Blue Veil (TCE)",
+    "hash": "79a1975d7cd1aeef",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9801,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:04:42+00:00"
+  },
+  "green-flame-blade-tce": {
+    "label": "Green-Flame Blade (TCE)",
+    "hash": "299241573fedd88e",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "green-flame-blade",
+          "name": "Green-Flame Blade",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft.",
+            "damage": [
+              {
+                "dice": {
+                  "1": "0d8",
+                  "5": "1d8",
+                  "11": "2d8",
+                  "17": "3d8"
+                },
+                "bonus": "spell_mod",
+                "type": "fire",
+                "condition": "on a hit"
+              }
+            ],
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "0d8",
+                    "5": "1d8",
+                    "11": "2d8",
+                    "17": "3d8"
+                  },
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10805,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:04:45+00:00"
+  },
+  "intellect-fortress-tce": {
+    "label": "Intellect Fortress (TCE)",
+    "hash": "ef7724a91ef4f958",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "intellect-fortress",
+          "name": "Intellect Fortress",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "psychic"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9760,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:04:55+00:00"
+  },
+  "lightning-lure-tce": {
+    "label": "Lightning Lure (TCE)",
+    "hash": "5d33e5690f9014c3",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "lightning-lure",
+          "name": "Lightning Lure",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "15 ft.",
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "1d8",
+                    "5": "2d8",
+                    "11": "3d8",
+                    "17": "4d8"
+                  },
+                  "type": "lightning",
+                  "condition": "if it is within 5 feet of you"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9916,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:04:58+00:00"
+  },
+  "mind-sliver-tce": {
+    "label": "Mind Sliver (TCE)",
+    "hash": "0f3457846edc75f9",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "mind-sliver",
+          "name": "Mind Sliver",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "int",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "1d6",
+                    "5": "2d6",
+                    "11": "3d6",
+                    "17": "4d6"
+                  },
+                  "type": "psychic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9908,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:05:02+00:00"
+  },
+  "spirit-shroud-tce": {
+    "label": "Spirit Shroud (TCE)",
+    "hash": "d7b5caaf4cd502f0",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "spirit-shroud",
+          "name": "Spirit Shroud",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "10 ft.",
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "radiant",
+                  "condition": "if radiant is chosen",
+                  "per_slot": "1d8"
+                },
+                {
+                  "dice": "1d8",
+                  "type": "necrotic",
+                  "condition": "if necrotic is chosen",
+                  "per_slot": "1d8"
+                },
+                {
+                  "dice": "1d8",
+                  "type": "cold",
+                  "condition": "if cold is chosen",
+                  "per_slot": "1d8"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 21072,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:05:07+00:00"
+  },
+  "summon-aberration-tce": {
+    "label": "Summon Aberration (TCE)",
+    "hash": "570e7b21bde9a3aa",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9716,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:05:23+00:00"
+  },
+  "summon-beast-tce": {
+    "label": "Summon Beast (TCE)",
+    "hash": "2fb2c6cd126ab82d",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9742,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:05:26+00:00"
+  },
+  "summon-celestial-tce": {
+    "label": "Summon Celestial (TCE)",
+    "hash": "18f78718195f8786",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9728,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:05:29+00:00"
+  },
+  "summon-construct-tce": {
+    "label": "Summon Construct (TCE)",
+    "hash": "ff934443347d2919",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9755,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:05:31+00:00"
+  },
+  "summon-elemental-tce": {
+    "label": "Summon Elemental (TCE)",
+    "hash": "0772bd6960413750",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9758,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:05:33+00:00"
+  },
+  "summon-fey-tce": {
+    "label": "Summon Fey (TCE)",
+    "hash": "83b504d538d0dfb9",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9779,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:05:35+00:00"
+  },
+  "summon-fiend-tce": {
+    "label": "Summon Fiend (TCE)",
+    "hash": "33791405dbd11948",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9781,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:05:40+00:00"
+  },
+  "summon-shadowspawn-tce": {
+    "label": "Summon Shadowspawn (TCE)",
+    "hash": "db9c7b5a453a7ebc",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9745,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:05:43+00:00"
+  },
+  "summon-undead-tce": {
+    "label": "Summon Undead (TCE)",
+    "hash": "5b9182fcb812ca4b",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9743,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:05:45+00:00"
+  },
+  "sword-burst-tce": {
+    "label": "Sword Burst (TCE)",
+    "hash": "79a99361f300f8b3",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "sword-burst",
+          "name": "Sword Burst",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "self",
+            "area": "5-foot radius",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "1d6",
+                    "5": "2d6",
+                    "11": "3d6",
+                    "17": "4d6"
+                  },
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9878,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:05:47+00:00"
+  },
+  "tashas-caustic-brew-tce": {
+    "label": "Tasha's Caustic Brew (TCE)",
+    "hash": "4669c6a62bb2eb8e",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "tasha-s-caustic-brew",
+          "name": "Tasha's Caustic Brew",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot-long, 5-foot-wide line",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "2d4",
+                  "type": "acid",
+                  "per_slot": "2d4"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9898,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:05:51+00:00"
+  },
+  "tashas-mind-whip-tce": {
+    "label": "Tasha's Mind Whip (TCE)",
+    "hash": "d220c47b1369a76e",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "tasha-s-mind-whip",
+          "name": "Tasha's Mind Whip",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "int",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "psychic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9869,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:05:54+00:00"
+  },
+  "tashas-otherworldly-guise-tce": {
+    "label": "Tasha's Otherworldly Guise (TCE)",
+    "hash": "88d76e16d872a03c",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "tasha-s-otherworldly-guise",
+          "name": "Tasha's Otherworldly Guise",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": {
+            "grants": {
+              "speed": {
+                "fly": 40
+              }
+            },
+            "modifiers": [
+              {
+                "target": "ac",
+                "add": 2
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10086,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T11:05:58+00:00"
+  }
+}

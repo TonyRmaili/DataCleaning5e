@@ -1,0 +1,218 @@
+{
+  "hag-eye-mm": {
+    "label": "Hag Eye (MM)",
+    "hash": "3505eb74ff1cf44d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hag-eye",
+          "name": "Hag Eye",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "same plane of existence"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8507,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:22:44+00:00"
+  },
+  "heartstone-mm": {
+    "label": "Heartstone (MM)",
+    "hash": "97256aa0df0e8208",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "heartstone",
+          "name": "Heartstone",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8559,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:22:48+00:00"
+  },
+  "masters-amulet-mm": {
+    "label": "Master's Amulet (MM)",
+    "hash": "cdaf0e80500098da",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8255,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:22:53+00:00"
+  },
+  "soul-bag-mm": {
+    "label": "Soul Bag (MM)",
+    "hash": "f7e6bf0df6155360",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "soul-bag",
+          "name": "Soul Bag",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8187,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:22:55+00:00"
+  },
+  "drow-1-armor-mm": {
+    "label": "Drow +1 Armor (MM)",
+    "hash": "2c78670e1982ce97",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "drow-1-armor",
+          "name": "Drow +1 Armor",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8080,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:33:10+00:00"
+  },
+  "drow-1-weapon-mm": {
+    "label": "Drow +1 Weapon (MM)",
+    "hash": "263e18ae7b2be36c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "drow-1-weapon",
+          "name": "Drow +1 Weapon",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8119,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:33:12+00:00"
+  },
+  "drow-2-armor-mm": {
+    "label": "Drow +2 Armor (MM)",
+    "hash": "147a610567509e16",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "drow-2-armor",
+          "name": "Drow +2 Armor",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8112,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:33:14+00:00"
+  },
+  "drow-2-weapon-mm": {
+    "label": "Drow +2 Weapon (MM)",
+    "hash": "657ee3014b89b74a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "drow-2-weapon",
+          "name": "Drow +2 Weapon",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8077,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:33:17+00:00"
+  },
+  "drow-3-armor-mm": {
+    "label": "Drow +3 Armor (MM)",
+    "hash": "3a28a4c12d7eae5a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "drow-3-armor",
+          "name": "Drow +3 Armor",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8099,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:33:19+00:00"
+  },
+  "drow-3-weapon-mm": {
+    "label": "Drow +3 Weapon (MM)",
+    "hash": "b299416f3dfc0ab0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "drow-3-weapon",
+          "name": "Drow +3 Weapon",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8081,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:33:22+00:00"
+  }
+}

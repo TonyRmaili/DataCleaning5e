@@ -1,0 +1,17 @@
+{
+  "trinket-eet": {
+    "label": "Trinket (EET)",
+    "hash": "bf861406adc28812",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9666,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:54:19+00:00"
+  }
+}

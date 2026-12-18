@@ -1,0 +1,2369 @@
+{
+  "1-all-purpose-tool-tce": {
+    "label": "+1 All-Purpose Tool (TCE)",
+    "hash": "cf4e560200030ab2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "1-all-purpose-tool",
+          "name": "+1 All-Purpose Tool",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9240,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:35:14+00:00"
+  },
+  "1-amulet-of-the-devout-tce": {
+    "label": "+1 Amulet of the Devout (TCE)",
+    "hash": "e79eae90bda592a6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "1-amulet-of-the-devout",
+          "name": "+1 Amulet of the Devout",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8354,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:35:23+00:00"
+  },
+  "1-arcane-grimoire-tce": {
+    "label": "+1 Arcane Grimoire (TCE)",
+    "hash": "51c7629278ce969f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "1-arcane-grimoire",
+          "name": "+1 Arcane Grimoire",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8332,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:35:26+00:00"
+  },
+  "1-bloodwell-vial-tce": {
+    "label": "+1 Bloodwell Vial (TCE)",
+    "hash": "5d1374ee985e9ff5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "1-bloodwell-vial",
+          "name": "+1 Bloodwell Vial",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8517,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:35:30+00:00"
+  },
+  "1-moon-sickle-tce": {
+    "label": "+1 Moon Sickle (TCE)",
+    "hash": "e4ee1bce6dced57e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "1-moon-sickle",
+          "name": "+1 Moon Sickle",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8232,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:35:35+00:00"
+  },
+  "1-rhythm-makers-drum-tce": {
+    "label": "+1 Rhythm-Maker's Drum (TCE)",
+    "hash": "370a1bec324b2df4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "1-rhythm-maker-s-drum",
+          "name": "+1 Rhythm-Maker's Drum",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8138,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:35:38+00:00"
+  },
+  "2-all-purpose-tool-tce": {
+    "label": "+2 All-Purpose Tool (TCE)",
+    "hash": "2d71820efd27c4ac",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "2-all-purpose-tool",
+          "name": "+2 All-Purpose Tool",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8643,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:35:40+00:00"
+  },
+  "2-amulet-of-the-devout-tce": {
+    "label": "+2 Amulet of the Devout (TCE)",
+    "hash": "ca1c99d3b126023b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "2-amulet-of-the-devout",
+          "name": "+2 Amulet of the Devout",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8496,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:35:46+00:00"
+  },
+  "2-arcane-grimoire-tce": {
+    "label": "+2 Arcane Grimoire (TCE)",
+    "hash": "4389ce7e611b28fa",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "2-arcane-grimoire",
+          "name": "+2 Arcane Grimoire",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8244,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:35:50+00:00"
+  },
+  "2-bloodwell-vial-tce": {
+    "label": "+2 Bloodwell Vial (TCE)",
+    "hash": "a36c0a606ad707c9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "2-bloodwell-vial",
+          "name": "+2 Bloodwell Vial",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8480,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:35:54+00:00"
+  },
+  "2-moon-sickle-tce": {
+    "label": "+2 Moon Sickle (TCE)",
+    "hash": "d347485edea9e80f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "2-moon-sickle",
+          "name": "+2 Moon Sickle",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8283,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:35:58+00:00"
+  },
+  "2-rhythm-makers-drum-tce": {
+    "label": "+2 Rhythm-Maker's Drum (TCE)",
+    "hash": "50e03276173be648",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "2-rhythm-maker-s-drum",
+          "name": "+2 Rhythm-Maker's Drum",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8163,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:36:02+00:00"
+  },
+  "3-all-purpose-tool-tce": {
+    "label": "+3 All-Purpose Tool (TCE)",
+    "hash": "8149e32fd698ea4f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "3-all-purpose-tool",
+          "name": "+3 All-Purpose Tool",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8604,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:36:04+00:00"
+  },
+  "3-amulet-of-the-devout-tce": {
+    "label": "+3 Amulet of the Devout (TCE)",
+    "hash": "a48414e7d52fc1ed",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "3-amulet-of-the-devout",
+          "name": "+3 Amulet of the Devout",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8302,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:36:09+00:00"
+  },
+  "3-arcane-grimoire-tce": {
+    "label": "+3 Arcane Grimoire (TCE)",
+    "hash": "d4f9331674f1bf58",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "3-arcane-grimoire",
+          "name": "+3 Arcane Grimoire",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8245,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:36:12+00:00"
+  },
+  "3-bloodwell-vial-tce": {
+    "label": "+3 Bloodwell Vial (TCE)",
+    "hash": "50694633a0ba9ef6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "3-bloodwell-vial",
+          "name": "+3 Bloodwell Vial",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8232,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:36:16+00:00"
+  },
+  "3-moon-sickle-tce": {
+    "label": "+3 Moon Sickle (TCE)",
+    "hash": "d789b654f7caf8b0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "3-moon-sickle",
+          "name": "+3 Moon Sickle",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8176,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:36:18+00:00"
+  },
+  "3-rhythm-makers-drum-tce": {
+    "label": "+3 Rhythm-Maker's Drum (TCE)",
+    "hash": "f53c06cf0579cb95",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "3-rhythm-maker-s-drum",
+          "name": "+3 Rhythm-Maker's Drum",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8145,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:36:21+00:00"
+  },
+  "acid-absorbing-tattoo-tce": {
+    "label": "Acid Absorbing Tattoo (TCE)",
+    "hash": "f83b8e3e34dafb9a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "damage-absorption",
+          "name": "Damage Absorption",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8435,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:36:23+00:00"
+  },
+  "alchemical-compendium-tce": {
+    "label": "Alchemical Compendium (TCE)",
+    "hash": "f2c8ce2877abb1ba",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "alchemical-compendium",
+          "name": "Alchemical Compendium",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "touch"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9325,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:36:27+00:00"
+  },
+  "astral-shard-tce": {
+    "label": "Astral Shard (TCE)",
+    "hash": "e2135cd515e5376b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "astral-shard",
+          "name": "Astral Shard",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8605,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:36:36+00:00"
+  },
+  "astromancy-archive-tce": {
+    "label": "Astromancy Archive (TCE)",
+    "hash": "88fbb8f2b4ee1f40",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "astromancy-archive",
+          "name": "Astromancy Archive",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "range": "30 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19133,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:36:42+00:00"
+  },
+  "atlas-of-endless-horizons-tce": {
+    "label": "Atlas of Endless Horizons (TCE)",
+    "hash": "e54807e12ed59351",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "atlas-of-endless-horizons",
+          "name": "Atlas of Endless Horizons",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "range": "10 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 18310,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:37:05+00:00"
+  },
+  "baba-yagas-mortar-and-pestle-tce": {
+    "label": "Baba Yaga's Mortar and Pestle (TCE)",
+    "hash": "b8eb038274d71d49",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "properties-of-the-mortar",
+          "name": "Properties of the Mortar",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "properties-of-the-pestle",
+          "name": "Properties of the Pestle",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "force",
+                  "condition": "for each charge expended"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "perfect-tools",
+          "name": "Perfect Tools",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "short"
+          }
+        },
+        {
+          "id": "primal-parts",
+          "name": "Primal Parts",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft.",
+            "damage": [
+              {
+                "dice": "4d10",
+                "type": "force",
+                "condition": "at the start of each of your turns while grinding; magic items are unaffected"
+              }
+            ]
+          }
+        },
+        {
+          "id": "traverse-the-night",
+          "name": "Traverse the Night",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "1,000 miles"
+          }
+        },
+        {
+          "id": "bones-know-their-home",
+          "name": "Bones Know Their Home",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 21210,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:37:22+00:00"
+  },
+  "baba-yagas-pestle-tce": {
+    "label": "Baba Yaga's Pestle (TCE)",
+    "hash": "74335ba47ebeb6f0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "baba-yaga-s-pestle",
+          "name": "Baba Yaga's Pestle",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8979,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:37:47+00:00"
+  },
+  "barrier-tattoo-large-tce": {
+    "label": "Barrier Tattoo (Large) (TCE)",
+    "hash": "e846b5232b08c2a0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8166,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:37:56+00:00"
+  },
+  "barrier-tattoo-medium-tce": {
+    "label": "Barrier Tattoo (Medium) (TCE)",
+    "hash": "b07a8a61fd1a2746",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "protection",
+          "name": "Protection",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "ac",
+              "base": "15 + min(dex_mod, 2)",
+              "requires": [
+                "no_armor"
+              ]
+            }
+          ]
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8353,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:37:58+00:00"
+  },
+  "barrier-tattoo-small-tce": {
+    "label": "Barrier Tattoo (Small) (TCE)",
+    "hash": "abe9a0a75cbcdb0e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "protection",
+          "name": "Protection",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "ac",
+              "base": "12 + dex_mod",
+              "requires": [
+                "no_armor"
+              ]
+            }
+          ]
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8280,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:38:02+00:00"
+  },
+  "bell-branch-tce": {
+    "label": "Bell Branch (TCE)",
+    "hash": "803d199a01fcf402",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bell-branch",
+          "name": "Bell Branch",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8526,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:38:05+00:00"
+  },
+  "blood-fury-tattoo-tce": {
+    "label": "Blood Fury Tattoo (TCE)",
+    "hash": "62fcf576006f22ec",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bloodthirsty-strikes",
+          "name": "Bloodthirsty Strikes",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "heal": "4d6",
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "4d6",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 18350,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:38:11+00:00"
+  },
+  "cauldron-of-rebirth-tce": {
+    "label": "Cauldron of Rebirth (TCE)",
+    "hash": "a229e9c1071cee77",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "cauldron-of-rebirth",
+          "name": "Cauldron of Rebirth",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8804,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:38:28+00:00"
+  },
+  "coiling-grasp-tattoo-tce": {
+    "label": "Coiling Grasp Tattoo (TCE)",
+    "hash": "914b7c340a485493",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "grasping-tendrils",
+          "name": "Grasping Tendrils",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "15 ft.",
+            "save": {
+              "ability": "str",
+              "dc": 14,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "force"
+                }
+              ],
+              "conditions": [
+                "grappled"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8390,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:38:35+00:00"
+  },
+  "cold-absorbing-tattoo-tce": {
+    "label": "Cold Absorbing Tattoo (TCE)",
+    "hash": "305ba0d26e734901",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "damage-absorption",
+          "name": "Damage Absorption",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8380,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:38:38+00:00"
+  },
+  "crook-of-rao-tce": {
+    "label": "Crook of Rao (TCE)",
+    "hash": "f1d73cb8026445f2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "absolute-banishment",
+          "name": "Absolute Banishment",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "1 mile"
+          }
+        },
+        {
+          "id": "failing-matrix",
+          "name": "Failing Matrix",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "iggwilv-s-curse",
+          "name": "Iggwilv's Curse",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "destroying-or-repairing-the-crook",
+          "name": "Destroying or Repairing the Crook",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10054,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:38:41+00:00"
+  },
+  "crystalline-chronicle-tce": {
+    "label": "Crystalline Chronicle (TCE)",
+    "hash": "20a30e0334c1bafb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "crystalline-chronicle",
+          "name": "Crystalline Chronicle",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9233,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:38:50+00:00"
+  },
+  "demonomicon-of-iggwilv-tce": {
+    "label": "Demonomicon of Iggwilv (TCE)",
+    "hash": "91b6162bbcaee3d9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "abyssal-reference",
+          "name": "Abyssal Reference",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "check.survival",
+              "add": "2 * pb"
+            }
+          ]
+        },
+        {
+          "id": "fiendish-scourging",
+          "name": "Fiendish Scourging",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "ensnarement",
+          "name": "Ensnarement",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "containment",
+          "name": "Containment",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "save": {
+              "ability": "cha",
+              "dc": 20,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9997,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:38:59+00:00"
+  },
+  "devotees-censer-tce": {
+    "label": "Devotee's Censer (TCE)",
+    "hash": "9610fc123a287914",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "devotee-s-censer",
+          "name": "Devotee's Censer",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "10 feet",
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "radiant"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 18175,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:39:09+00:00"
+  },
+  "duplicitous-manuscript-tce": {
+    "label": "Duplicitous Manuscript (TCE)",
+    "hash": "bb0db1b4a0803a4f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "duplicitous-manuscript",
+          "name": "Duplicitous Manuscript",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9302,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:39:28+00:00"
+  },
+  "eldritch-claw-tattoo-tce": {
+    "label": "Eldritch Claw Tattoo (TCE)",
+    "hash": "e1d0f5057e40078b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "tattoo-attunement",
+          "name": "Tattoo Attunement",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "magical-strikes",
+          "name": "Magical Strikes",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "eldritch-maul",
+          "name": "Eldritch Maul",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "force"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "uses_charge": true
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9162,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:39:39+00:00"
+  },
+  "elemental-essence-shard-tce": {
+    "label": "Elemental Essence Shard (TCE)",
+    "hash": "f15e73ae517aed97",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "elemental-essence-shard",
+          "name": "Elemental Essence Shard",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8537,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:39:47+00:00"
+  },
+  "elemental-essence-shard-air-tce": {
+    "label": "Elemental Essence Shard (Air) (TCE)",
+    "hash": "c1adcabb33dd727c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "property",
+          "name": "Property",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8312,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:39:52+00:00"
+  },
+  "elemental-essence-shard-earth-tce": {
+    "label": "Elemental Essence Shard (Earth) (TCE)",
+    "hash": "998a24eacf2dbe29",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "elemental-essence-shard-earth",
+          "name": "Elemental Essence Shard (Earth)",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "property",
+          "name": "Property",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8679,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:39:55+00:00"
+  },
+  "elemental-essence-shard-fire-tce": {
+    "label": "Elemental Essence Shard (Fire) (TCE)",
+    "hash": "61c09dfad44628c6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "property",
+          "name": "Property",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "damage": [
+              {
+                "dice": "2d10",
+                "type": "fire"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8560,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:40:01+00:00"
+  },
+  "elemental-essence-shard-water-tce": {
+    "label": "Elemental Essence Shard (Water) (TCE)",
+    "hash": "ab57000fb2eb94a7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "property",
+          "name": "Property",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "10-foot radius",
+            "damage": [
+              {
+                "dice": "2d6",
+                "type": "cold"
+              }
+            ],
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8718,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:40:07+00:00"
+  },
+  "far-realm-shard-tce": {
+    "label": "Far Realm Shard (TCE)",
+    "hash": "c041a5e83492d608",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "far-realm-shard",
+          "name": "Far Realm Shard",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "cha",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "psychic"
+                }
+              ],
+              "conditions": [
+                "frightened"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9175,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:40:13+00:00"
+  },
+  "feywild-shard-tce": {
+    "label": "Feywild Shard (TCE)",
+    "hash": "e33e7f342f1dfed2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "feywild-shard",
+          "name": "Feywild Shard",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8657,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:40:23+00:00"
+  },
+  "fire-absorbing-tattoo-tce": {
+    "label": "Fire Absorbing Tattoo (TCE)",
+    "hash": "800036fbce8435cd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "damage-absorption",
+          "name": "Damage Absorption",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8396,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:40:29+00:00"
+  },
+  "force-absorbing-tattoo-tce": {
+    "label": "Force Absorbing Tattoo (TCE)",
+    "hash": "7737f96b0f0f0e16",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "damage-absorption",
+          "name": "Damage Absorption",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8544,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:40:33+00:00"
+  },
+  "fulminating-treatise-tce": {
+    "label": "Fulminating Treatise (TCE)",
+    "hash": "039c00feaee71a32",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "fulminating-treatise",
+          "name": "Fulminating Treatise",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "damage": [
+              {
+                "dice": "2d6",
+                "type": "force"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 18283,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:40:38+00:00"
+  },
+  "ghost-step-tattoo-tce": {
+    "label": "Ghost Step Tattoo (TCE)",
+    "hash": "ea7919c7a0eecb3a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ghostly-form",
+          "name": "Ghostly Form",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "condition_immune": [
+                  "grappled",
+                  "restrained"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8770,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:40:55+00:00"
+  },
+  "guardian-emblem-tce": {
+    "label": "Guardian Emblem (TCE)",
+    "hash": "fbaf7f24027e9e5b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "guardian-emblem",
+          "name": "Guardian Emblem",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8558,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:41:01+00:00"
+  },
+  "heart-weavers-primer-tce": {
+    "label": "Heart Weaver's Primer (TCE)",
+    "hash": "d62800dcb74fe21d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "heart-weaver-s-primer",
+          "name": "Heart Weaver's Primer",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9078,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:41:07+00:00"
+  },
+  "illuminators-tattoo-tce": {
+    "label": "Illuminator's Tattoo (TCE)",
+    "hash": "a14cf232d8510842",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "tattoo-attunement",
+          "name": "Tattoo Attunement",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "magical-scribing",
+          "name": "Magical Scribing",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "touch"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8688,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:41:16+00:00"
+  },
+  "libram-of-souls-and-flesh-tce": {
+    "label": "Libram of Souls and Flesh (TCE)",
+    "hash": "b874b34411f868d7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "libram-of-souls-and-flesh",
+          "name": "Libram of Souls and Flesh",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9295,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:41:22+00:00"
+  },
+  "lifewell-tattoo-tce": {
+    "label": "Lifewell Tattoo (TCE)",
+    "hash": "a4e5dbb277ea3132",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "life-ward",
+          "name": "Life Ward",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8198,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:41:32+00:00"
+  },
+  "lightning-absorbing-tattoo-tce": {
+    "label": "Lightning Absorbing Tattoo (TCE)",
+    "hash": "625d45e61ed6ae50",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "damage-absorption",
+          "name": "Damage Absorption",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8399,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:41:35+00:00"
+  },
+  "lubas-tarokka-of-souls-tce": {
+    "label": "Luba's Tarokka of Souls (TCE)",
+    "hash": "4df93bca34ebb888",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "enduring-vision",
+          "name": "Enduring Vision",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "twist-of-fate",
+          "name": "Twist of Fate",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 2,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "15 ft."
+          }
+        },
+        {
+          "id": "prisoners-of-fate",
+          "name": "Prisoners of Fate",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "shuffling-fate",
+          "name": "Shuffling Fate",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "destroying-the-deck",
+          "name": "Destroying the Deck",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10208,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:41:38+00:00"
+  },
+  "lyre-of-building-tce": {
+    "label": "Lyre of Building (TCE)",
+    "hash": "cd3680bab79fb584",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lyre-of-building",
+          "name": "Lyre of Building",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "range": "300 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8375,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:41:47+00:00"
+  },
+  "masquerade-tattoo-tce": {
+    "label": "Masquerade Tattoo (TCE)",
+    "hash": "4e43659344cc159e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "fluid-ink",
+          "name": "Fluid Ink",
+          "level": 1,
+          "category": "bonus_actions"
+        },
+        {
+          "id": "disguise-self",
+          "name": "Disguise Self",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8617,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:41:51+00:00"
+  },
+  "mighty-servant-of-leuk-o-tce": {
+    "label": "Mighty Servant of Leuk-o (TCE)",
+    "hash": "a118d1a44820d873",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dangerous-attunement",
+          "name": "Dangerous Attunement",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "controlling-the-servant",
+          "name": "Controlling the Servant",
+          "level": 1,
+          "category": "reactions"
+        },
+        {
+          "id": "ghost-in-the-machine",
+          "name": "Ghost in the Machine",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": 20,
+              "on_success": "none",
+              "conditions": [
+                "charmed"
+              ]
+            }
+          }
+        },
+        {
+          "id": "self-destruct",
+          "name": "Self-Destruct",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "100-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": 25,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "25d6",
+                  "type": "force"
+                },
+                {
+                  "dice": "25d6",
+                  "type": "lightning"
+                },
+                {
+                  "dice": "25d6",
+                  "type": "thunder"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 11164,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:41:56+00:00"
+  },
+  "natures-mantle-tce": {
+    "label": "Nature's Mantle (TCE)",
+    "hash": "e60f23cee2264d80",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "nature-s-mantle",
+          "name": "Nature's Mantle",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8223,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:42:12+00:00"
+  },
+  "necrotic-absorbing-tattoo-tce": {
+    "label": "Necrotic Absorbing Tattoo (TCE)",
+    "hash": "654a4ea31d801eb5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "damage-absorption",
+          "name": "Damage Absorption",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8607,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:42:15+00:00"
+  },
+  "outer-essence-shard-tce": {
+    "label": "Outer Essence Shard (TCE)",
+    "hash": "edeac6245dff1721",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "outer-essence-shard",
+          "name": "Outer Essence Shard",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8538,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:42:21+00:00"
+  },
+  "outer-essence-shard-chaotic-tce": {
+    "label": "Outer Essence Shard (Chaotic) (TCE)",
+    "hash": "75eb024ffb672089",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "outer-essence-shard-chaotic",
+          "name": "Outer Essence Shard (Chaotic)",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "property",
+          "name": "Property",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8594,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:42:26+00:00"
+  },
+  "outer-essence-shard-evil-tce": {
+    "label": "Outer Essence Shard (Evil) (TCE)",
+    "hash": "ba8b8e8a55cb6792",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "property",
+          "name": "Property",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8323,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:42:31+00:00"
+  },
+  "outer-essence-shard-good-tce": {
+    "label": "Outer Essence Shard (Good) (TCE)",
+    "hash": "270da46646550edf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "property",
+          "name": "Property",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "range": "30 ft.",
+            "temp_hp": "3d6"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9594,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:42:34+00:00"
+  },
+  "outer-essence-shard-lawful-tce": {
+    "label": "Outer Essence Shard (Lawful) (TCE)",
+    "hash": "dc6b60d088914aef",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "outer-essence-shard-lawful",
+          "name": "Outer Essence Shard (Lawful)",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "property",
+          "name": "Property",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8972,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:42:46+00:00"
+  },
+  "planecallers-codex-tce": {
+    "label": "Planecaller's Codex (TCE)",
+    "hash": "17b3056a9484c9f6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "planecaller-s-codex",
+          "name": "Planecaller's Codex",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8971,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:42:55+00:00"
+  },
+  "poison-absorbing-tattoo-tce": {
+    "label": "Poison Absorbing Tattoo (TCE)",
+    "hash": "3a316caab7049d11",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "damage-absorption",
+          "name": "Damage Absorption",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8497,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:43:02+00:00"
+  },
+  "prosthetic-limb-tce": {
+    "label": "Prosthetic Limb (TCE)",
+    "hash": "6291ef8860328cdb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "prosthetic-limb",
+          "name": "Prosthetic Limb",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8266,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:43:06+00:00"
+  },
+  "protective-verses-tce": {
+    "label": "Protective Verses (TCE)",
+    "hash": "3dc1e9107b3ae12d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "protective-verses",
+          "name": "Protective Verses",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "touch"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 18829,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:43:10+00:00"
+  },
+  "psychic-absorbing-tattoo-tce": {
+    "label": "Psychic Absorbing Tattoo (TCE)",
+    "hash": "a97e6879aaa39073",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "damage-absorption",
+          "name": "Damage Absorption",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8419,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:43:31+00:00"
+  },
+  "radiant-absorbing-tattoo-tce": {
+    "label": "Radiant Absorbing Tattoo (TCE)",
+    "hash": "b48224343ec6f767",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "damage-absorption",
+          "name": "Damage Absorption",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8439,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:43:35+00:00"
+  },
+  "revelers-concertina-tce": {
+    "label": "Reveler's Concertina (TCE)",
+    "hash": "9fd41dfadb20c5e2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8065,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:43:39+00:00"
+  },
+  "shadowfell-brand-tattoo-tce": {
+    "label": "Shadowfell Brand Tattoo (TCE)",
+    "hash": "9d3a86d05660e209",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "shadow-essence",
+          "name": "Shadow Essence",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "shadowy-defense",
+          "name": "Shadowy Defense",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 8496,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:43:41+00:00"
+  },
+  "shadowfell-shard-tce": {
+    "label": "Shadowfell Shard (TCE)",
+    "hash": "ea70876522dd58cf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "shadowfell-shard",
+          "name": "Shadowfell Shard",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8440,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:43:45+00:00"
+  },
+  "spellwrought-tattoo-1st-level-tce": {
+    "label": "Spellwrought Tattoo (1st Level) (TCE)",
+    "hash": "6e466377d6c4e2f2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spellwrought-tattoo-1st-level",
+          "name": "Spellwrought Tattoo (1st Level)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8493,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:43:50+00:00"
+  },
+  "spellwrought-tattoo-2nd-level-tce": {
+    "label": "Spellwrought Tattoo (2nd Level) (TCE)",
+    "hash": "7b3c3096e7759fea",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spellwrought-tattoo-2nd-level",
+          "name": "Spellwrought Tattoo (2nd Level)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8290,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:43:54+00:00"
+  },
+  "spellwrought-tattoo-3rd-level-tce": {
+    "label": "Spellwrought Tattoo (3rd Level) (TCE)",
+    "hash": "046338126fc1610a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spellwrought-tattoo-3rd-level",
+          "name": "Spellwrought Tattoo (3rd Level)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8367,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:43:59+00:00"
+  },
+  "spellwrought-tattoo-4th-level-tce": {
+    "label": "Spellwrought Tattoo (4th Level) (TCE)",
+    "hash": "3bd695937b32e53c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spellwrought-tattoo-4th-level",
+          "name": "Spellwrought Tattoo (4th Level)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8473,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:44:02+00:00"
+  },
+  "spellwrought-tattoo-5th-level-tce": {
+    "label": "Spellwrought Tattoo (5th Level) (TCE)",
+    "hash": "0b4decd3e32bb609",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8155,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:44:07+00:00"
+  },
+  "spellwrought-tattoo-cantrip-tce": {
+    "label": "Spellwrought Tattoo (Cantrip) (TCE)",
+    "hash": "4546e466c259b739",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spellwrought-tattoo-cantrip",
+          "name": "Spellwrought Tattoo (Cantrip)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8367,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:44:09+00:00"
+  },
+  "teeth-of-dahlver-nar-tce": {
+    "label": "Teeth of Dahlver-Nar (TCE)",
+    "hash": "b471b1517aef4fcd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "using-the-teeth",
+          "name": "Using the Teeth",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "sowing-teeth",
+          "name": "Sowing Teeth",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "implanting-teeth",
+          "name": "Implanting Teeth",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "recovering-teeth",
+          "name": "Recovering Teeth",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "destroying-the-teeth",
+          "name": "Destroying the Teeth",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 11759,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:44:13+00:00"
+  },
+  "thunder-absorbing-tattoo-tce": {
+    "label": "Thunder Absorbing Tattoo (TCE)",
+    "hash": "c2a1c8c37c24be08",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "damage-absorption",
+          "name": "Damage Absorption",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8417,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:44:25+00:00"
+  }
+}

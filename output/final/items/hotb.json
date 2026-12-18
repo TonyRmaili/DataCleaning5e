@@ -1,0 +1,46 @@
+[
+    {
+        "id": "borderlands-tabard-hotb",
+        "kind": "item",
+        "name": "Borderlands Tabard",
+        "source": "HotB",
+        "edition": "one",
+        "text": "While you're wearing this tabard, NPCs in the Keep on the Borderlands are initially Friendly toward you.",
+        "item_types": [
+            "adventuring_gear"
+        ],
+        "rarity": "none",
+        "features": [
+            {
+                "id": "borderlands-tabard",
+                "name": "Borderlands Tabard",
+                "level": 1,
+                "category": "traits",
+                "text": "While you're wearing this tabard, NPCs in the Keep on the Borderlands are initially Friendly toward you."
+            }
+        ],
+        "grants": {}
+    },
+    {
+        "id": "cultists-robe-hotb",
+        "kind": "item",
+        "name": "Cultist's Robe",
+        "source": "HotB",
+        "edition": "one",
+        "text": "While wearing this occult outfit, you have Advantage on any ability check you make to impersonate a cultist in the Cult of Chaos.",
+        "item_types": [
+            "adventuring_gear"
+        ],
+        "rarity": "none",
+        "features": [
+            {
+                "id": "cultist-s-robe",
+                "name": "Cultist's Robe",
+                "level": 1,
+                "category": "traits",
+                "text": "While wearing this occult outfit, you have Advantage on any ability check you make to impersonate a cultist in the Cult of Chaos."
+            }
+        ],
+        "grants": {}
+    }
+]

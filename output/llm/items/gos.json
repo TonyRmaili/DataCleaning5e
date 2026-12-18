@@ -1,0 +1,152 @@
+{
+  "charm-of-plant-command-gos": {
+    "label": "Charm of Plant Command (GoS)",
+    "hash": "f25e249e257f766d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "charm-of-plant-command",
+          "name": "Charm of Plant Command",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8180,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:12:06+00:00"
+  },
+  "cursed-luckstone-gos": {
+    "label": "Cursed Luckstone (GoS)",
+    "hash": "91cc3a1c81657ddf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "cursed-luckstone",
+          "name": "Cursed Luckstone",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8424,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:12:09+00:00"
+  },
+  "helm-of-underwater-action-gos": {
+    "label": "Helm of Underwater Action (GoS)",
+    "hash": "199a0953d1db3d51",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "helm-of-underwater-action",
+          "name": "Helm of Underwater Action",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 8118,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:12:32+00:00"
+  },
+  "pipe-of-remembrance-gos": {
+    "label": "Pipe of Remembrance (GoS)",
+    "hash": "69fee3da442800f1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pipe-of-remembrance",
+          "name": "Pipe of Remembrance",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8271,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:12:34+00:00"
+  },
+  "pressure-capsule-gos": {
+    "label": "Pressure Capsule (GoS)",
+    "hash": "6b9f23e953b41bb8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pressure-capsule",
+          "name": "Pressure Capsule",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8036,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:12:38+00:00"
+  },
+  "sekolahian-worshiping-statuette-gos": {
+    "label": "Sekolahian Worshiping Statuette (GoS)",
+    "hash": "b73e9de6183e5a29",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sekolahian-worshiping-statuette",
+          "name": "Sekolahian Worshiping Statuette",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8179,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:12:40+00:00"
+  }
+}

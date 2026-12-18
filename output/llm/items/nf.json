@@ -1,0 +1,215 @@
+{
+  "arcane-battery-nf": {
+    "label": "Arcane Battery (NF)",
+    "hash": "8131e43162e31535",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "arcane-battery",
+          "name": "Arcane Battery",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "Touch"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8123,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:24:57+00:00"
+  },
+  "brooch-of-the-elements-nf": {
+    "label": "Brooch of the Elements (NF)",
+    "hash": "d978a13d5b7db6cf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "brooch-of-the-elements",
+          "name": "Brooch of the Elements",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8160,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:24:59+00:00"
+  },
+  "fork-of-eddy-summoning-nf": {
+    "label": "Fork of Eddy Summoning (NF)",
+    "hash": "599356a5daee9b78",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "fork-of-eddy-summoning",
+          "name": "Fork of Eddy Summoning",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8255,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:25:01+00:00"
+  },
+  "hat-of-vortexes-nf": {
+    "label": "Hat of Vortexes (NF)",
+    "hash": "3e7faa9ff109a650",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hat-of-vortexes",
+          "name": "Hat of Vortexes",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "10-foot Cube"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8203,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:25:04+00:00"
+  },
+  "magen-handbell-nf": {
+    "label": "Magen Handbell (NF)",
+    "hash": "01172ce458b35de3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "magen-handbell",
+          "name": "Magen Handbell",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 feet"
+          }
+        },
+        {
+          "id": "berserk-magen",
+          "name": "Berserk Magen",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8679,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:25:07+00:00"
+  },
+  "mask-of-changed-appearance-nf": {
+    "label": "Mask of Changed Appearance (NF)",
+    "hash": "0bf496fa0e54e769",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mask-of-changed-appearance",
+          "name": "Mask of Changed Appearance",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8366,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:25:12+00:00"
+  },
+  "mythallar-bracelet-nf": {
+    "label": "Mythallar Bracelet (NF)",
+    "hash": "03021aa60f50612b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mythallar-bracelet",
+          "name": "Mythallar Bracelet",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8319,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:25:15+00:00"
+  },
+  "mythallar-cloak-nf": {
+    "label": "Mythallar Cloak (NF)",
+    "hash": "c38bb23d1263a013",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mythallar-cloak",
+          "name": "Mythallar Cloak",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "1d4",
+                  "type": "radiant"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "grants": {
+              "speed": {
+                "fly": 30
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8563,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:25:19+00:00"
+  }
+}

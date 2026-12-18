@@ -1,0 +1,129 @@
+{
+  "harkons-bite-vrgr": {
+    "label": "Harkon's Bite (VRGR)",
+    "hash": "c5c74cdd52c24a9e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "harkon-s-bite",
+          "name": "Harkon's Bite",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8819,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:33:24+00:00"
+  },
+  "horror-trinket-vrgr": {
+    "label": "Horror Trinket (VRGR)",
+    "hash": "46f5d4c23b172ee3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9486,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:33:33+00:00"
+  },
+  "ivanas-whisper-vrgr": {
+    "label": "Ivana's Whisper (VRGR)",
+    "hash": "aff6276bf4e6177e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ivana-s-whisper",
+          "name": "Ivana's Whisper",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 18,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8677,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:33:34+00:00"
+  },
+  "monster-hunters-pack-vrgr": {
+    "label": "Monster Hunter's Pack (VRGR)",
+    "hash": "292dcf07a2be7b05",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7986,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:33:41+00:00"
+  },
+  "nepenthe-vrgr": {
+    "label": "Nepenthe (VRGR)",
+    "hash": "1f2deab64d0cf264",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "nepenthe",
+          "name": "Nepenthe",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d10",
+                  "type": "radiant",
+                  "condition": "when you hit a fiend or an undead"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9316,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:33:43+00:00"
+  }
+}

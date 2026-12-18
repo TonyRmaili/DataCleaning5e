@@ -1,0 +1,46 @@
+{
+  "borderlands-tabard-hotb": {
+    "label": "Borderlands Tabard (HotB)",
+    "hash": "e82609baebe22a4b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "borderlands-tabard",
+          "name": "Borderlands Tabard",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7993,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:13:26+00:00"
+  },
+  "cultists-robe-hotb": {
+    "label": "Cultist's Robe (HotB)",
+    "hash": "1fb7bfc81f9cc5ae",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "cultist-s-robe",
+          "name": "Cultist's Robe",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8020,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:13:28+00:00"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "iggwilvs-horn-ditlcot": {
+    "label": "Iggwilv's Horn (DitLCoT)",
+    "hash": "72528e838457e3b5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8134,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:28:11+00:00"
+  },
+  "potion-of-polychromy-ditlcot": {
+    "label": "Potion of Polychromy (DitLCoT)",
+    "hash": "b466b229fc3a9513",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-polychromy",
+          "name": "Potion of Polychromy",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8942,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:28:13+00:00"
+  },
+  "tashas-creeping-keelboat-ditlcot": {
+    "label": "Tasha's Creeping Keelboat (DitLCoT)",
+    "hash": "5888bb18de0efa89",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "tasha-s-creeping-keelboat",
+          "name": "Tasha's Creeping Keelboat",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8628,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:28:20+00:00"
+  },
+  "demon-skin-ditlcot": {
+    "label": "Demon Skin (DitLCoT)",
+    "hash": "c14b5e16cd6e6490",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "demon-skin",
+          "name": "Demon Skin",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8203,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:30:22+00:00"
+  }
+}

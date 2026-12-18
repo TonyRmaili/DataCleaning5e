@@ -1,0 +1,17 @@
+{
+  "winters-dark-bite-hftt": {
+    "label": "Winter's Dark Bite (HftT)",
+    "hash": "2af85420da77efd4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8009,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:13:24+00:00"
+  }
+}

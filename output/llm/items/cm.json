@@ -1,0 +1,282 @@
+{
+  "alchemy-jug-blue-cm": {
+    "label": "Alchemy Jug (Blue) (CM)",
+    "hash": "7a9b98cbfb3181be",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "alchemy-jug-blue",
+          "name": "Alchemy Jug (Blue)",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8528,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:40+00:00"
+  },
+  "alchemy-jug-orange-cm": {
+    "label": "Alchemy Jug (Orange) (CM)",
+    "hash": "046a70bb562d1b3c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "alchemy-jug-orange",
+          "name": "Alchemy Jug (Orange)",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8453,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:44+00:00"
+  },
+  "cracked-driftglobe-cm": {
+    "label": "Cracked Driftglobe (CM)",
+    "hash": "2b7709a112b0264a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7970,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:48+00:00"
+  },
+  "gloves-of-soul-catching-cm": {
+    "label": "Gloves of Soul Catching (CM)",
+    "hash": "9f0e7929e5bb53f4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "gloves-of-soul-catching",
+          "name": "Gloves of Soul Catching",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "heal": "2d10",
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d10",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8510,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:50+00:00"
+  },
+  "nether-scroll-of-azumar-cm": {
+    "label": "Nether Scroll of Azumar (CM)",
+    "hash": "67ce5916515703e7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "nether-scroll-of-azumar",
+          "name": "Nether Scroll of Azumar",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8423,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:54+00:00"
+  },
+  "orcus-figurine-cm": {
+    "label": "Orcus Figurine (CM)",
+    "hash": "edc91230efde674e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orcus-figurine",
+          "name": "Orcus Figurine",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8727,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:57+00:00"
+  },
+  "radiance-cm": {
+    "label": "Radiance (CM)",
+    "hash": "6f06911b55f2db92",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "radiance",
+          "name": "Radiance",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8407,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:22:02+00:00"
+  },
+  "serpent-scale-armor-cm": {
+    "label": "Serpent Scale Armor (CM)",
+    "hash": "f6a755a980790a89",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "serpent-scale-armor",
+          "name": "Serpent Scale Armor",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8299,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:22:06+00:00"
+  },
+  "serpents-fang-cm": {
+    "label": "Serpent's Fang (CM)",
+    "hash": "15ba0419f9711a00",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "serpent-s-fang",
+          "name": "Serpent's Fang",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d10",
+                  "type": "poison"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8176,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:22:10+00:00"
+  },
+  "staff-of-fate-cm": {
+    "label": "Staff of Fate (CM)",
+    "hash": "e2c44fb0ae6c979f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "altered-outcome",
+          "name": "Altered Outcome",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8453,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:22:12+00:00"
+  },
+  "stonkys-ring-cm": {
+    "label": "Stonky's ring (CM)",
+    "hash": "5c2384a0746c8905",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "stonky-s-ring",
+          "name": "Stonky's ring",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8154,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:22:16+00:00"
+  },
+  "watchful-helm-cm": {
+    "label": "Watchful Helm (CM)",
+    "hash": "bc94fade2f1de69e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "watchful-helm",
+          "name": "Watchful Helm",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8299,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:22:19+00:00"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "antagonize-bmt": {
+    "label": "Antagonize (BMT)",
+    "hash": "6799a7c5efdfa3dc",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "antagonize",
+          "name": "Antagonize",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d4",
+                  "type": "psychic",
+                  "per_slot": "1d4"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9899,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:55:29+00:00"
+  },
+  "spirit-of-death-bmt": {
+    "label": "Spirit of Death (BMT)",
+    "hash": "6d0a2093f16ea586",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9703,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:55:32+00:00"
+  },
+  "spray-of-cards-bmt": {
+    "label": "Spray of Cards (BMT)",
+    "hash": "912eab6bc781156e",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "spray-of-cards",
+          "name": "Spray of Cards",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "15-foot cone",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d10",
+                  "type": "force",
+                  "per_slot": "1d10"
+                }
+              ],
+              "conditions": [
+                "blinded"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9827,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:55:34+00:00"
+  }
+}

@@ -1,0 +1,414 @@
+{
+  "crystal-ball-of-ominous-portent-aud": {
+    "label": "Crystal Ball of Ominous Portent (AUD)",
+    "hash": "5bdac6a5491ba37f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "crystal-ball-of-ominous-portent",
+          "name": "Crystal Ball of Ominous Portent",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8243,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:58:03+00:00"
+  },
+  "eyes-of-deceit-aud": {
+    "label": "Eyes of Deceit (AUD)",
+    "hash": "d7c017c8762c6865",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "eyes-of-deceit",
+          "name": "Eyes of Deceit",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "check.deception",
+              "add": 5
+            }
+          ]
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8071,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:58:07+00:00"
+  },
+  "masqueraders-brooch-aud": {
+    "label": "Masquerader's Brooch (AUD)",
+    "hash": "5c8b4347948aa93e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "illusory-fashion",
+          "name": "Illusory Fashion",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": true
+        },
+        {
+          "id": "shifting-guise",
+          "name": "Shifting Guise",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8818,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:58:11+00:00"
+  },
+  "ring-of-candor-aud": {
+    "label": "Ring of Candor (AUD)",
+    "hash": "b7f86f335d82ad13",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ring-of-candor",
+          "name": "Ring of Candor",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "check.insight",
+              "add": 5
+            }
+          ]
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8129,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:58:19+00:00"
+  },
+  "robe-of-thayan-arcana-aud": {
+    "label": "Robe of Thayan Arcana (AUD)",
+    "hash": "7f71647e4c6a74a7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "empowered-magic",
+          "name": "Empowered Magic",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "spellcasting-focus",
+          "name": "Spellcasting Focus",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8243,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:58:27+00:00"
+  },
+  "scarlet-spellbook-aud": {
+    "label": "Scarlet Spellbook (AUD)",
+    "hash": "01770b54a137ff83",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "arcane-stamina",
+          "name": "Arcane Stamina",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "heal": "2d6 + (level / 2)"
+          }
+        },
+        {
+          "id": "improved-spell-recall",
+          "name": "Improved Spell Recall",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9353,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:58:33+00:00"
+  },
+  "spirit-binding-censer-aud": {
+    "label": "Spirit-Binding Censer (AUD)",
+    "hash": "2d814e0dfbc57c88",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "protective-incense",
+          "name": "Protective Incense",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "30-foot Emanation originating from the censer"
+          },
+          "toggle": {
+            "uses_charge": true
+          }
+        },
+        {
+          "id": "spirit-imprisonment",
+          "name": "Spirit Imprisonment",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "destroying-the-censer",
+          "name": "Destroying the Censer",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9531,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:58:46+00:00"
+  },
+  "staff-of-the-spirit-aegis-aud": {
+    "label": "Staff of the Spirit Aegis (AUD)",
+    "hash": "656fd71177ef61e5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "aura-of-haunted-power",
+          "name": "Aura of Haunted Power",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "30-foot Emanation"
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "cold",
+                  "necrotic",
+                  "psychic"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "illuminating-sight",
+          "name": "Illuminating Sight",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9106,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:58:55+00:00"
+  },
+  "wand-of-enthralling-aud": {
+    "label": "Wand of Enthralling (AUD)",
+    "hash": "84f4ebf2cb4609ae",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7976,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:59:05+00:00"
+  },
+  "life-sapping-blade-aud": {
+    "label": "Life-Sapping Blade (AUD)",
+    "hash": "59b3bf9649478a6a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "life-sapping-blade",
+          "name": "Life-Sapping Blade",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d4",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8364,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:27:34+00:00"
+  },
+  "snipers-bracelet-aud": {
+    "label": "Sniper's Bracelet (AUD)",
+    "hash": "591716540060fec7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sniper-s-bracelet",
+          "name": "Sniper's Bracelet",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8442,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:27:40+00:00"
+  },
+  "spell-fueling-armor-aud": {
+    "label": "Spell-Fueling Armor (AUD)",
+    "hash": "0da704f81b131b65",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potent-spellcasting",
+          "name": "Potent Spellcasting",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "resurgent-power",
+          "name": "Resurgent Power",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8308,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:27:44+00:00"
+  },
+  "thayan-sword-aud": {
+    "label": "Thayan Sword (AUD)",
+    "hash": "c595a1aa669e3731",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "resurgent-warrior",
+          "name": "Resurgent Warrior",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8230,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:27:50+00:00"
+  },
+  "trick-weapon-aud": {
+    "label": "Trick Weapon (AUD)",
+    "hash": "952fa6fb5091cb42",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "trick-weapon",
+          "name": "Trick Weapon",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8297,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:27:52+00:00"
+  }
+}

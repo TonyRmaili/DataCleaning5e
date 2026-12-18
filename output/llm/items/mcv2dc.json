@@ -1,0 +1,70 @@
+{
+  "nightbringer-mcv2dc": {
+    "label": "Nightbringer (MCV2DC)",
+    "hash": "211ace23be2315eb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "nightbringer",
+          "name": "Nightbringer",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "4d4",
+                  "type": "radiant"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "eyes-of-midnight",
+          "name": "Eyes of Midnight",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "midnight-shroud",
+          "name": "Midnight Shroud",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 20,
+              "on_success": "none",
+              "conditions": [
+                "blinded"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 60
+        },
+        "defenses": {
+          "condition_immune": [
+            "charmed",
+            "frightened"
+          ]
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9517,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:22:34+00:00"
+  }
+}

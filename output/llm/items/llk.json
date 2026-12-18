@@ -1,0 +1,523 @@
+{
+  "barrier-peaks-trinket-llk": {
+    "label": "Barrier Peaks Trinket (LLK)",
+    "hash": "cfcb6fa61408f30b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9192,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:20:15+00:00"
+  },
+  "deck-of-several-things-llk": {
+    "label": "Deck of Several Things (LLK)",
+    "hash": "b2bdbe3a26b59d17",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "comet",
+          "name": "Comet",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "euryale",
+          "name": "Euryale",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "save.str",
+              "add": -1
+            },
+            {
+              "target": "save.dex",
+              "add": -1
+            },
+            {
+              "target": "save.con",
+              "add": -1
+            },
+            {
+              "target": "save.int",
+              "add": -1
+            },
+            {
+              "target": "save.wis",
+              "add": -1
+            },
+            {
+              "target": "save.cha",
+              "add": -1
+            }
+          ]
+        },
+        {
+          "id": "the-fates",
+          "name": "The Fates",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "fool",
+          "name": "Fool",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "idiot",
+          "name": "Idiot",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "jester",
+          "name": "Jester",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "throne",
+          "name": "Throne",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "check.persuasion",
+              "add": "pb"
+            }
+          ]
+        },
+        {
+          "id": "vizier",
+          "name": "Vizier",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "the-void",
+          "name": "The Void",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "skills": [
+          "persuasion"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 12864,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:20:17+00:00"
+  },
+  "enchanted-three-dragon-ante-set-llk": {
+    "label": "Enchanted Three-Dragon Ante Set (LLK)",
+    "hash": "471d7dd88015c9ed",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "enchanted-three-dragon-ante-set",
+          "name": "Enchanted Three-Dragon Ante Set",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8122,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:20:38+00:00"
+  },
+  "galders-bubble-pipe-llk": {
+    "label": "Galder's Bubble Pipe (LLK)",
+    "hash": "1fda2019d0791132",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "galder-s-bubble-pipe",
+          "name": "Galder's Bubble Pipe",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8314,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:20:41+00:00"
+  },
+  "hewards-hireling-armor-llk": {
+    "label": "Heward's Hireling Armor (LLK)",
+    "hash": "a80f517185000ac1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "heward-s-hireling-armor",
+          "name": "Heward's Hireling Armor",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8901,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:20:44+00:00"
+  },
+  "ioun-stone-historical-knowledge-llk": {
+    "label": "Ioun Stone, Historical Knowledge (LLK)",
+    "hash": "6583c7095e396256",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ioun-stone-historical-knowledge",
+          "name": "Ioun Stone, Historical Knowledge",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9422,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:20:50+00:00"
+  },
+  "ioun-stone-language-knowledge-llk": {
+    "label": "Ioun Stone, Language Knowledge (LLK)",
+    "hash": "28d66205b852879f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ioun-stone-language-knowledge",
+          "name": "Ioun Stone, Language Knowledge",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8618,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:21:00+00:00"
+  },
+  "ioun-stone-natural-knowledge-llk": {
+    "label": "Ioun Stone, Natural Knowledge (LLK)",
+    "hash": "72afce13aad67bc2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ioun-stone-natural-knowledge",
+          "name": "Ioun Stone, Natural Knowledge",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9233,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:21:05+00:00"
+  },
+  "ioun-stone-religious-knowledge-llk": {
+    "label": "Ioun Stone, Religious Knowledge (LLK)",
+    "hash": "ca8c2488397b9dd7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ioun-stone-religious-knowledge",
+          "name": "Ioun Stone, Religious Knowledge",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8939,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:21:14+00:00"
+  },
+  "ioun-stone-self-preservation-llk": {
+    "label": "Ioun Stone, Self-Preservation (LLK)",
+    "hash": "621b3e76ba94ba87",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ioun-stone-self-preservation",
+          "name": "Ioun Stone, Self-Preservation",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "save.int",
+                "add": 1
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8837,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:21:21+00:00"
+  },
+  "ioun-stone-supreme-intellect-llk": {
+    "label": "Ioun Stone, Supreme Intellect (LLK)",
+    "hash": "374aa9ff1492b4a9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ioun-stone-supreme-intellect",
+          "name": "Ioun Stone, Supreme Intellect",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8574,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:21:27+00:00"
+  },
+  "leather-golem-armor-llk": {
+    "label": "Leather Golem Armor (LLK)",
+    "hash": "e2e6ac035985ca3b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "immutable-form",
+          "name": "Immutable Form",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "lightning-absorption",
+          "name": "Lightning Absorption",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "temp_hp": 5
+          }
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "aversion-of-fire",
+          "name": "Aversion of Fire",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "berserk",
+          "name": "Berserk",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9385,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:21:31+00:00"
+  },
+  "powered-armor-llk": {
+    "label": "Powered Armor (LLK)",
+    "hash": "56ed4a13cc3c935a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "powered-armor",
+          "name": "Powered Armor",
+          "level": 1,
+          "category": "bonus_actions"
+        },
+        {
+          "id": "automatic-defenses",
+          "name": "Automatic Defenses",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "battle-of-wills",
+          "name": "Battle of Wills",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "stasis",
+          "name": "Stasis",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 22682,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:21:40+00:00"
+  },
+  "blade-of-the-medusa-llk": {
+    "label": "Blade of the Medusa (LLK)",
+    "hash": "6e01be7cb610baf8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "blade-of-the-medusa",
+          "name": "Blade of the Medusa",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "restrained",
+                "petrified"
+              ]
+            }
+          }
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9210,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:32:54+00:00"
+  },
+  "gamblers-blade-llk": {
+    "label": "Gambler's Blade (LLK)",
+    "hash": "396fbd4540cdfb34",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8169,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:33:03+00:00"
+  },
+  "polymorph-blade-llk": {
+    "label": "Polymorph Blade (LLK)",
+    "hash": "38214b12f7f1d8ac",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "polymorph-blade",
+          "name": "Polymorph Blade",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any"
+            },
+            "save": {
+              "ability": "wis",
+              "dc": 15,
+              "on_success": "none"
+            }
+          }
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8749,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:33:05+00:00"
+  }
+}

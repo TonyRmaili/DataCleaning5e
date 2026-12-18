@@ -1,0 +1,381 @@
+{
+  "basic-fishing-equipment-aag": {
+    "label": "Basic Fishing Equipment (AAG)",
+    "hash": "bc94673de54024cd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "basic-fishing-equipment",
+          "name": "Basic Fishing Equipment",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8682,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:06:57+00:00"
+  },
+  "bombard-aag": {
+    "label": "Bombard (AAG)",
+    "hash": "5d1c6f7156b89a23",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bombard",
+          "name": "Bombard",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8205,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:07:07+00:00"
+  },
+  "damselfly-ship-aag": {
+    "label": "Damselfly Ship (AAG)",
+    "hash": "594fc679b076475c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8109,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:07:14+00:00"
+  },
+  "fish-suit-aag": {
+    "label": "Fish Suit (AAG)",
+    "hash": "c9107206002d0bb5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "fish-suit",
+          "name": "Fish Suit",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8135,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:07:16+00:00"
+  },
+  "flying-fish-ship-aag": {
+    "label": "Flying Fish Ship (AAG)",
+    "hash": "7f53eec06a4b7986",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8185,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:07:20+00:00"
+  },
+  "hammerhead-ship-aag": {
+    "label": "Hammerhead Ship (AAG)",
+    "hash": "1281f6f13b406a7b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8029,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:07:23+00:00"
+  },
+  "lamprey-ship-aag": {
+    "label": "Lamprey Ship (AAG)",
+    "hash": "47f0c9b095025653",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lamprey-ship",
+          "name": "Lamprey Ship",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8610,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:07:26+00:00"
+  },
+  "living-ship-aag": {
+    "label": "Living Ship (AAG)",
+    "hash": "1eebf57b56c56701",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "living-ship",
+          "name": "Living Ship",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8591,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:07:32+00:00"
+  },
+  "nautiloid-aag": {
+    "label": "Nautiloid (AAG)",
+    "hash": "509478859aa36314",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "nautiloid",
+          "name": "Nautiloid",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8281,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:07:38+00:00"
+  },
+  "nightspider-aag": {
+    "label": "Nightspider (AAG)",
+    "hash": "54030df2884165d7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8093,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:07:44+00:00"
+  },
+  "scorpion-ship-aag": {
+    "label": "Scorpion Ship (AAG)",
+    "hash": "eb0366064024d4bc",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8082,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:07:47+00:00"
+  },
+  "shrike-ship-aag": {
+    "label": "Shrike Ship (AAG)",
+    "hash": "d8eaf2a7883b8612",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "shrike-ship",
+          "name": "Shrike Ship",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8597,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:07:52+00:00"
+  },
+  "space-galleon-aag": {
+    "label": "Space Galleon (AAG)",
+    "hash": "486b16a0b958c262",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8054,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:08:16+00:00"
+  },
+  "spelljamming-helm-aag": {
+    "label": "Spelljamming Helm (AAG)",
+    "hash": "f386fa567a53d868",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spelljamming-helm",
+          "name": "Spelljamming Helm",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "transfer-attunement",
+          "name": "Transfer Attunement",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "touch"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9173,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:08:18+00:00"
+  },
+  "squid-ship-aag": {
+    "label": "Squid Ship (AAG)",
+    "hash": "17f9d62c306ff90f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8204,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:08:25+00:00"
+  },
+  "star-moth-aag": {
+    "label": "Star Moth (AAG)",
+    "hash": "653960b0e737af2a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8045,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:08:28+00:00"
+  },
+  "turtle-ship-aag": {
+    "label": "Turtle Ship (AAG)",
+    "hash": "0f7b2103c919ff2e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "turtle-ship",
+          "name": "Turtle Ship",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8487,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:08:30+00:00"
+  },
+  "tyrant-ship-aag": {
+    "label": "Tyrant Ship (AAG)",
+    "hash": "1a449d8ce9ded923",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8643,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:08:35+00:00"
+  },
+  "wasp-ship-aag": {
+    "label": "Wasp Ship (AAG)",
+    "hash": "99cb8872041968d8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8133,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:08:41+00:00"
+  },
+  "wildspace-orrery-aag": {
+    "label": "Wildspace Orrery (AAG)",
+    "hash": "135319b97d7a76f4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wildspace-orrery",
+          "name": "Wildspace Orrery",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8173,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:08:44+00:00"
+  }
+}

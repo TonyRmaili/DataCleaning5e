@@ -1,0 +1,727 @@
+{
+  "amulet-of-the-black-skull-toa": {
+    "label": "Amulet of the Black Skull (ToA)",
+    "hash": "2e172a2d8a3e2a7d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "amulet-of-the-black-skull",
+          "name": "Amulet of the Black Skull",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "100 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8734,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:30:21+00:00"
+  },
+  "arcanaloths-music-box-toa": {
+    "label": "Arcanaloth's Music Box (ToA)",
+    "hash": "45873562f68a0718",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "arcanaloth-s-music-box",
+          "name": "Arcanaloth's Music Box",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8213,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:30:25+00:00"
+  },
+  "bob-toa": {
+    "label": "Bob (ToA)",
+    "hash": "eef8164775ad309e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bob",
+          "name": "Bob",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8048,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:30:28+00:00"
+  },
+  "bookmark-toa": {
+    "label": "Bookmark (ToA)",
+    "hash": "6e25f85d1c983ef5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bookmark",
+          "name": "Bookmark",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9163,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:30:30+00:00"
+  },
+  "canoe-toa": {
+    "label": "Canoe (ToA)",
+    "hash": "bb7133a5848f6b79",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7990,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:30:40+00:00"
+  },
+  "dancing-monkey-fruit-toa": {
+    "label": "Dancing Monkey Fruit (ToA)",
+    "hash": "6fea0345df7f1796",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dancing-monkey-fruit",
+          "name": "Dancing Monkey Fruit",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 14,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8445,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:30:42+00:00"
+  },
+  "devlins-staff-of-striking-toa": {
+    "label": "Devlin's Staff of Striking (ToA)",
+    "hash": "102ff781dd3e14be",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "devlin-s-staff-of-striking",
+          "name": "Devlin's Staff of Striking",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8800,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:30:47+00:00"
+  },
+  "draconic-longsword-toa": {
+    "label": "Draconic Longsword (ToA)",
+    "hash": "f8ec3ed4d26d0720",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {
+        "languages": [
+          "draconic"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 7963,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:30:53+00:00"
+  },
+  "ghost-lantern-toa": {
+    "label": "Ghost Lantern (ToA)",
+    "hash": "280d8ac54e6fd6e9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ghost-lantern",
+          "name": "Ghost Lantern",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9898,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:30:56+00:00"
+  },
+  "insect-repellent-block-of-incense-toa": {
+    "label": "Insect Repellent (block of incense) (ToA)",
+    "hash": "9acbd99a2e99084b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "insect-repellent-block-of-incense",
+          "name": "Insect Repellent (block of incense)",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8455,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:31:12+00:00"
+  },
+  "insect-repellent-greasy-salve-toa": {
+    "label": "Insect Repellent (greasy salve) (ToA)",
+    "hash": "f4ea4d7d0cdaf2a3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "insect-repellent-greasy-salve",
+          "name": "Insect Repellent (greasy salve)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8231,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:31:18+00:00"
+  },
+  "mask-of-the-beast-toa": {
+    "label": "Mask of the Beast (ToA)",
+    "hash": "4afef75c4c402df1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7984,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:31:21+00:00"
+  },
+  "menga-leaves-1-ounce-toa": {
+    "label": "Menga leaves (1 ounce) (ToA)",
+    "hash": "deb9a89fd18d448c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "menga-leaves-1-ounce",
+          "name": "Menga leaves (1 ounce)",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "heal": 1
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8543,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:31:23+00:00"
+  },
+  "petrified-grung-egg-toa": {
+    "label": "Petrified Grung Egg (ToA)",
+    "hash": "3fd4fce86636dd6a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "petrified-grung-egg",
+          "name": "Petrified Grung Egg",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8334,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:31:28+00:00"
+  },
+  "rain-catcher-toa": {
+    "label": "Rain Catcher (ToA)",
+    "hash": "383081b9b7b0864a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8035,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:31:32+00:00"
+  },
+  "ring-of-winter-toa": {
+    "label": "Ring of Winter (ToA)",
+    "hash": "ee84bc3efb3efb48",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "nondetection",
+          "name": "Nondetection",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "frozen-time",
+          "name": "Frozen Time",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "cold-immunity",
+          "name": "Cold Immunity",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "magic",
+          "name": "Magic",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {
+        "defenses": {
+          "immune": [
+            "cold"
+          ]
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 10173,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:31:34+00:00"
+  },
+  "ryath-root-toa": {
+    "label": "Ryath Root (ToA)",
+    "hash": "9edcd01933f5e1a2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ryath-root",
+          "name": "Ryath Root",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "temp_hp": "2d4",
+            "save": {
+              "ability": "con",
+              "dc": 13,
+              "on_success": "none",
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8374,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:31:43+00:00"
+  },
+  "scorpion-armor-toa": {
+    "label": "Scorpion Armor (ToA)",
+    "hash": "5ef00bee509f2671",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "scorpion-armor",
+          "name": "Scorpion Armor",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "initiative",
+              "add": 5
+            }
+          ]
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "10d10",
+                  "bonus": 45,
+                  "type": "poison"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9195,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:31:48+00:00"
+  },
+  "shield-of-shouting-toa": {
+    "label": "Shield of Shouting (ToA)",
+    "hash": "f4c295da97bc8eaa",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "shield-of-shouting",
+          "name": "Shield of Shouting",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8018,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:31:58+00:00"
+  },
+  "sinda-berries-10-toa": {
+    "label": "Sinda berries (10) (ToA)",
+    "hash": "eb4d673ec55ef9f1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sinda-berries-10",
+          "name": "Sinda berries (10)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8092,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:32:00+00:00"
+  },
+  "staff-of-the-forgotten-one-toa": {
+    "label": "Staff of the Forgotten One (ToA)",
+    "hash": "a3d0bbf02352c786",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "beneficial-properties",
+          "name": "Beneficial Properties",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          },
+          "modifiers": [
+            {
+              "target": "check.arcana",
+              "add": "pb"
+            },
+            {
+              "target": "check.history",
+              "add": "pb"
+            }
+          ]
+        },
+        {
+          "id": "invoke-curse",
+          "name": "Invoke Curse",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 feet",
+            "save": {
+              "ability": "con",
+              "on_success": "none"
+            }
+          }
+        },
+        {
+          "id": "the-forgotten-one",
+          "name": "The Forgotten One",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "destroying-the-staff",
+          "name": "Destroying the Staff",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": 18,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "24d10",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "defenses": {
+          "condition_immune": [
+            "blinded",
+            "charmed",
+            "deafened",
+            "frightened",
+            "petrified",
+            "stunned"
+          ]
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9986,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:32:02+00:00"
+  },
+  "tej-toa": {
+    "label": "Tej (ToA)",
+    "hash": "2f1d1ad9013400cf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8005,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:32:13+00:00"
+  },
+  "wildroot-toa": {
+    "label": "Wildroot (ToA)",
+    "hash": "a79699bcf54e17ec",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wildroot",
+          "name": "Wildroot",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8346,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:32:15+00:00"
+  },
+  "wukka-nut-toa": {
+    "label": "Wukka Nut (ToA)",
+    "hash": "576cbec539924814",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8372,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:32:20+00:00"
+  },
+  "yahcha-toa": {
+    "label": "Yahcha (ToA)",
+    "hash": "7646c3fb719b02da",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "yahcha",
+          "name": "Yahcha",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8305,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:32:24+00:00"
+  },
+  "zabou-toa": {
+    "label": "Zabou (ToA)",
+    "hash": "f997a00c56361f94",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "zabou",
+          "name": "Zabou",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft.",
+            "area": "10-foot-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": 10,
+              "on_success": "none",
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8291,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:32:28+00:00"
+  },
+  "yklwa-toa": {
+    "label": "Yklwa (ToA)",
+    "hash": "77fcb99888e90bad",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8015,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:47+00:00"
+  }
+}

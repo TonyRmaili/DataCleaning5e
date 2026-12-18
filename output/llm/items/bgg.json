@@ -1,0 +1,1211 @@
+{
+  "adze-of-annam-bgg": {
+    "label": "Adze of Annam (BGG)",
+    "hash": "609350e637588485",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "magic-weapon",
+          "name": "Magic Weapon",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "3d12",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8758,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:01:05+00:00"
+  },
+  "bigbys-beneficent-bracelet-bgg": {
+    "label": "Bigby's Beneficent Bracelet (BGG)",
+    "hash": "b3dac6ecf54fb180",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "force-sculpture",
+          "name": "Force Sculpture",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 3,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "10 ft."
+          }
+        },
+        {
+          "id": "helpful-hand",
+          "name": "Helpful Hand",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9115,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:01:11+00:00"
+  },
+  "crown-of-the-wrath-bringer-bgg": {
+    "label": "Crown of the Wrath Bringer (BGG)",
+    "hash": "9f9554db64b2526f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "crown-of-the-wrath-bringer",
+          "name": "Crown of the Wrath Bringer",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "invoking-the-rune",
+          "name": "Invoking the Rune",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8854,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:01:20+00:00"
+  },
+  "delvers-claws-bgg": {
+    "label": "Delver's Claws (BGG)",
+    "hash": "578dbebaa1baf214",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "invoking-the-rune",
+          "name": "Invoking the Rune",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "blindsight": 15
+        },
+        "speed": {
+          "burrow": "walk"
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 8472,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:01:30+00:00"
+  },
+  "elven-thrower-bgg": {
+    "label": "Elven Thrower (BGG)",
+    "hash": "6a7566484b85f8f4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "elven-thrower",
+          "name": "Elven Thrower",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "weapon"
+                },
+                {
+                  "dice": "1d8",
+                  "type": "weapon",
+                  "condition": "extra if the target is a Giant"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8867,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:01:36+00:00"
+  },
+  "giant-trinket-bgg": {
+    "label": "Giant Trinket (BGG)",
+    "hash": "e86388e78bcb9404",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8073,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:01:44+00:00"
+  },
+  "glowrune-pigment-bgg": {
+    "label": "Glowrune Pigment (BGG)",
+    "hash": "bfd76a1204d3a13d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "journey-rune",
+          "name": "Journey Rune",
+          "level": 1,
+          "category": "traits",
+          "toggle": true
+        },
+        {
+          "id": "life-rune",
+          "name": "Life Rune",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "temp_hp": 10
+          },
+          "toggle": true
+        },
+        {
+          "id": "light-rune",
+          "name": "Light Rune",
+          "level": 1,
+          "category": "traits",
+          "toggle": true
+        },
+        {
+          "id": "mountain-rune",
+          "name": "Mountain Rune",
+          "level": 1,
+          "category": "traits",
+          "toggle": true
+        },
+        {
+          "id": "shield-rune",
+          "name": "Shield Rune",
+          "level": 1,
+          "category": "traits",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9734,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:01:47+00:00"
+  },
+  "goose-egg-trinket-bgg": {
+    "label": "Goose Egg Trinket (BGG)",
+    "hash": "3495d3b739b00e0f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8225,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:01:59+00:00"
+  },
+  "harp-of-gilded-plenty-bgg": {
+    "label": "Harp of Gilded Plenty (BGG)",
+    "hash": "3a2fa9869e77950b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "harp-of-gilded-plenty",
+          "name": "Harp of Gilded Plenty",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "stalwart-song",
+          "name": "Stalwart Song",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "soothing-melody",
+          "name": "Soothing Melody",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10369,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:02:02+00:00"
+  },
+  "helm-of-perfect-potential-bgg": {
+    "label": "Helm of Perfect Potential (BGG)",
+    "hash": "cfbbb827faf05e0a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "master-of-guile",
+          "name": "Master of Guile",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "arrow-of-elemental-havoc",
+          "name": "Arrow of Elemental Havoc",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "90 ft.",
+            "save": {
+              "ability": "dex",
+              "dc": 20,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d6",
+                  "type": "acid",
+                  "condition": "your choice"
+                },
+                {
+                  "dice": "4d6",
+                  "type": "cold",
+                  "condition": "your choice"
+                },
+                {
+                  "dice": "4d6",
+                  "type": "fire",
+                  "condition": "your choice"
+                },
+                {
+                  "dice": "4d6",
+                  "type": "lightning",
+                  "condition": "your choice"
+                },
+                {
+                  "dice": "4d6",
+                  "type": "thunder",
+                  "condition": "your choice"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8815,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:02:16+00:00"
+  },
+  "horizon-puzzle-cube-bgg": {
+    "label": "Horizon Puzzle Cube (BGG)",
+    "hash": "dbb504c366b6e501",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "horizon-puzzle-cube",
+          "name": "Horizon Puzzle Cube",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8442,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:02:22+00:00"
+  },
+  "lash-of-immolation-bgg": {
+    "label": "Lash of Immolation (BGG)",
+    "hash": "8ce97b0b19638b6a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lash-of-immolation",
+          "name": "Lash of Immolation",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "invoking-the-rune",
+          "name": "Invoking the Rune",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8785,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:02:28+00:00"
+  },
+  "longbow-of-the-healing-hearth-bgg": {
+    "label": "Longbow of the Healing Hearth (BGG)",
+    "hash": "7a2fe10a67133ad3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "curative-arrow",
+          "name": "Curative Arrow",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "150 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8918,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:02:35+00:00"
+  },
+  "lucent-destroyer-bgg": {
+    "label": "Lucent Destroyer (BGG)",
+    "hash": "f59d284bb8e79e35",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8220,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:02:43+00:00"
+  },
+  "mistral-mantle-bgg": {
+    "label": "Mistral Mantle (BGG)",
+    "hash": "0cbd7cb098fd036f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mistral-mantle",
+          "name": "Mistral Mantle",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "range": "5 ft.",
+            "save": {
+              "ability": "dex",
+              "dc": 14,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "cold"
+                }
+              ],
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        },
+        {
+          "id": "invoking-the-rune",
+          "name": "Invoking the Rune",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9340,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:02:48+00:00"
+  },
+  "nimbus-coronet-bgg": {
+    "label": "Nimbus Coronet (BGG)",
+    "hash": "edc08440585368d0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "nimbus-coronet",
+          "name": "Nimbus Coronet",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "15 ft."
+          }
+        },
+        {
+          "id": "invoking-the-rune",
+          "name": "Invoking the Rune",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "speed": {
+                "fly": 60
+              },
+              "defenses": {
+                "resist": [
+                  "bludgeoning",
+                  "piercing",
+                  "slashing"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8953,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:03:03+00:00"
+  },
+  "orb-of-skoraeus-bgg": {
+    "label": "Orb of Skoraeus (BGG)",
+    "hash": "cfbed8b3d70e31c9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orb-of-skoraeus",
+          "name": "Orb of Skoraeus",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "abundant-components",
+          "name": "Abundant Components",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "astute-mind",
+          "name": "Astute Mind",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "divine-sight",
+          "name": "Divine Sight",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9334,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:03:12+00:00"
+  },
+  "prehistoric-figurine-of-wondrous-power-carnelian-triceratops-bgg": {
+    "label": "Prehistoric Figurine of Wondrous Power, Carnelian Triceratops (BGG)",
+    "hash": "307fb9d5853e6000",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "carnelian-triceratops",
+          "name": "Carnelian Triceratops",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8457,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:03:21+00:00"
+  },
+  "prehistoric-figurine-of-wondrous-power-jasper-tyrannosaurus-rex-bgg": {
+    "label": "Prehistoric Figurine of Wondrous Power, Jasper Tyrannosaurus Rex (BGG)",
+    "hash": "3b7cf1371b03b2df",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "jasper-tyrannosaurus-rex",
+          "name": "Jasper Tyrannosaurus Rex",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8698,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:03:25+00:00"
+  },
+  "prehistoric-figurine-of-wondrous-power-kyanite-pteranodon-bgg": {
+    "label": "Prehistoric Figurine of Wondrous Power, Kyanite Pteranodon (BGG)",
+    "hash": "bf1ced4b1e4a8688",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "kyanite-pteranodon",
+          "name": "Kyanite Pteranodon",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8658,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:03:30+00:00"
+  },
+  "prehistoric-figurine-of-wondrous-power-pyrite-plesiosaurus-bgg": {
+    "label": "Prehistoric Figurine of Wondrous Power, Pyrite Plesiosaurus (BGG)",
+    "hash": "a66bcb8f08a0200f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pyrite-plesiosaurus",
+          "name": "Pyrite Plesiosaurus",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8731,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:03:36+00:00"
+  },
+  "reapers-scream-bgg": {
+    "label": "Reaper's Scream (BGG)",
+    "hash": "0e70c67c1b1b193d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "reaper-s-scream",
+          "name": "Reaper's Scream",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "invoking-the-rune",
+          "name": "Invoking the Rune",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "60 ft.",
+            "save": {
+              "ability": "wis",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "stunned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8973,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:03:43+00:00"
+  },
+  "ring-of-amity-bgg": {
+    "label": "Ring of Amity (BGG)",
+    "hash": "18d76fb48639de8a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ring-of-amity",
+          "name": "Ring of Amity",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "invoking-the-rune",
+          "name": "Invoking the Rune",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9082,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:03:53+00:00"
+  },
+  "sanctum-amulet-bgg": {
+    "label": "Sanctum Amulet (BGG)",
+    "hash": "da5cf4a6017ac582",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "invoking-the-rune",
+          "name": "Invoking the Rune",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "60 feet"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8278,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:04:03+00:00"
+  },
+  "shield-of-the-blazing-dreadnought-bgg": {
+    "label": "Shield of the Blazing Dreadnought (BGG)",
+    "hash": "9dc205145f0a2cfe",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "blazing-soul",
+          "name": "Blazing Soul",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "defenses": {
+                "immune": [
+                  "fire"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "cleansing-fire",
+          "name": "Cleansing Fire",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft."
+          }
+        },
+        {
+          "id": "shield-bash",
+          "name": "Shield Bash",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft.",
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + str_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "bludgeoning"
+                },
+                {
+                  "dice": "3d6",
+                  "type": "fire"
+                }
+              ],
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9367,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:04:14+00:00"
+  },
+  "staff-of-the-rooted-hills-bgg": {
+    "label": "Staff of the Rooted Hills (BGG)",
+    "hash": "8bae4ac24ba72fd9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "staff-of-the-rooted-hills",
+          "name": "Staff of the Rooted Hills",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "str",
+              "dc": 12,
+              "on_success": "none",
+              "conditions": [
+                "restrained"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8617,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:04:25+00:00"
+  },
+  "stonebreakers-breastplate-bgg": {
+    "label": "Stonebreaker's Breastplate (BGG)",
+    "hash": "f84be6d8e7c4cc37",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "invoking-the-rune",
+          "name": "Invoking the Rune",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "defenses": {
+          "resist": [
+            "bludgeoning",
+            "piercing",
+            "slashing"
+          ],
+          "condition_immune": [
+            "prone"
+          ]
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 8451,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:04:32+00:00"
+  },
+  "thunderbuss-bgg": {
+    "label": "Thunderbuss (BGG)",
+    "hash": "05795307d9461e65",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "invoking-the-rune",
+          "name": "Invoking the Rune",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft.",
+            "area": "10-foot-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": 14,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "thunder"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8334,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:04:36+00:00"
+  },
+  "war-horn-of-valor-bgg": {
+    "label": "War Horn of Valor (BGG)",
+    "hash": "ddd6dcf577102076",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "war-horn-of-valor",
+          "name": "War Horn of Valor",
+          "level": 1,
+          "category": "bonus_actions"
+        },
+        {
+          "id": "invoking-the-rune",
+          "name": "Invoking the Rune",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "toggle": {
+            "uses_charge": true,
+            "modifiers": [
+              {
+                "target": "ac",
+                "add": 1
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8968,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:04:40+00:00"
+  },
+  "wayfarers-boots-bgg": {
+    "label": "Wayfarer's Boots (BGG)",
+    "hash": "9c168cb0da785f05",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wayfarer-s-boots",
+          "name": "Wayfarer's Boots",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8281,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:04:53+00:00"
+  },
+  "wyrmreaver-gauntlets-bgg": {
+    "label": "Wyrmreaver Gauntlets (BGG)",
+    "hash": "d58cd0d64f426933",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wyrmreaver-gauntlets",
+          "name": "Wyrmreaver Gauntlets",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "invoking-the-runes",
+          "name": "Invoking the Runes",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + str_mod",
+              "on_success": "none",
+              "conditions": [
+                "prone"
+              ]
+            }
+          },
+          "toggle": {
+            "uses_charge": true
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9685,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:05:00+00:00"
+  },
+  "armor-of-safeguarding-bgg": {
+    "label": "Armor of Safeguarding (BGG)",
+    "hash": "2b57da04b79dd4b1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "armor-of-safeguarding",
+          "name": "Armor of Safeguarding",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "hp_max",
+              "add": "10 + level"
+            }
+          ]
+        },
+        {
+          "id": "invoking-the-rune",
+          "name": "Invoking the Rune",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8578,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:27:59+00:00"
+  },
+  "bloodshed-blade-bgg": {
+    "label": "Bloodshed Blade (BGG)",
+    "hash": "a09e5a4d34d3be9e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bloodshed-blade",
+          "name": "Bloodshed Blade",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "damage",
+              "add": "max(1, con_mod)"
+            }
+          ]
+        },
+        {
+          "id": "invoking-the-rune",
+          "name": "Invoking the Rune",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8961,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:28:04+00:00"
+  },
+  "zephyr-armor-bgg": {
+    "label": "Zephyr Armor (BGG)",
+    "hash": "1607a79d7e687a76",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "zephyr-armor",
+          "name": "Zephyr Armor",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8342,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:28:12+00:00"
+  }
+}

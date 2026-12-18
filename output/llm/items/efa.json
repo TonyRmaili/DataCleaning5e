@@ -1,0 +1,221 @@
+{
+  "boots-of-the-winding-path-efa": {
+    "label": "Boots of the Winding Path (EFA)",
+    "hash": "ad753483da6fcc69",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "boots-of-the-winding-path",
+          "name": "Boots of the Winding Path",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "15 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8100,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:54:20+00:00"
+  },
+  "helm-of-awareness-efa": {
+    "label": "Helm of Awareness (EFA)",
+    "hash": "14766008a9697248",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "helm-of-awareness",
+          "name": "Helm of Awareness",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8014,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:54:23+00:00"
+  },
+  "manifold-tool-efa": {
+    "label": "Manifold Tool (EFA)",
+    "hash": "eb7cc314b6337ba0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "manifold-tool",
+          "name": "Manifold Tool",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8178,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:54:25+00:00"
+  },
+  "mind-sharpener-efa": {
+    "label": "Mind Sharpener (EFA)",
+    "hash": "170648cf1307d5c3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mind-sharpener",
+          "name": "Mind Sharpener",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8070,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:54:28+00:00"
+  },
+  "repulsion-shield-efa": {
+    "label": "Repulsion Shield (EFA)",
+    "hash": "581ac88770c4bd11",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "repulsion-shield",
+          "name": "Repulsion Shield",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "range": "5 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8175,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:54:30+00:00"
+  },
+  "spell-refueling-ring-efa": {
+    "label": "Spell-Refueling Ring (EFA)",
+    "hash": "b8492089ef6db045",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spell-refueling-ring",
+          "name": "Spell-Refueling Ring",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8119,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:54:33+00:00"
+  },
+  "dazzling-weapon-efa": {
+    "label": "Dazzling Weapon (EFA)",
+    "hash": "6d1a45790f117b76",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dazzling-weapon",
+          "name": "Dazzling Weapon",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "blinded"
+              ]
+            }
+          },
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 17552,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:30:41+00:00"
+  },
+  "repeating-shot-efa": {
+    "label": "Repeating Shot (EFA)",
+    "hash": "4c78acaa3ce68109",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "repeating-shot",
+          "name": "Repeating Shot",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8129,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:30:53+00:00"
+  },
+  "returning-weapon-efa": {
+    "label": "Returning Weapon (EFA)",
+    "hash": "81ef4e3592f77fa8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "returning-weapon",
+          "name": "Returning Weapon",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8060,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:30:56+00:00"
+  }
+}

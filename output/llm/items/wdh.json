@@ -1,0 +1,753 @@
+{
+  "adamantine-bar-wdh": {
+    "label": "Adamantine Bar (WDH)",
+    "hash": "01aa14f2a0fc7941",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-09T11:36:13+00:00"
+  },
+  "adjustable-stilts-wdh": {
+    "label": "Adjustable Stilts (WDH)",
+    "hash": "b36c88e158a5b7bc",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "adjustable-stilts",
+          "name": "Adjustable Stilts",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8116,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:36:13+00:00"
+  },
+  "azuredge-wdh": {
+    "label": "Azuredge (WDH)",
+    "hash": "a939520b080754b6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "azuredge",
+          "name": "Azuredge",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "radiant",
+                  "condition": "when you hit a fiend or an undead"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "hurling",
+          "name": "Hurling",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft. (long range 180 ft.)",
+            "attack": {
+              "kind": "ranged"
+            }
+          }
+        },
+        {
+          "id": "illumination",
+          "name": "Illumination",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        },
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10546,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:36:15+00:00"
+  },
+  "backpack-parachute-wdh": {
+    "label": "Backpack Parachute (WDH)",
+    "hash": "fb4a8b08ac42b6a1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "backpack-parachute",
+          "name": "Backpack Parachute",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8574,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:36:31+00:00"
+  },
+  "badge-of-the-watch-wdh": {
+    "label": "Badge of the Watch (WDH)",
+    "hash": "e72673d87915c8c3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "badge-of-the-watch",
+          "name": "Badge of the Watch",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8622,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:36:37+00:00"
+  },
+  "barking-box-wdh": {
+    "label": "Barking Box (WDH)",
+    "hash": "160d1349a42788e4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "barking-box",
+          "name": "Barking Box",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8304,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:36:42+00:00"
+  },
+  "blackstaff-wdh": {
+    "label": "Blackstaff (WDH)",
+    "hash": "9a23712d5808c9b0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "power-strike",
+          "name": "Power Strike",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "retributive-strike",
+          "name": "Retributive Strike",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": 17,
+              "on_success": "half"
+            }
+          }
+        },
+        {
+          "id": "animate-walking-statues",
+          "name": "Animate Walking Statues",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "dispel-magic",
+          "name": "Dispel Magic",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "touch",
+            "attack": {
+              "kind": "melee"
+            }
+          }
+        },
+        {
+          "id": "drain-magic",
+          "name": "Drain Magic",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            }
+          }
+        },
+        {
+          "id": "master-of-enchantment",
+          "name": "Master of Enchantment",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "personality",
+          "name": "Personality",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "spirit-trap",
+          "name": "Spirit Trap",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 11370,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:36:48+00:00"
+  },
+  "bracer-of-flying-daggers-wdh": {
+    "label": "Bracer of Flying Daggers (WDH)",
+    "hash": "09ac88c9da741377",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bracer-of-flying-daggers",
+          "name": "Bracer of Flying Daggers",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "ranged"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8236,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:37:03+00:00"
+  },
+  "charred-wand-of-magic-missiles-wdh": {
+    "label": "Charred Wand of Magic Missiles (WDH)",
+    "hash": "91081391da890ee1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "charred-wand-of-magic-missiles",
+          "name": "Charred Wand of Magic Missiles",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8338,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:37:07+00:00"
+  },
+  "dragon-wdh": {
+    "label": "Dragon (WDH)",
+    "hash": "ad85a96165603968",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7944,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:37:10+00:00"
+  },
+  "dragonstaff-of-ahghairon-wdh": {
+    "label": "Dragonstaff of Ahghairon (WDH)",
+    "hash": "d650f74d435fc954",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dragonstaff-of-ahghairon",
+          "name": "Dragonstaff of Ahghairon",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8723,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:37:12+00:00"
+  },
+  "eyescratch-wdh": {
+    "label": "Eyescratch (WDH)",
+    "hash": "6742e0b65e170f43",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "eyescratch",
+          "name": "Eyescratch",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 14,
+              "on_success": "none",
+              "conditions": [
+                "poisoned",
+                "blinded"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8364,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:37:19+00:00"
+  },
+  "feather-of-diatryma-summoning-wdh": {
+    "label": "Feather of Diatryma Summoning (WDH)",
+    "hash": "1d5eebe0fc849b02",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "feather-of-diatryma-summoning",
+          "name": "Feather of Diatryma Summoning",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8420,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:37:23+00:00"
+  },
+  "harbor-moon-wdh": {
+    "label": "Harbor Moon (WDH)",
+    "hash": "11c316d00f494172",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7955,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:37:27+00:00"
+  },
+  "knaves-eye-patch-wdh": {
+    "label": "Knave's Eye Patch (WDH)",
+    "hash": "cda97cac5cb999e3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "knave-s-eye-patch",
+          "name": "Knave's Eye Patch",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8071,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:37:29+00:00"
+  },
+  "lords-ensemble-wdh": {
+    "label": "Lord's Ensemble (WDH)",
+    "hash": "7497cc21f20b9c26",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lord-s-helm",
+          "name": "Lord's Helm",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "lord-s-amulet",
+          "name": "Lord's Amulet",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "lord-s-robe",
+          "name": "Lord's Robe",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8812,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:37:31+00:00"
+  },
+  "matchless-pipe-wdh": {
+    "label": "Matchless Pipe (WDH)",
+    "hash": "63365543fb585282",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "matchless-pipe",
+          "name": "Matchless Pipe",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8317,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:37:37+00:00"
+  },
+  "nib-wdh": {
+    "label": "Nib (WDH)",
+    "hash": "48de02018464c9a1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7942,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:37:42+00:00"
+  },
+  "nimblewright-detector-wdh": {
+    "label": "Nimblewright Detector (WDH)",
+    "hash": "9eb27883ccdf8502",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "nimblewright-detector",
+          "name": "Nimblewright Detector",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8417,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:37:43+00:00"
+  },
+  "oversized-longbow-wdh": {
+    "label": "Oversized Longbow (WDH)",
+    "hash": "c57e6cef4ce28695",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "oversized-longbow",
+          "name": "Oversized Longbow",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8484,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:37:48+00:00"
+  },
+  "paper-bird-wdh": {
+    "label": "Paper Bird (WDH)",
+    "hash": "c68924776564a3cc",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "paper-bird",
+          "name": "Paper Bird",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8880,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:37:55+00:00"
+  },
+  "ring-of-truth-telling-wdh": {
+    "label": "Ring of Truth Telling (WDH)",
+    "hash": "93e04ea4dd6abb20",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ring-of-truth-telling",
+          "name": "Ring of Truth Telling",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8024,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:38:03+00:00"
+  },
+  "shard-wdh": {
+    "label": "Shard (WDH)",
+    "hash": "7757c2f8a51f1758",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7943,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:38:05+00:00"
+  },
+  "smokepowder-wdh": {
+    "label": "Smokepowder (WDH)",
+    "hash": "1cfde3c7466bc72e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "smokepowder",
+          "name": "Smokepowder",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot radius",
+            "save": {
+              "ability": "dex",
+              "dc": 12,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "fire",
+                  "condition": "packet"
+                },
+                {
+                  "dice": "9d6",
+                  "type": "fire",
+                  "condition": "keg"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8650,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:38:06+00:00"
+  },
+  "stone-of-golorr-wdh": {
+    "label": "Stone of Golorr (WDH)",
+    "hash": "007f409dc7a518f6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "legend-lore",
+          "name": "Legend Lore",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "failed-memory",
+          "name": "Failed Memory",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "destroying-the-stone",
+          "name": "Destroying the Stone",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9450,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:38:12+00:00"
+  },
+  "sun-wdh": {
+    "label": "Sun (WDH)",
+    "hash": "6b9f06b2b81e8102",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7939,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:38:20+00:00"
+  },
+  "taol-wdh": {
+    "label": "Taol (WDH)",
+    "hash": "b9b60869efa7a6d2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7956,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:38:21+00:00"
+  },
+  "teleporter-ring-wdh": {
+    "label": "Teleporter Ring (WDH)",
+    "hash": "b881b5719cdfc032",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "teleporter-ring",
+          "name": "Teleporter Ring",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8075,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:38:23+00:00"
+  }
+}

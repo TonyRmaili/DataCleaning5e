@@ -1,0 +1,323 @@
+{
+  "blood-of-the-lycanthrope-imr": {
+    "label": "Blood of the Lycanthrope (IMR)",
+    "hash": "33eccbbfb4a1840e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "blood-of-the-lycanthrope",
+          "name": "Blood of the Lycanthrope",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 12,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8546,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:17:54+00:00"
+  },
+  "blood-of-the-lycanthrope-antidote-imr": {
+    "label": "Blood of the Lycanthrope Antidote (IMR)",
+    "hash": "14c48f7233a84e5e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "blood-of-the-lycanthrope-antidote",
+          "name": "Blood of the Lycanthrope Antidote",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8123,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:17:59+00:00"
+  },
+  "bridle-of-capturing-imr": {
+    "label": "Bridle of Capturing (IMR)",
+    "hash": "0da34165aa9e7a13",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bridle-of-capturing",
+          "name": "Bridle of Capturing",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "20 ft.",
+            "save": {
+              "ability": "cha",
+              "dc": 17,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 17255,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:18:01+00:00"
+  },
+  "crown-of-the-forest-imr": {
+    "label": "Crown of the Forest (IMR)",
+    "hash": "c0c42fc43439a19d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "crown-of-the-forest",
+          "name": "Crown of the Forest",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8205,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:18:10+00:00"
+  },
+  "dust-of-the-mummy-imr": {
+    "label": "Dust of the Mummy (IMR)",
+    "hash": "6fc4e46878e53012",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dust-of-the-mummy",
+          "name": "Dust of the Mummy",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 12,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8406,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:18:13+00:00"
+  },
+  "ioun-stone-of-vitality-imr": {
+    "label": "Ioun Stone of Vitality (IMR)",
+    "hash": "8ad010c4c756e429",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ioun-stone-of-vitality",
+          "name": "Ioun Stone of Vitality",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8587,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:18:17+00:00"
+  },
+  "mummy-rot-antidote-imr": {
+    "label": "Mummy Rot Antidote (IMR)",
+    "hash": "c3d16c2f826f7e38",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mummy-rot-antidote",
+          "name": "Mummy Rot Antidote",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8222,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:18:21+00:00"
+  },
+  "ruinblade-imr": {
+    "label": "Ruinblade (IMR)",
+    "hash": "f8c8f71b14452d8e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ruinblade",
+          "name": "Ruinblade",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "force",
+                  "condition": "when you hit an undead creature"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "destructive-ruin",
+          "name": "Destructive Ruin",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "common"
+        ],
+        "senses": {
+          "darkvision": 120
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9607,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:18:25+00:00"
+  },
+  "the-infernal-machine-of-lum-the-mad-imr": {
+    "label": "The Infernal Machine of Lum the Mad (IMR)",
+    "hash": "0eb11c80d62dc235",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "silver-wire",
+          "name": "Silver Wire",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "wish",
+          "name": "Wish",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "random-properties",
+          "name": "Random Properties",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 15555,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:18:34+00:00"
+  },
+  "thessaltoxin-imr": {
+    "label": "Thessaltoxin (IMR)",
+    "hash": "41fd97f87d2a84d5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "thessaltoxin",
+          "name": "Thessaltoxin",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8537,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:18:40+00:00"
+  },
+  "thessaltoxin-antidote-imr": {
+    "label": "Thessaltoxin Antidote (IMR)",
+    "hash": "eb6cf2d11f72ec57",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "thessaltoxin-antidote",
+          "name": "Thessaltoxin Antidote",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8082,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:18:45+00:00"
+  }
+}

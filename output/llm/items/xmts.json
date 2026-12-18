@@ -1,0 +1,127 @@
+{
+  "dowsing-dagger-xmts": {
+    "label": "Dowsing Dagger (XMtS)",
+    "hash": "c3d3fa8ffb956f02",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dowsing-dagger",
+          "name": "Dowsing Dagger",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8053,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:38+00:00"
+  },
+  "pirates-cutlass-xmts": {
+    "label": "Pirate's Cutlass (XMtS)",
+    "hash": "95c9e8d006925396",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pirate-s-cutlass",
+          "name": "Pirate's Cutlass",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8037,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:40+00:00"
+  },
+  "primal-amulet-xmts": {
+    "label": "Primal Amulet (XMtS)",
+    "hash": "3549262872206be3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8007,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:42+00:00"
+  },
+  "prying-blade-xmts": {
+    "label": "Prying Blade (XMtS)",
+    "hash": "c244b271d0bb0de8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "prying-blade",
+          "name": "Prying Blade",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8062,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:45+00:00"
+  },
+  "sorcerous-spyglass-xmts": {
+    "label": "Sorcerous Spyglass (XMtS)",
+    "hash": "f41701930b68b686",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sorcerous-spyglass",
+          "name": "Sorcerous Spyglass",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8111,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:47+00:00"
+  },
+  "vanquishers-banner-xmts": {
+    "label": "Vanquisher's Banner (XMtS)",
+    "hash": "0bba70f5e600d3f2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "vanquisher-s-banner",
+          "name": "Vanquisher's Banner",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8108,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:50+00:00"
+  }
+}

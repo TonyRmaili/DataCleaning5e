@@ -1,0 +1,17 @@
+{
+  "nikos-mace-uthftlh": {
+    "label": "Niko's Mace (UtHftLH)",
+    "hash": "da1f5b016dcdbfe7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8007,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:32:37+00:00"
+  }
+}

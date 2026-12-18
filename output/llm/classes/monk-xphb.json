@@ -1,0 +1,1007 @@
+{
+  "monk-xphb:martial-arts": {
+    "label": "Monk (XPHB) · Martial Arts",
+    "hash": "669b4d129bd23652",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "bonus-unarmed-strike",
+          "name": "Bonus Unarmed Strike",
+          "level": 1,
+          "category": "bonus_actions"
+        },
+        {
+          "id": "martial-arts-die",
+          "name": "Martial Arts Die",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "martial_arts",
+                  "type": "weapon"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 13010,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:19:39+00:00"
+  },
+  "monk-xphb:unarmored-defense": {
+    "label": "Monk (XPHB) · Unarmored Defense",
+    "hash": "31777b085d07ba91",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "unarmored-defense",
+          "name": "Unarmored Defense",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "ac",
+              "base": "10 + dex_mod + wis_mod",
+              "requires": [
+                "no_armor",
+                "no_shield"
+              ]
+            }
+          ]
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11394,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:19:54+00:00"
+  },
+  "monk-xphb:monks-focus": {
+    "label": "Monk (XPHB) · Monk's Focus",
+    "hash": "2665f2a5ad5f6d4e",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "flurry-of-blows",
+          "name": "Flurry of Blows",
+          "level": 2,
+          "category": "bonus_actions",
+          "consumes": {
+            "resource": "focus_points",
+            "amount": 1
+          }
+        },
+        {
+          "id": "patient-defense",
+          "name": "Patient Defense",
+          "level": 2,
+          "category": "bonus_actions"
+        },
+        {
+          "id": "step-of-the-wind",
+          "name": "Step of the Wind",
+          "level": 2,
+          "category": "bonus_actions"
+        }
+      ],
+      "resources": [
+        {
+          "name": "Focus Points",
+          "max": "focus_points",
+          "reset": "short",
+          "short_rest": "all"
+        }
+      ]
+    },
+    "problems": [],
+    "tokens": 11928,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:19:57+00:00"
+  },
+  "monk-xphb:unarmored-movement": {
+    "label": "Monk (XPHB) · Unarmored Movement",
+    "hash": "b522ef9f5dbc8b78",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "unarmored-movement",
+          "name": "Unarmored Movement",
+          "level": 2,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "speed.walk",
+              "add": "unarmored_movement"
+            }
+          ]
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11506,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:20:01+00:00"
+  },
+  "monk-xphb:uncanny-metabolism": {
+    "label": "Monk (XPHB) · Uncanny Metabolism",
+    "hash": "f96525e7babe0f37",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "uncanny-metabolism",
+          "name": "Uncanny Metabolism",
+          "level": 2,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          },
+          "action": {
+            "heal": "class_level + martial_arts"
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11737,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:20:05+00:00"
+  },
+  "monk-xphb:deflect-attacks": {
+    "label": "Monk (XPHB) · Deflect Attacks",
+    "hash": "b42738fdc7f2c467",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "deflect-attacks",
+          "name": "Deflect Attacks",
+          "level": 3,
+          "category": "reactions",
+          "action": {
+            "save": {
+              "ability": "dex",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "martial_arts",
+                  "bonus": "dex_mod",
+                  "type": "weapon"
+                },
+                {
+                  "dice": "martial_arts",
+                  "type": "weapon"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 24062,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:20:11+00:00"
+  },
+  "monk-xphb:slow-fall": {
+    "label": "Monk (XPHB) · Slow Fall",
+    "hash": "7e15d7f98942727e",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "slow-fall",
+          "name": "Slow Fall",
+          "level": 4,
+          "category": "reactions"
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11377,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:20:28+00:00"
+  },
+  "monk-xphb:extra-attack": {
+    "label": "Monk (XPHB) · Extra Attack",
+    "hash": "6e4b70720afc4cba",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11367,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:20:31+00:00"
+  },
+  "monk-xphb:stunning-strike": {
+    "label": "Monk (XPHB) · Stunning Strike",
+    "hash": "98f7594625c31456",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "stunning-strike",
+          "name": "Stunning Strike",
+          "level": 5,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any"
+            },
+            "save": {
+              "ability": "con",
+              "on_success": "none",
+              "conditions": [
+                "stunned"
+              ]
+            }
+          },
+          "consumes": {
+            "resource": "focus_points",
+            "amount": 1
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11769,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:20:34+00:00"
+  },
+  "monk-xphb:empowered-strikes": {
+    "label": "Monk (XPHB) · Empowered Strikes",
+    "hash": "1462b57178640026",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11829,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:20:40+00:00"
+  },
+  "monk-xphb:evasion": {
+    "label": "Monk (XPHB) · Evasion",
+    "hash": "31de76fab1e05057",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11358,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:20:48+00:00"
+  },
+  "monk-xphb:acrobatic-movement": {
+    "label": "Monk (XPHB) · Acrobatic Movement",
+    "hash": "66f9bb241707ced7",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11352,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:20:52+00:00"
+  },
+  "monk-xphb:heightened-focus": {
+    "label": "Monk (XPHB) · Heightened Focus",
+    "hash": "24c23062179e8a4e",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "flurry-of-blows",
+          "name": "Flurry of Blows",
+          "level": 10,
+          "category": "bonus_actions",
+          "consumes": {
+            "resource": "focus_points",
+            "amount": 1
+          }
+        },
+        {
+          "id": "patient-defense",
+          "name": "Patient Defense",
+          "level": 10,
+          "category": "bonus_actions",
+          "action": {
+            "temp_hp": "2 * martial_arts"
+          },
+          "consumes": {
+            "resource": "focus_points",
+            "amount": 1
+          }
+        },
+        {
+          "id": "step-of-the-wind",
+          "name": "Step of the Wind",
+          "level": 10,
+          "category": "bonus_actions",
+          "action": {
+            "range": "5 feet"
+          },
+          "consumes": {
+            "resource": "focus_points",
+            "amount": 1
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 12280,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:20:55+00:00"
+  },
+  "monk-xphb:self-restoration": {
+    "label": "Monk (XPHB) · Self-Restoration",
+    "hash": "82059d5803e23ce5",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11367,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:21:05+00:00"
+  },
+  "monk-xphb:deflect-energy": {
+    "label": "Monk (XPHB) · Deflect Energy",
+    "hash": "b591ca3a75e35d0e",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11346,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:21:07+00:00"
+  },
+  "monk-xphb:disciplined-survivor": {
+    "label": "Monk (XPHB) · Disciplined Survivor",
+    "hash": "21e3bba71ae3d214",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "disciplined-survivor",
+          "name": "Disciplined Survivor",
+          "level": 14,
+          "category": "traits",
+          "consumes": {
+            "resource": "focus_points",
+            "amount": 1
+          },
+          "grants": {
+            "saves": [
+              "str",
+              "dex",
+              "con",
+              "int",
+              "wis",
+              "cha"
+            ]
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11552,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:21:10+00:00"
+  },
+  "monk-xphb:perfect-focus": {
+    "label": "Monk (XPHB) · Perfect Focus",
+    "hash": "381e15f802e73bce",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11349,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:21:14+00:00"
+  },
+  "monk-xphb:superior-defense": {
+    "label": "Monk (XPHB) · Superior Defense",
+    "hash": "5ed0a1029cc967e1",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "superior-defense",
+          "name": "Superior Defense",
+          "level": 18,
+          "category": "traits",
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "acid",
+                  "bludgeoning",
+                  "cold",
+                  "fire",
+                  "lightning",
+                  "necrotic",
+                  "piercing",
+                  "poison",
+                  "psychic",
+                  "radiant",
+                  "slashing",
+                  "thunder",
+                  "weapon"
+                ]
+              }
+            }
+          },
+          "consumes": {
+            "resource": "focus_points",
+            "amount": 3
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11661,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:21:17+00:00"
+  },
+  "monk-xphb:body-and-mind": {
+    "label": "Monk (XPHB) · Body and Mind",
+    "hash": "80cca5dd93f2bece",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 11331,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:21:22+00:00"
+  },
+  "monk-xphb:open-hand-xphb": {
+    "label": "Monk (XPHB) · Warrior of the Open Hand (XPHB)",
+    "hash": "828be27097fe55b6",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "open-hand-technique",
+          "name": "Open Hand Technique",
+          "level": 3,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            }
+          }
+        },
+        {
+          "id": "wholeness-of-body",
+          "name": "Wholeness of Body",
+          "level": 6,
+          "category": "bonus_actions",
+          "uses": {
+            "max": "max(1, wis_mod)",
+            "reset": "long"
+          },
+          "action": {
+            "heal": "max(1, martial_arts + wis_mod)"
+          }
+        },
+        {
+          "id": "quivering-palm",
+          "name": "Quivering Palm",
+          "level": 17,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "10d12",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 13895,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-18T13:21:24+00:00"
+  },
+  "monk-xphb:mercy-xphb": {
+    "label": "Monk (XPHB) · Warrior of Mercy (XPHB)",
+    "hash": "e7b32040f8cdc7da",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "hand-of-harm",
+          "name": "Hand of Harm",
+          "level": 3,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "martial_arts",
+                  "bonus": "wis_mod",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "hand-of-healing",
+          "name": "Hand of Healing",
+          "level": 3,
+          "category": "actions",
+          "action": {
+            "range": "touch",
+            "heal": "martial_arts + wis_mod"
+          }
+        },
+        {
+          "id": "implements-of-mercy",
+          "name": "Implements of Mercy",
+          "level": 3,
+          "category": "traits",
+          "grants": {
+            "skills": [
+              "insight",
+              "medicine"
+            ],
+            "tools": [
+              "herbalism_kit"
+            ]
+          }
+        },
+        {
+          "id": "flurry-of-healing-and-harm",
+          "name": "Flurry of Healing and Harm",
+          "level": 11,
+          "category": "traits",
+          "uses": {
+            "max": "max(1, wis_mod)",
+            "reset": "long"
+          }
+        },
+        {
+          "id": "hand-of-ultimate-mercy",
+          "name": "Hand of Ultimate Mercy",
+          "level": 17,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          },
+          "action": {
+            "range": "touch",
+            "heal": "4d10 + wis_mod"
+          },
+          "consumes": {
+            "resource": "focus_points",
+            "amount": 5
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 13565,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-27T15:37:02+00:00"
+  },
+  "monk-xphb:shadow-xphb": {
+    "label": "Monk (XPHB) · Warrior of Shadow (XPHB)",
+    "hash": "f1b59b660047bde1",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "darkness",
+          "name": "Darkness",
+          "level": 3,
+          "category": "traits",
+          "consumes": {
+            "resource": "focus_points",
+            "amount": 1
+          }
+        },
+        {
+          "id": "darkvision",
+          "name": "Darkvision",
+          "level": 3,
+          "category": "traits",
+          "grants": {
+            "senses": {
+              "darkvision": 60
+            }
+          }
+        },
+        {
+          "id": "shadow-step",
+          "name": "Shadow Step",
+          "level": 6,
+          "category": "bonus_actions",
+          "action": {
+            "range": "60 feet"
+          }
+        },
+        {
+          "id": "improved-shadow-step",
+          "name": "Improved Shadow Step",
+          "level": 11,
+          "category": "bonus_actions",
+          "consumes": {
+            "resource": "focus_points",
+            "amount": 1
+          }
+        },
+        {
+          "id": "cloak-of-shadows",
+          "name": "Cloak of Shadows",
+          "level": 17,
+          "category": "actions",
+          "toggle": true,
+          "consumes": {
+            "resource": "focus_points",
+            "amount": 3
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 13476,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-27T15:37:14+00:00"
+  },
+  "monk-xphb:elements-xphb": {
+    "label": "Monk (XPHB) · Warrior of the Elements (XPHB)",
+    "hash": "b6f26278c65af456",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "elemental-attunement",
+          "name": "Elemental Attunement",
+          "level": 3,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "str",
+              "on_success": "none"
+            }
+          },
+          "toggle": true,
+          "consumes": {
+            "resource": "focus_points",
+            "amount": 1
+          }
+        },
+        {
+          "id": "elemental-burst",
+          "name": "Elemental Burst",
+          "level": 6,
+          "category": "actions",
+          "action": {
+            "range": "120 feet",
+            "area": "20-foot-radius Sphere",
+            "save": {
+              "ability": "dex",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "3d8",
+                    "11": "3d10",
+                    "17": "3d12"
+                  },
+                  "type": "acid",
+                  "condition": "if Acid is chosen"
+                },
+                {
+                  "dice": {
+                    "1": "3d8",
+                    "11": "3d10",
+                    "17": "3d12"
+                  },
+                  "type": "cold",
+                  "condition": "if Cold is chosen"
+                },
+                {
+                  "dice": {
+                    "1": "3d8",
+                    "11": "3d10",
+                    "17": "3d12"
+                  },
+                  "type": "fire",
+                  "condition": "if Fire is chosen"
+                },
+                {
+                  "dice": {
+                    "1": "3d8",
+                    "11": "3d10",
+                    "17": "3d12"
+                  },
+                  "type": "lightning",
+                  "condition": "if Lightning is chosen"
+                },
+                {
+                  "dice": {
+                    "1": "3d8",
+                    "11": "3d10",
+                    "17": "3d12"
+                  },
+                  "type": "thunder",
+                  "condition": "if Thunder is chosen"
+                }
+              ]
+            }
+          },
+          "consumes": {
+            "resource": "focus_points",
+            "amount": 2
+          }
+        },
+        {
+          "id": "stride-of-the-elements",
+          "name": "Stride of the Elements",
+          "level": 11,
+          "category": "traits",
+          "toggle": {
+            "grants": {
+              "speed": {
+                "fly": "walk",
+                "swim": "walk"
+              }
+            }
+          }
+        },
+        {
+          "id": "elemental-epitome",
+          "name": "Elemental Epitome",
+          "level": 17,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "martial_arts",
+                  "type": "weapon",
+                  "condition": "once on each of your turns when you hit with an Unarmed Strike"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 30023,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-27T15:37:27+00:00"
+  },
+  "monk-xphb:mystic-arts-au": {
+    "label": "Monk (XPHB) · Warrior of the Mystic Arts (AU)",
+    "hash": "8231f30e6ace4512",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "mystic-fighting-style",
+          "name": "Mystic Fighting Style",
+          "level": 6,
+          "category": "actions"
+        },
+        {
+          "id": "improved-mystic-fighting-style",
+          "name": "Improved Mystic Fighting Style",
+          "level": 17,
+          "category": "bonus_actions"
+        }
+      ],
+      "resources": []
+    },
+    "problems": [],
+    "tokens": 13478,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-27T15:38:09+00:00"
+  },
+  "monk-xphb:mystic-brews-wow": {
+    "label": "Monk (XPHB) · Warrior of Mystic Brews (WoW)",
+    "hash": "466690934206ca77",
+    "prompt": "32065d0d62380c91",
+    "output": {
+      "features": [
+        {
+          "id": "bonus-proficiencies",
+          "name": "Bonus Proficiencies",
+          "level": 3,
+          "category": "traits",
+          "grants": {
+            "skills": [
+              "performance"
+            ],
+            "tools": [
+              "brewers_supplies"
+            ]
+          }
+        },
+        {
+          "id": "redirect-attack",
+          "name": "Redirect Attack",
+          "level": 6,
+          "category": "reactions",
+          "consumes": {
+            "resource": "focus_points",
+            "amount": 1
+          }
+        },
+        {
+          "id": "cinnamon-dragon",
+          "name": "Cinnamon Dragon",
+          "level": 6,
+          "category": "actions",
+          "action": {
+            "area": "30-foot Cone",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + wis_mod + pb",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d martial_arts",
+                  "type": "fire"
+                }
+              ],
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          }
+        },
+        {
+          "id": "enhancing-a-magical-beverage",
+          "name": "Enhancing a Magical Beverage",
+          "level": 6,
+          "category": "traits",
+          "consumes": {
+            "resource": "focus_points",
+            "amount": 1
+          }
+        },
+        {
+          "id": "blue-lightning",
+          "name": "Blue Lightning",
+          "level": 11,
+          "category": "reactions"
+        },
+        {
+          "id": "stumbling-monk",
+          "name": "Stumbling Monk",
+          "level": 11,
+          "category": "bonus_actions"
+        },
+        {
+          "id": "intoxicated-frenzy",
+          "name": "Intoxicated Frenzy",
+          "level": 17,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "dex",
+              "on_success": "none",
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "resources": []
+    },
+    "problems": [
+      "feature 'Cinnamon Dragon'.save.damage[0].dice: '4d martial_arts' is not dice like '2d6'"
+    ],
+    "tokens": 31307,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-27T15:38:19+00:00"
+  }
+}

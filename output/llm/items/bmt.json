@@ -1,0 +1,2853 @@
+{
+  "1-fate-dealers-deck-bmt": {
+    "label": "+1 Fate Dealer's Deck (BMT)",
+    "hash": "0faeb84c523d5449",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "1-fate-dealer-s-deck",
+          "name": "+1 Fate Dealer's Deck",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8712,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:05:14+00:00"
+  },
+  "1-wraps-of-unarmed-prowess-bmt": {
+    "label": "+1 Wraps of Unarmed Prowess (BMT)",
+    "hash": "d70887c7bcd8dbcc",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "1-wraps-of-unarmed-prowess",
+          "name": "+1 Wraps of Unarmed Prowess",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8106,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:05:34+00:00"
+  },
+  "2-fate-dealers-deck-bmt": {
+    "label": "+2 Fate Dealer's Deck (BMT)",
+    "hash": "9562406c6b54ecde",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "2-fate-dealer-s-deck",
+          "name": "+2 Fate Dealer's Deck",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8882,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:05:37+00:00"
+  },
+  "2-wraps-of-unarmed-prowess-bmt": {
+    "label": "+2 Wraps of Unarmed Prowess (BMT)",
+    "hash": "1308c257ea96f7c3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "2-wraps-of-unarmed-prowess",
+          "name": "+2 Wraps of Unarmed Prowess",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8065,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:05:45+00:00"
+  },
+  "3-fate-dealers-deck-bmt": {
+    "label": "+3 Fate Dealer's Deck (BMT)",
+    "hash": "186303bf827e4e83",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "3-fate-dealer-s-deck",
+          "name": "+3 Fate Dealer's Deck",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft.",
+            "damage": [
+              {
+                "bonus": 3,
+                "type": "radiant"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8626,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:05:47+00:00"
+  },
+  "3-wraps-of-unarmed-prowess-bmt": {
+    "label": "+3 Wraps of Unarmed Prowess (BMT)",
+    "hash": "f5a93113c24a5ca7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "3-wraps-of-unarmed-prowess",
+          "name": "+3 Wraps of Unarmed Prowess",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8095,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:05:52+00:00"
+  },
+  "balance-card-bmt": {
+    "label": "Balance Card (BMT)",
+    "hash": "323f7ec9523ff269",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "balance-card",
+          "name": "Balance Card",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "con",
+              "dc": 17,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "4d8",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8315,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:05:55+00:00"
+  },
+  "baleful-talon-bmt": {
+    "label": "Baleful Talon (BMT)",
+    "hash": "11684eb079b616ce",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "baleful-talon",
+          "name": "Baleful Talon",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8370,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:05:58+00:00"
+  },
+  "blasted-goggles-bmt": {
+    "label": "Blasted Goggles (BMT)",
+    "hash": "00fc24ebaf2232e6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "blasted-goggles",
+          "name": "Blasted Goggles",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "120 ft.",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "cursed",
+          "name": "Cursed",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8635,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:06:02+00:00"
+  },
+  "bloodrage-greataxe-bmt": {
+    "label": "Bloodrage Greataxe (BMT)",
+    "hash": "ae4f20a5584b487b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8183,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:06:06+00:00"
+  },
+  "boomerang-shield-bmt": {
+    "label": "Boomerang Shield (BMT)",
+    "hash": "d6be1da13655944f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "boomerang-shield",
+          "name": "Boomerang Shield",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "20 ft. (long 60 ft.)",
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + max(str_mod, dex_mod)",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "slashing"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8627,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:06:09+00:00"
+  },
+  "breastplate-of-balance-bmt": {
+    "label": "Breastplate of Balance (BMT)",
+    "hash": "3488ac156d2a77f3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "equalize",
+          "name": "Equalize",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8355,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:06:15+00:00"
+  },
+  "card-sharps-deck-bmt": {
+    "label": "Card Sharp's Deck (BMT)",
+    "hash": "d2ae1fbd5ca42b82",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "deadly-deal",
+          "name": "Deadly Deal",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "120 ft.",
+            "attack": {
+              "kind": "spell",
+              "bonus": "pb + dex_mod",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8678,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:06:18+00:00"
+  },
+  "comet-card-bmt": {
+    "label": "Comet Card (BMT)",
+    "hash": "17f1e582eac9595f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "comet-card",
+          "name": "Comet Card",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "120 ft.",
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": 17,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "type": "bludgeoning"
+                },
+                {
+                  "dice": "6d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8240,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:06:23+00:00"
+  },
+  "crown-of-whirling-comets-bmt": {
+    "label": "Crown of Whirling Comets (BMT)",
+    "hash": "00891b27e7424712",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "star-flight",
+          "name": "Star Flight",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": {
+            "grants": {
+              "speed": {
+                "fly": "walk"
+              }
+            }
+          }
+        },
+        {
+          "id": "starlight-strike",
+          "name": "Starlight Strike",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "120 ft.",
+            "damage": [
+              {
+                "dice": "2d4",
+                "type": "cold"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8928,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:06:26+00:00"
+  },
+  "deck-of-dimensions-bmt": {
+    "label": "Deck of Dimensions (BMT)",
+    "hash": "4183f38302df5441",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "marked-card",
+          "name": "Marked Card",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "5 ft."
+          }
+        },
+        {
+          "id": "riffling-portal",
+          "name": "Riffling Portal",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "shuffling-stride",
+          "name": "Shuffling Stride",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9984,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:06:31+00:00"
+  },
+  "deck-of-many-more-things-bmt": {
+    "label": "Deck of Many More Things (BMT)",
+    "hash": "e2b9062659dc95a2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "aberration",
+          "name": "Aberration",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "beast",
+          "name": "Beast",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "cavern",
+          "name": "Cavern",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "corpse",
+          "name": "Corpse",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "door",
+          "name": "Door",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "giant",
+          "name": "Giant",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "hp_max",
+              "add": 20
+            }
+          ]
+        },
+        {
+          "id": "humanoid",
+          "name": "Humanoid",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "map",
+          "name": "Map",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "prisoner",
+          "name": "Prisoner",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "shield",
+          "name": "Shield",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "stairway",
+          "name": "Stairway",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "statue",
+          "name": "Statue",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "temple",
+          "name": "Temple",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "tomb",
+          "name": "Tomb",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "tower",
+          "name": "Tower",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "tree",
+          "name": "Tree",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "ac",
+              "base": "15 + dex_mod",
+              "requires": [
+                "no_armor"
+              ]
+            }
+          ]
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 14042,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:06:44+00:00"
+  },
+  "deck-of-many-things-bmt": {
+    "label": "Deck of Many Things (BMT)",
+    "hash": "36484399a3ebe1c0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8196,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:07:06+00:00"
+  },
+  "deck-of-miscellany-bmt": {
+    "label": "Deck of Miscellany (BMT)",
+    "hash": "5556c8029ec0ed76",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "deck-of-miscellany",
+          "name": "Deck of Miscellany",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8520,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:07:07+00:00"
+  },
+  "deck-of-oracles-bmt": {
+    "label": "Deck of Oracles (BMT)",
+    "hash": "34f13c2a4edc8315",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "deck-of-oracles",
+          "name": "Deck of Oracles",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8363,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:07:10+00:00"
+  },
+  "deck-of-wild-cards-bmt": {
+    "label": "Deck of Wild Cards (BMT)",
+    "hash": "3999660d835f1536",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "deck-of-wild-cards",
+          "name": "Deck of Wild Cards",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft.",
+            "attack": {
+              "kind": "spell",
+              "bonus": "dex_mod + pb",
+              "damage": [
+                {
+                  "dice": "1d4",
+                  "type": "slashing"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8785,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:07:14+00:00"
+  },
+  "deck-of-wonder-bmt": {
+    "label": "Deck of Wonder (BMT)",
+    "hash": "9877fd07d3096dc6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "beginning",
+          "name": "Beginning",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "champion",
+          "name": "Champion",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "chancellor",
+          "name": "Chancellor",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dawn",
+          "name": "Dawn",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "day",
+          "name": "Day",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "destiny",
+          "name": "Destiny",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dusk",
+          "name": "Dusk",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "end",
+          "name": "End",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "isolation",
+          "name": "Isolation",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "justice",
+          "name": "Justice",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "range": "60 ft."
+          }
+        },
+        {
+          "id": "monster",
+          "name": "Monster",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "mystery",
+          "name": "Mystery",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "vulture",
+          "name": "Vulture",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 25115,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:07:19+00:00"
+  },
+  "donjon-card-bmt": {
+    "label": "Donjon Card (BMT)",
+    "hash": "9ccfba20997292ce",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "donjon-card",
+          "name": "Donjon Card",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "cha",
+              "dc": 17,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8169,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:02+00:00"
+  },
+  "donjons-sundering-sphere-bmt": {
+    "label": "Donjon's Sundering Sphere (BMT)",
+    "hash": "69b15658addb6825",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dimensional-anchor",
+          "name": "Dimensional Anchor",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "isolating-smite",
+          "name": "Isolating Smite",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "cha",
+              "dc": 16,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8505,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:04+00:00"
+  },
+  "euryale-card-bmt": {
+    "label": "Euryale Card (BMT)",
+    "hash": "4d41a0fc64c8dd55",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "euryale-card",
+          "name": "Euryale Card",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "con",
+              "dc": 17,
+              "on_success": "none",
+              "conditions": [
+                "restrained",
+                "petrified"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8302,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:08+00:00"
+  },
+  "euryales-aegis-bmt": {
+    "label": "Euryale's Aegis (BMT)",
+    "hash": "377dceec1063a120",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "petrifying-heraldry",
+          "name": "Petrifying Heraldry",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "con",
+              "dc": 20,
+              "on_success": "none",
+              "conditions": [
+                "restrained"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "defenses": {
+          "resist": [
+            "poison"
+          ],
+          "condition_immune": [
+            "petrified"
+          ]
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 8527,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:11+00:00"
+  },
+  "fabulist-gem-bmt": {
+    "label": "Fabulist Gem (BMT)",
+    "hash": "d40a705444077f22",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "counterfeit-coins",
+          "name": "Counterfeit Coins",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "10 ft."
+          }
+        },
+        {
+          "id": "illusory-fashion",
+          "name": "Illusory Fashion",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8532,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:14+00:00"
+  },
+  "fate-cutter-shears-bmt": {
+    "label": "Fate Cutter Shears (BMT)",
+    "hash": "78ed40853e93408b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ever-sharp",
+          "name": "Ever Sharp",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "sever-threads",
+          "name": "Sever Threads",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8504,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:18+00:00"
+  },
+  "fates-card-bmt": {
+    "label": "Fates Card (BMT)",
+    "hash": "e3d46ad958e02d4c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "fates-card",
+          "name": "Fates Card",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8203,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:22+00:00"
+  },
+  "flames-card-bmt": {
+    "label": "Flames Card (BMT)",
+    "hash": "e82b9b15013e0686",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "flames-card",
+          "name": "Flames Card",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8278,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:25+00:00"
+  },
+  "fool-card-bmt": {
+    "label": "Fool Card (BMT)",
+    "hash": "adcb99d36105f402",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "fool-card",
+          "name": "Fool Card",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "wis",
+              "dc": 17,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8165,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:28+00:00"
+  },
+  "gem-card-bmt": {
+    "label": "Gem Card (BMT)",
+    "hash": "2639d3d05f736702",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8095,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:30+00:00"
+  },
+  "grasping-whip-bmt": {
+    "label": "Grasping Whip (BMT)",
+    "hash": "69cb8bca0f73f6dd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "grasping-whip",
+          "name": "Grasping Whip",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8171,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:32+00:00"
+  },
+  "hammer-of-runic-focus-bmt": {
+    "label": "Hammer of Runic Focus (BMT)",
+    "hash": "582529d275a219dd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hammer-of-runic-focus",
+          "name": "Hammer of Runic Focus",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "attack",
+                "add": 3
+              },
+              {
+                "target": "damage",
+                "add": 3
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8546,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:35+00:00"
+  },
+  "house-of-cards-bmt": {
+    "label": "House of Cards (BMT)",
+    "hash": "9f11c4827061eabd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "house-of-cards",
+          "name": "House of Cards",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft.",
+            "area": "40-foot cube"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8382,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:40+00:00"
+  },
+  "jester-card-bmt": {
+    "label": "Jester Card (BMT)",
+    "hash": "8cee0afaef0890a5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "jester-card",
+          "name": "Jester Card",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8241,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:43+00:00"
+  },
+  "jesters-mask-bmt": {
+    "label": "Jester's Mask (BMT)",
+    "hash": "5d85b3693249a3cb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "charismatic-focus",
+          "name": "Charismatic Focus",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "marvelous-escape",
+          "name": "Marvelous Escape",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft."
+          }
+        },
+        {
+          "id": "topsy-turvy",
+          "name": "Topsy-Turvy",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8760,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:46+00:00"
+  },
+  "key-card-bmt": {
+    "label": "Key Card (BMT)",
+    "hash": "cbc2ce7df9d22fb8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "key-card",
+          "name": "Key Card",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8260,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:52+00:00"
+  },
+  "knight-card-bmt": {
+    "label": "Knight Card (BMT)",
+    "hash": "d7b848dd5d221e73",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "knight-card",
+          "name": "Knight Card",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8273,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:55+00:00"
+  },
+  "moon-card-bmt": {
+    "label": "Moon Card (BMT)",
+    "hash": "6fba12d0b2b6af0a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "moon-card",
+          "name": "Moon Card",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "force"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "bludgeoning",
+                  "piercing",
+                  "slashing"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8403,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T11:08:58+00:00"
+  },
+  "plate-of-knights-fellowship-bmt": {
+    "label": "Plate of Knight's Fellowship (BMT)",
+    "hash": "213cc4c2026bfa76",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "plate-of-knight-s-fellowship",
+          "name": "Plate of Knight's Fellowship",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8322,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:19:41+00:00"
+  },
+  "puzzle-card-bmt": {
+    "label": "Puzzle Card (BMT)",
+    "hash": "1adb5c68e6549135",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "puzzle-card",
+          "name": "Puzzle Card",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8174,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:19:48+00:00"
+  },
+  "ring-of-puzzlers-wit-bmt": {
+    "label": "Ring of Puzzler's Wit (BMT)",
+    "hash": "71fa3e7476bda65c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ring-of-puzzler-s-wit",
+          "name": "Ring of Puzzler's Wit",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8090,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:19:52+00:00"
+  },
+  "rod-of-hellish-flames-bmt": {
+    "label": "Rod of Hellish Flames (BMT)",
+    "hash": "ca3dd4ecbb8c7fa9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "surge-of-brimstone",
+          "name": "Surge of Brimstone",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8425,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:19:55+00:00"
+  },
+  "rogue-card-bmt": {
+    "label": "Rogue Card (BMT)",
+    "hash": "83de904d56e0e997",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "rogue-card",
+          "name": "Rogue Card",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8191,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:19:58+00:00"
+  },
+  "rogues-mantle-bmt": {
+    "label": "Rogue's Mantle (BMT)",
+    "hash": "85c4cbf0285e41e5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "move-in-shadows",
+          "name": "Move in Shadows",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "30 ft."
+          }
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 8585,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:01+00:00"
+  },
+  "ruin-card-bmt": {
+    "label": "Ruin Card (BMT)",
+    "hash": "b9864a324084a3b9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8025,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:05+00:00"
+  },
+  "ruinous-flail-bmt": {
+    "label": "Ruinous Flail (BMT)",
+    "hash": "4cfed3d35b8b9a76",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ruinous-flail",
+          "name": "Ruinous Flail",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "2d4",
+                  "type": "necrotic",
+                  "condition": "at the start of each of its turns"
+                }
+              ],
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8729,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:08+00:00"
+  },
+  "sage-card-bmt": {
+    "label": "Sage Card (BMT)",
+    "hash": "84fdb64c59490922",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sage-card",
+          "name": "Sage Card",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8282,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:13+00:00"
+  },
+  "sages-signet-bear-bmt": {
+    "label": "Sage's Signet (Bear) (BMT)",
+    "hash": "2ebe715c3051b009",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8104,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:16+00:00"
+  },
+  "sages-signet-hart-bmt": {
+    "label": "Sage's Signet (Hart) (BMT)",
+    "hash": "d24ca49da32eec75",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sage-s-signet-hart",
+          "name": "Sage's Signet (Hart)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8513,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:18+00:00"
+  },
+  "sages-signet-lion-bmt": {
+    "label": "Sage's Signet (Lion) (BMT)",
+    "hash": "c5d768ae981ac2ed",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8108,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:23+00:00"
+  },
+  "sages-signet-serpent-bmt": {
+    "label": "Sage's Signet (Serpent) (BMT)",
+    "hash": "2b2f90a362190675",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8091,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:25+00:00"
+  },
+  "sages-signet-songbird-bmt": {
+    "label": "Sage's Signet (Songbird) (BMT)",
+    "hash": "2757e249d5cc7c04",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8167,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:27+00:00"
+  },
+  "sages-signet-wolf-bmt": {
+    "label": "Sage's Signet (Wolf) (BMT)",
+    "hash": "3eab420873f743b1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8115,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:29+00:00"
+  },
+  "secondhand-steal-trinket-bmt": {
+    "label": "Secondhand Steal Trinket (BMT)",
+    "hash": "699d67d8257fbfdb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8091,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:31+00:00"
+  },
+  "shield-of-the-tortoise-bmt": {
+    "label": "Shield of the Tortoise (BMT)",
+    "hash": "51f915478b3f5921",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8254,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:33+00:00"
+  },
+  "shrieking-greaves-bmt": {
+    "label": "Shrieking Greaves (BMT)",
+    "hash": "1086d0ba2a84359a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "shrieking-greaves",
+          "name": "Shrieking Greaves",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": {
+            "uses_charge": true,
+            "modifiers": [
+              {
+                "target": "speed.walk",
+                "add": 30
+              }
+            ]
+          }
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "area": "10-foot radius",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "thunder"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8992,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:36+00:00"
+  },
+  "skull-card-bmt": {
+    "label": "Skull Card (BMT)",
+    "hash": "e47a1a3f48358660",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8032,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:43+00:00"
+  },
+  "skull-helm-bmt": {
+    "label": "Skull Helm (BMT)",
+    "hash": "b374720959de6354",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "skull-helm",
+          "name": "Skull Helm",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8128,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:45+00:00"
+  },
+  "sling-of-giant-felling-bmt": {
+    "label": "Sling of Giant Felling (BMT)",
+    "hash": "436fab99128b538c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sling-of-giant-felling",
+          "name": "Sling of Giant Felling",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "ranged"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 18,
+              "on_success": "none",
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8121,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:48+00:00"
+  },
+  "spindle-of-fate-bmt": {
+    "label": "Spindle of Fate (BMT)",
+    "hash": "e95d9c1f6da8c7ae",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "battle-foreknowledge",
+          "name": "Battle Foreknowledge",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "doom-foretold",
+          "name": "Doom Foretold",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft."
+          }
+        },
+        {
+          "id": "twist-of-fate",
+          "name": "Twist of Fate",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9088,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:50+00:00"
+  },
+  "star-card-bmt": {
+    "label": "Star Card (BMT)",
+    "hash": "56465de4830fabd8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "star-card",
+          "name": "Star Card",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "toggle": {
+            "uses_charge": true
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8245,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:20:57+00:00"
+  },
+  "stonemaker-war-pick-bmt": {
+    "label": "Stonemaker War Pick (BMT)",
+    "hash": "4b51d3a5ccc63e1b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "petrification",
+          "name": "Petrification",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "petrified"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8409,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:01+00:00"
+  },
+  "sun-card-bmt": {
+    "label": "Sun Card (BMT)",
+    "hash": "d75cb30160da7139",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8057,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:04+00:00"
+  },
+  "sun-staff-bmt": {
+    "label": "Sun Staff (BMT)",
+    "hash": "94c517ada46b1b3f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sun-staff",
+          "name": "Sun Staff",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "solar-focus",
+          "name": "Solar Focus",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "sunny-glow",
+          "name": "Sunny Glow",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9002,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:06+00:00"
+  },
+  "talons-card-bmt": {
+    "label": "Talons Card (BMT)",
+    "hash": "3613ed5ac7c73ccf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "talons-card",
+          "name": "Talons Card",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "120 feet"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8127,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:13+00:00"
+  },
+  "telescopic-transporter-bmt": {
+    "label": "Telescopic Transporter (BMT)",
+    "hash": "bf735a97858ab85d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "telescopic-transporter",
+          "name": "Telescopic Transporter",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8611,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:15+00:00"
+  },
+  "throne-card-bmt": {
+    "label": "Throne Card (BMT)",
+    "hash": "a26218c1454ab92d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "throne-card",
+          "name": "Throne Card",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8493,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:19+00:00"
+  },
+  "tidecaller-trident-bmt": {
+    "label": "Tidecaller Trident (BMT)",
+    "hash": "f58bc93f21576c12",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "tidecaller-trident",
+          "name": "Tidecaller Trident",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8163,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:24+00:00"
+  },
+  "void-card-bmt": {
+    "label": "Void Card (BMT)",
+    "hash": "4d7cd4331b8934e3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "void-card",
+          "name": "Void Card",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "120 ft.",
+            "save": {
+              "ability": "cha",
+              "dc": 17,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8226,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:26+00:00"
+  },
+  "voidwalker-armor-bmt": {
+    "label": "Voidwalker Armor (BMT)",
+    "hash": "b3129514d05abcfb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "voidwalker-armor",
+          "name": "Voidwalker Armor",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft."
+          }
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8616,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:29+00:00"
+  },
+  "warriors-passkey-bmt": {
+    "label": "Warrior's Passkey (BMT)",
+    "hash": "7230e9159e7d546b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "transforming-the-key",
+          "name": "Transforming the Key",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d10",
+                  "type": "force"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "grants": {
+              "weapons": [
+                "longsword"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8918,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:21:33+00:00"
+  },
+  "antimagic-armor-bmt": {
+    "label": "Antimagic Armor (BMT)",
+    "hash": "fed637b6189a0cd9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "antimagic-armor",
+          "name": "Antimagic Armor",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 17483,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:28:16+00:00"
+  },
+  "armor-of-fungal-spores-bmt": {
+    "label": "Armor of Fungal Spores (BMT)",
+    "hash": "337138055bb0461b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "armor-of-fungal-spores",
+          "name": "Armor of Fungal Spores",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "10-foot-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8184,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:28:29+00:00"
+  },
+  "armor-of-the-fallen-bmt": {
+    "label": "Armor of the Fallen (BMT)",
+    "hash": "b596276692032402",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "armor-of-the-fallen",
+          "name": "Armor of the Fallen",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8213,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:28:32+00:00"
+  },
+  "armor-of-weightlessness-bmt": {
+    "label": "Armor of Weightlessness (BMT)",
+    "hash": "bb9339914101cfd7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8017,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:28:35+00:00"
+  },
+  "bloodseeker-ammunition-bmt": {
+    "label": "Bloodseeker Ammunition (BMT)",
+    "hash": "1e65d70f0055d79a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bloodseeker-ammunition",
+          "name": "Bloodseeker Ammunition",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8014,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:28:37+00:00"
+  },
+  "bow-of-conflagration-bmt": {
+    "label": "Bow of Conflagration (BMT)",
+    "hash": "0142bafe24457dda",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bow-of-conflagration",
+          "name": "Bow of Conflagration",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8310,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:28:41+00:00"
+  },
+  "bow-of-melodies-bmt": {
+    "label": "Bow of Melodies (BMT)",
+    "hash": "b83aee78e2939342",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "melody-of-precision",
+          "name": "Melody of Precision",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "melody-of-reverberation",
+          "name": "Melody of Reverberation",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "damage": [
+                {
+                  "bonus": "cha_mod",
+                  "type": "thunder"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8696,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:28:44+00:00"
+  },
+  "clockwork-armor-bmt": {
+    "label": "Clockwork Armor (BMT)",
+    "hash": "889645d44eff3537",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "clockwork-armor",
+          "name": "Clockwork Armor",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8223,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:28:50+00:00"
+  },
+  "dried-leech-bmt": {
+    "label": "Dried Leech (BMT)",
+    "hash": "22dd121d5cbecbe9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dried-leech",
+          "name": "Dried Leech",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "damage": [
+                {
+                  "dice": "1d4",
+                  "type": "piercing"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8337,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:28:54+00:00"
+  },
+  "feywrought-armor-bmt": {
+    "label": "Feywrought Armor (BMT)",
+    "hash": "74f69c6bc271a7d6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "feywrought-armor",
+          "name": "Feywrought Armor",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8219,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:28:59+00:00"
+  },
+  "fools-blade-bmt": {
+    "label": "Fool's Blade (BMT)",
+    "hash": "c3e6beb535e5fdba",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "fool-s-feint",
+          "name": "Fool's Feint",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "5 ft."
+          }
+        },
+        {
+          "id": "misdirect",
+          "name": "Misdirect",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "60 ft.",
+            "save": {
+              "ability": "int",
+              "dc": 15,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8559,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:29:01+00:00"
+  },
+  "forcebreaker-weapon-bmt": {
+    "label": "Forcebreaker Weapon (BMT)",
+    "hash": "b80f4683aaa1dab1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "forcebreaker-weapon",
+          "name": "Forcebreaker Weapon",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8149,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:29:06+00:00"
+  },
+  "glimmering-moonbow-bmt": {
+    "label": "Glimmering Moonbow (BMT)",
+    "hash": "a0fa61f2c8bec506",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "glimmering-moonbow",
+          "name": "Glimmering Moonbow",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "radiant"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "bludgeoning",
+                  "piercing",
+                  "slashing"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 17803,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:29:08+00:00"
+  },
+  "gloomwrought-armor-bmt": {
+    "label": "Gloomwrought Armor (BMT)",
+    "hash": "cec2f773d2a28e5a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "gloomwrought-armor",
+          "name": "Gloomwrought Armor",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8114,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:29:21+00:00"
+  },
+  "starshot-crossbow-bmt": {
+    "label": "Starshot Crossbow (BMT)",
+    "hash": "d3bfd55363059575",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "starshot-crossbow",
+          "name": "Starshot Crossbow",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "balance",
+          "name": "Balance",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "30 ft.",
+            "heal": "1d8 + pb",
+            "attack": {
+              "kind": "ranged"
+            }
+          }
+        },
+        {
+          "id": "flames",
+          "name": "Flames",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "fire"
+                }
+              ]
+            }
+          },
+          "toggle": true
+        },
+        {
+          "id": "rogue",
+          "name": "Rogue",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9844,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:29:23+00:00"
+  },
+  "sword-of-the-planes-bmt": {
+    "label": "Sword of the Planes (BMT)",
+    "hash": "64c9c24d35fd5806",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sword-of-the-planes",
+          "name": "Sword of the Planes",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "5 ft.",
+            "area": "10 feet high and 10 feet wide"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8411,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:29:35+00:00"
+  },
+  "weapon-of-thrones-command-bmt": {
+    "label": "Weapon of Throne's Command (BMT)",
+    "hash": "822dba1e9be79bf8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {
+        "skills": [
+          "intimidation",
+          "persuasion"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 8128,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:29:38+00:00"
+  },
+  "winged-ammunition-bmt": {
+    "label": "Winged Ammunition (BMT)",
+    "hash": "d7ee018950afdfe7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "winged-ammunition",
+          "name": "Winged Ammunition",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8059,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:29:39+00:00"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "draakhorn-rot": {
+    "label": "Draakhorn (RoT)",
+    "hash": "9062619033e3cfa9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "draakhorn",
+          "name": "Draakhorn",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "150-foot cone",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d8",
+                  "type": "thunder"
+                }
+              ],
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9207,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:29:37+00:00"
+  },
+  "dragontooth-dagger-rot": {
+    "label": "Dragontooth Dagger (RoT)",
+    "hash": "70bfdf8d87840463",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dragontooth-dagger",
+          "name": "Dragontooth Dagger",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "acid"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "draconic-potency",
+          "name": "Draconic Potency",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "acid",
+                  "condition": "Against enemies of the Cult of the Dragon"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8884,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:29:44+00:00"
+  },
+  "mask-of-the-dragon-queen-rot": {
+    "label": "Mask of the Dragon Queen (RoT)",
+    "hash": "9d7a121045a7aede",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mask-of-the-dragon-queen",
+          "name": "Mask of the Dragon Queen",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8664,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:29:51+00:00"
+  }
+}

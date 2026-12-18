@@ -1,0 +1,24 @@
+{
+  "command-amulet-xmm": {
+    "label": "Command Amulet (XMM)",
+    "hash": "b920b1e6c4df126b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "command-amulet",
+          "name": "Command Amulet",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8687,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:54:32+00:00"
+  }
+}

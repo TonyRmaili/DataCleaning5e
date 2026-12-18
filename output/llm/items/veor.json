@@ -1,0 +1,69 @@
+{
+  "chime-of-exile-veor": {
+    "label": "Chime of Exile (VEoR)",
+    "hash": "09d5ff1ca68c36e7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "chime-of-exile",
+          "name": "Chime of Exile",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8418,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:32:39+00:00"
+  },
+  "crown-of-lies-veor": {
+    "label": "Crown of Lies (VEoR)",
+    "hash": "c4e3f8d1f30465f9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "perfect-disguise",
+          "name": "Perfect Disguise",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9013,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:32:43+00:00"
+  },
+  "rod-of-seven-parts-veor": {
+    "label": "Rod of Seven Parts (VEoR)",
+    "hash": "196dd2d1d6e8d897",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "possessing-the-broken-rod",
+          "name": "Possessing the Broken Rod",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9147,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:32:50+00:00"
+  }
+}

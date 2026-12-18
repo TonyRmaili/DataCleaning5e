@@ -1,0 +1,263 @@
+{
+  "cap-of-vanishing-wtthc": {
+    "label": "Cap of Vanishing (WttHC)",
+    "hash": "c6c924bc71ec060a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "cap-of-vanishing",
+          "name": "Cap of Vanishing",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8204,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:45:20+00:00"
+  },
+  "cloak-of-billowing-wtthc": {
+    "label": "Cloak of Billowing (WttHC)",
+    "hash": "e0cbc7623db394ec",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "cloak-of-billowing",
+          "name": "Cloak of Billowing",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": true
+        },
+        {
+          "id": "special-use",
+          "name": "Special Use",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8231,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:45:23+00:00"
+  },
+  "dread-helm-wtthc": {
+    "label": "Dread Helm (WttHC)",
+    "hash": "56da3c8b51f92e66",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "special-use",
+          "name": "Special Use",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8174,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:45:27+00:00"
+  },
+  "hollys-handy-haversack-wtthc": {
+    "label": "Holly's Handy Haversack (WttHC)",
+    "hash": "8db586b000838524",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "holly-s-handy-haversack",
+          "name": "Holly's Handy Haversack",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8761,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:45:30+00:00"
+  },
+  "pipes-of-pestilence-wtthc": {
+    "label": "Pipes of Pestilence (WttHC)",
+    "hash": "660638b9a7ef8997",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pipes-of-pestilence",
+          "name": "Pipes of Pestilence",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8239,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:45:36+00:00"
+  },
+  "poison-soaked-kukri-wtthc": {
+    "label": "Poison Soaked Kukri (WttHC)",
+    "hash": "0592fca61e0daf2c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "poison-soaked-kukri",
+          "name": "Poison Soaked Kukri",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 13,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "poison"
+                }
+              ],
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          },
+          "toggle": {
+            "uses_charge": true
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8386,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:45:39+00:00"
+  },
+  "speaking-stones-wtthc": {
+    "label": "Speaking Stones (WttHC)",
+    "hash": "3944747d09c4afe4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "speaking-stones",
+          "name": "Speaking Stones",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "any distance"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8260,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:45:43+00:00"
+  },
+  "spiked-shield-wtthc": {
+    "label": "Spiked Shield (WttHC)",
+    "hash": "22acf240b6eaef58",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "shield-bash",
+          "name": "Shield Bash",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft.",
+            "attack": {
+              "kind": "melee",
+              "bonus": "pb + str_mod",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "bonus": "str_mod",
+                  "type": "piercing"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "spike-salvo",
+          "name": "Spike Salvo",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "30-foot Cone",
+            "save": {
+              "ability": "dex",
+              "dc": 13,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "piercing"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8433,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:45:45+00:00"
+  }
+}

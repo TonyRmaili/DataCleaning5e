@@ -1,0 +1,414 @@
+{
+  "items": {
+    "written": "items/ (82 books)",
+    "features_without_text": [
+      "arrow-of-slaying-dmg-variant: Arrow of Slaying (*)",
+      "plate-armor-of-etherealness-xdmg-variant: Plate Armor of Etherealness (*)"
+    ],
+    "modifiers_counted_twice": [
+      "orrery-of-the-wanderer-ai: Future Echoes: ac",
+      "wrought-iron-tower-coa: The Best Offense: ac",
+      "2-wand-of-the-war-mage-dmg: +2 Wand of the War Mage: spell_attack",
+      "robe-of-the-archmagi-dmg: Robe of the Archmagi: spell_dc",
+      "robe-of-the-archmagi-dmg: Robe of the Archmagi: spell_attack",
+      "talisman-of-pure-good-xdmg: Holy Symbol: spell_attack"
+    ],
+    "entries": 3192,
+    "waiting": [
+      "spell-scroll-level-6-xdmg"
+    ],
+    "no_subraces_yet": [],
+    "grants_added_from_text": {
+      "dimensional-loop-ai": [
+        "senses: darkvision 60"
+      ],
+      "travel-alchemical-kit-ai": [
+        "tools: poisoners_kit"
+      ],
+      "stone-of-creation-aitfr-avt": [
+        "tools: masons_tools"
+      ],
+      "sword-of-zariel-bgdia": [
+        "languages: celestial",
+        "senses: truesight 60",
+        "speed: fly 90"
+      ],
+      "delvers-claws-bgg": [
+        "senses: blindsight 15"
+      ],
+      "stonebreakers-breastplate-bgg": [
+        "defenses.condition_immune: prone"
+      ],
+      "rogues-mantle-bmt": [
+        "senses: darkvision 60"
+      ],
+      "weapon-of-thrones-command-bmt": [
+        "skills: intimidation",
+        "skills: persuasion"
+      ],
+      "belt-of-dwarvenkind-dmg": [
+        "languages: dwarvish",
+        "senses: darkvision 60"
+      ],
+      "blackrazor-dmg": [
+        "languages: common",
+        "senses: darkvision 120",
+        "defenses.condition_immune: charmed",
+        "defenses.condition_immune: frightened"
+      ],
+      "bracers-of-archery-dmg": [
+        "weapons: longbow",
+        "weapons: shortbow"
+      ],
+      "demon-armor-dmg": [
+        "languages: abyssal"
+      ],
+      "efreeti-chain-dmg": [
+        "languages: primordial"
+      ],
+      "goggles-of-night-dmg": [
+        "senses: darkvision 60"
+      ],
+      "hand-of-vecna-dmg": [
+        "defenses.immune: poison",
+        "defenses.condition_immune: poisoned"
+      ],
+      "mirror-of-life-trapping-dmg": [
+        "defenses.vulnerable: bludgeoning"
+      ],
+      "ring-of-air-elemental-command-dmg": [
+        "languages: auran"
+      ],
+      "ring-of-earth-elemental-command-dmg": [
+        "languages: terran"
+      ],
+      "ring-of-fire-elemental-command-dmg": [
+        "languages: ignan"
+      ],
+      "ring-of-water-elemental-command-dmg": [
+        "languages: aquan"
+      ],
+      "robe-of-eyes-dmg": [
+        "senses: darkvision 120"
+      ],
+      "wave-dmg": [
+        "languages: aquan",
+        "senses: darkvision 120"
+      ],
+      "whelm-dmg": [
+        "languages: dwarvish",
+        "languages: giant",
+        "languages: goblin",
+        "senses: darkvision 120"
+      ],
+      "blade-of-broken-mirrors-awakened-egw": [
+        "languages: abyssal"
+      ],
+      "blade-of-broken-mirrors-dormant-egw": [
+        "languages: abyssal"
+      ],
+      "blade-of-broken-mirrors-exalted-egw": [
+        "languages: abyssal"
+      ],
+      "danoths-visor-dormant-egw": [
+        "senses: darkvision 60"
+      ],
+      "danoths-visor-exalted-egw": [
+        "senses: darkvision 60"
+      ],
+      "grovelthrash-awakened-egw": [
+        "languages: abyssal",
+        "languages: common",
+        "languages: infernal",
+        "senses: darkvision 120"
+      ],
+      "grovelthrash-dormant-egw": [
+        "languages: abyssal",
+        "languages: infernal"
+      ],
+      "grovelthrash-exalted-egw": [
+        "languages: abyssal",
+        "languages: infernal"
+      ],
+      "lash-of-shadows-awakened-egw": [
+        "languages: abyssal",
+        "languages: draconic"
+      ],
+      "lash-of-shadows-dormant-egw": [
+        "languages: abyssal",
+        "languages: draconic"
+      ],
+      "lash-of-shadows-exalted-egw": [
+        "languages: abyssal",
+        "languages: draconic"
+      ],
+      "mace-of-the-black-crown-awakened-egw": [
+        "languages: infernal"
+      ],
+      "mace-of-the-black-crown-dormant-egw": [
+        "languages: infernal"
+      ],
+      "mace-of-the-black-crown-exalted-egw": [
+        "languages: infernal"
+      ],
+      "orb-of-the-veil-egw": [
+        "senses: darkvision 60"
+      ],
+      "ruins-wake-awakened-egw": [
+        "languages: abyssal",
+        "languages: orc"
+      ],
+      "ruins-wake-dormant-egw": [
+        "languages: abyssal",
+        "languages: orc"
+      ],
+      "ruins-wake-exalted-egw": [
+        "languages: abyssal",
+        "languages: orc"
+      ],
+      "silken-spite-awakened-egw": [
+        "languages: abyssal",
+        "languages: elvish",
+        "languages: undercommon",
+        "senses: darkvision 60"
+      ],
+      "silken-spite-dormant-egw": [
+        "languages: abyssal",
+        "languages: elvish",
+        "languages: undercommon",
+        "senses: darkvision 60"
+      ],
+      "silken-spite-exalted-egw": [
+        "languages: abyssal",
+        "languages: elvish",
+        "languages: undercommon",
+        "senses: darkvision 60"
+      ],
+      "the-bloody-end-awakened-egw": [
+        "languages: infernal"
+      ],
+      "the-bloody-end-dormant-egw": [
+        "languages: infernal"
+      ],
+      "the-bloody-end-exalted-egw": [
+        "languages: infernal"
+      ],
+      "verminshroud-awakened-egw": [
+        "senses: darkvision 60"
+      ],
+      "verminshroud-dormant-egw": [
+        "senses: darkvision 60"
+      ],
+      "verminshroud-exalted-egw": [
+        "senses: darkvision 60"
+      ],
+      "will-of-the-talon-awakened-egw": [
+        "languages: draconic",
+        "languages: infernal"
+      ],
+      "will-of-the-talon-dormant-egw": [
+        "languages: draconic",
+        "languages: infernal"
+      ],
+      "will-of-the-talon-exalted-egw": [
+        "languages: draconic",
+        "languages: infernal"
+      ],
+      "wreath-of-the-prism-awakened-egw": [
+        "senses: darkvision 60"
+      ],
+      "wreath-of-the-prism-dormant-egw": [
+        "senses: darkvision 60"
+      ],
+      "wreath-of-the-prism-exalted-egw": [
+        "senses: darkvision 60"
+      ],
+      "belashyrras-beholder-crown-erlw": [
+        "senses: darkvision 120"
+      ],
+      "earworm-erlw": [
+        "languages: deep_speech"
+      ],
+      "crown-of-horns-fraif": [
+        "defenses.immune: necrotic"
+      ],
+      "helm-of-underwater-action-gos": [
+        "senses: darkvision 60"
+      ],
+      "black-dragon-mask-hotdq": [
+        "languages: draconic",
+        "senses: darkvision 60"
+      ],
+      "professor-skant-idrotf": [
+        "languages: common",
+        "languages: draconic",
+        "languages: elvish",
+        "languages: loross"
+      ],
+      "ruinblade-imr": [
+        "languages: common",
+        "senses: darkvision 120"
+      ],
+      "deck-of-several-things-llk": [
+        "skills: persuasion"
+      ],
+      "nightbringer-mcv2dc": [
+        "senses: darkvision 60"
+      ],
+      "akmon-hammer-of-purphoros-mot": [
+        "tools: smiths_tools"
+      ],
+      "dawnbringer-oota": [
+        "languages: common",
+        "senses: darkvision 120"
+      ],
+      "claws-of-the-umber-hulk-pota": [
+        "weapons: claw"
+      ],
+      "drown-pota": [
+        "languages: aquan"
+      ],
+      "ironfang-pota": [
+        "languages: terran",
+        "senses: tremorsense 60"
+      ],
+      "tinderstrike-pota": [
+        "languages: ignan"
+      ],
+      "windvane-pota": [
+        "languages: auran"
+      ],
+      "ebonbane-rhw": [
+        "languages: common",
+        "senses: truesight 120"
+      ],
+      "blue-dragon-mask-rotos": [
+        "languages: draconic",
+        "senses: darkvision 60"
+      ],
+      "green-dragon-mask-rotos": [
+        "languages: draconic",
+        "senses: darkvision 60"
+      ],
+      "red-dragon-mask-rotos": [
+        "languages: draconic",
+        "senses: darkvision 60"
+      ],
+      "white-dragon-mask-rotos": [
+        "languages: draconic",
+        "senses: darkvision 60"
+      ],
+      "murgaxors-orb-scc": [
+        "languages: common",
+        "senses: darkvision 30"
+      ],
+      "shadowfell-brand-tattoo-tce": [
+        "senses: darkvision 60"
+      ],
+      "waythe-tftyp": [
+        "languages: giant",
+        "languages: common",
+        "senses: darkvision 120"
+      ],
+      "draconic-longsword-toa": [
+        "languages: draconic"
+      ],
+      "snicker-snack-wbtw": [
+        "weapons: greatsword"
+      ],
+      "dagger-of-blindsight-wdmm": [
+        "senses: blindsight 30"
+      ],
+      "tearulai-wdmm": [
+        "languages: common",
+        "languages: draconic",
+        "languages: elvish",
+        "languages: sylvan",
+        "senses: truesight 120"
+      ],
+      "vanraks-mithral-shirt-wdmm": [
+        "senses: darkvision 60"
+      ],
+      "ashbringer-wow": [
+        "languages: common",
+        "languages: dwarvish",
+        "senses: darkvision 120"
+      ],
+      "ashbringer-true-state-wow": [
+        "languages: common",
+        "languages: dwarvish",
+        "senses: darkvision 120"
+      ],
+      "helm-of-domination-wow": [
+        "senses: truesight 120"
+      ],
+      "axe-of-the-dwarvish-lords-xdmg": [
+        "tools: brewers_supplies",
+        "tools: masons_tools",
+        "tools: smiths_tools",
+        "senses: darkvision 60"
+      ],
+      "belt-of-dwarvenkind-xdmg": [
+        "languages: dwarvish",
+        "senses: darkvision 60"
+      ],
+      "blackrazor-xdmg": [
+        "senses: blindsight 30",
+        "defenses.condition_immune: charmed",
+        "defenses.condition_immune: frightened"
+      ],
+      "book-of-vile-darkness-xdmg": [
+        "defenses.condition_immune: exhaustion"
+      ],
+      "bracers-of-archery-xdmg": [
+        "weapons: longbow",
+        "weapons: shortbow"
+      ],
+      "eye-of-vecna-xdmg": [
+        "senses: truesight 240"
+      ],
+      "eyes-of-minute-seeing-xdmg": [
+        "senses: darkvision 1"
+      ],
+      "goggles-of-night-xdmg": [
+        "senses: darkvision 60"
+      ],
+      "ring-of-elemental-command-air-xdmg": [
+        "languages: auran"
+      ],
+      "ring-of-elemental-command-earth-xdmg": [
+        "languages: terran"
+      ],
+      "ring-of-elemental-command-fire-xdmg": [
+        "languages: ignan"
+      ],
+      "ring-of-elemental-command-water-xdmg": [
+        "languages: aquan",
+        "speed: swim 60"
+      ],
+      "robe-of-eyes-xdmg": [
+        "senses: darkvision 120",
+        "senses: truesight 120"
+      ],
+      "sword-of-kas-xdmg": [
+        "languages: common",
+        "senses: darkvision 120"
+      ],
+      "whelm-xdmg": [
+        "languages: dwarvish",
+        "languages: giant",
+        "languages: goblin",
+        "senses: darkvision 120"
+      ],
+      "demon-armor-xdmg": [
+        "languages: abyssal"
+      ],
+      "efreeti-chain-xdmg": [
+        "languages: primordial"
+      ],
+      "frost-brand-xdmg": [
+        "defenses.resist: fire"
+      ]
+    }
+  }
+}

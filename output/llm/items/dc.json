@@ -1,0 +1,65 @@
+{
+  "gnomengarde-grenade-dc": {
+    "label": "Gnomengarde Grenade (DC)",
+    "hash": "cd03c569e2be74b8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "gnomengarde-grenade",
+          "name": "Gnomengarde Grenade",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "120 ft.",
+            "area": "60-foot radius",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "8d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9170,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:28:00+00:00"
+  },
+  "ruinstone-dc": {
+    "label": "Ruinstone (DC)",
+    "hash": "481ed745118e50a7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ruinstone",
+          "name": "Ruinstone",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8458,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-05T20:28:07+00:00"
+  }
+}

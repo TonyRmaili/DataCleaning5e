@@ -1,0 +1,2228 @@
+{
+  "arcane-chatelaine-au": {
+    "label": "Arcane Chatelaine (AU)",
+    "hash": "7e3af024695e9fc0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8307,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:12:23+00:00"
+  },
+  "arcanists-bestiary-au": {
+    "label": "Arcanist's Bestiary (AU)",
+    "hash": "846ecbbecf9c0f80",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "charm-monster",
+          "name": "Charm Monster",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "extensive-knowledge",
+          "name": "Extensive Knowledge",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "monster-primer",
+          "name": "Monster Primer",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8512,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:12:27+00:00"
+  },
+  "bejeweled-conclave-trinket-au": {
+    "label": "Bejeweled Conclave Trinket (AU)",
+    "hash": "ed895910b70971e4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8025,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:12:31+00:00"
+  },
+  "bellows-of-strangulation-au": {
+    "label": "Bellows of Strangulation (AU)",
+    "hash": "136c77fccab858ca",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "first-command-word",
+          "name": "First Command Word",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft.",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "incapacitated"
+              ]
+            }
+          }
+        },
+        {
+          "id": "second-command-word",
+          "name": "Second Command Word",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot Cone",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "incapacitated"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8518,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:12:33+00:00"
+  },
+  "blemished-idol-of-good-fortunes-au": {
+    "label": "Blemished Idol of Good Fortunes (AU)",
+    "hash": "8fe0b537be58cb21",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "blemished-idol-of-good-fortunes",
+          "name": "Blemished Idol of Good Fortunes",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8453,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:12:37+00:00"
+  },
+  "blood-amulet-au": {
+    "label": "Blood Amulet (AU)",
+    "hash": "4499b83e3798abf3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "blood-amulet",
+          "name": "Blood Amulet",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8815,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:12:42+00:00"
+  },
+  "boon-companions-bands-au": {
+    "label": "Boon Companions' Bands (AU)",
+    "hash": "d0b82c27a0d686f3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "boon-companions-bands",
+          "name": "Boon Companions' Bands",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8245,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:12:49+00:00"
+  },
+  "bringers-of-cosmic-dawn-trinket-au": {
+    "label": "Bringers of Cosmic Dawn Trinket (AU)",
+    "hash": "803d8c44ecf2aefb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8030,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:12:53+00:00"
+  },
+  "budding-blossom-rod-au": {
+    "label": "Budding Blossom Rod (AU)",
+    "hash": "91789259c8c9d37a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "budding-blossom-rod",
+          "name": "Budding Blossom Rod",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "15 feet",
+            "area": "5-foot Cube"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8263,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:12:54+00:00"
+  },
+  "chattering-staff-of-skulls-au": {
+    "label": "Chattering Staff of Skulls (AU)",
+    "hash": "b26bdc1557084095",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "chattering-staff-of-skulls",
+          "name": "Chattering Staff of Skulls",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "chattering",
+          "name": "Chattering",
+          "level": 1,
+          "category": "reactions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8406,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:12:57+00:00"
+  },
+  "conjurers-canopy-au": {
+    "label": "Conjurer's Canopy (AU)",
+    "hash": "4571b884649bc4d1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "conjurer-s-canopy",
+          "name": "Conjurer's Canopy",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot Cube"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8281,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:52:00+00:00"
+  },
+  "covenant-of-the-grave-trinket-au": {
+    "label": "Covenant of the Grave Trinket (AU)",
+    "hash": "bcae70efbb21219e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8028,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:52:09+00:00"
+  },
+  "crucible-keepers-trinket-au": {
+    "label": "Crucible Keepers Trinket (AU)",
+    "hash": "e6a9578b27e55e3d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8009,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:52:23+00:00"
+  },
+  "crusading-wand-of-celestial-prowess-au": {
+    "label": "Crusading Wand of Celestial Prowess (AU)",
+    "hash": "88794075ac5d7d9a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "crusading-wand-of-celestial-prowess",
+          "name": "Crusading Wand of Celestial Prowess",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8197,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:52:25+00:00"
+  },
+  "diamond-staff-au": {
+    "label": "Diamond Staff (AU)",
+    "hash": "8ef9f63020437fab",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "adept",
+          "name": "Adept",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "stunning-hit",
+          "name": "Stunning Hit",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 17,
+              "on_success": "none",
+              "conditions": [
+                "stunned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8711,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:52:29+00:00"
+  },
+  "dictation-quill-au": {
+    "label": "Dictation Quill (AU)",
+    "hash": "2031c6d5003711b7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dictation-quill",
+          "name": "Dictation Quill",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8174,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:52:35+00:00"
+  },
+  "dissuader-au": {
+    "label": "Dissuader (AU)",
+    "hash": "8007a6e49de7ec3b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dissuading-aura",
+          "name": "Dissuading Aura",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "30-foot Emanation",
+            "save": {
+              "ability": "wis",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "frightened"
+              ]
+            }
+          }
+        },
+        {
+          "id": "repel",
+          "name": "Repel",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "30-foot Emanation",
+            "save": {
+              "ability": "str",
+              "dc": 15,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8656,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:52:38+00:00"
+  },
+  "dream-weaver-au": {
+    "label": "Dream Weaver (AU)",
+    "hash": "906354f321387ac8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dream-wisdom",
+          "name": "Dream Wisdom",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "message-recorder",
+          "name": "Message Recorder",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "mind-wall",
+          "name": "Mind Wall",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8745,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:52:43+00:00"
+  },
+  "elocutionists-lexicon-au": {
+    "label": "Elocutionist's Lexicon (AU)",
+    "hash": "423cad4c3a2f9bed",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "elocutionist-s-lexicon",
+          "name": "Elocutionist's Lexicon",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8085,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:52:52+00:00"
+  },
+  "ensorcelled-missive-au": {
+    "label": "Ensorcelled Missive (AU)",
+    "hash": "98bb78fcea4e9c2a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ensorcelled-missive",
+          "name": "Ensorcelled Missive",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8216,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:52:55+00:00"
+  },
+  "evergreen-fertilizer-au": {
+    "label": "Evergreen Fertilizer (AU)",
+    "hash": "3ce58e1e748fc711",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "evergreen-fertilizer",
+          "name": "Evergreen Fertilizer",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8288,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:52:59+00:00"
+  },
+  "flowering-blossom-rod-au": {
+    "label": "Flowering Blossom Rod (AU)",
+    "hash": "b0c814f78cea8e5f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "flowering-blossom-rod",
+          "name": "Flowering Blossom Rod",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "15 ft.",
+            "area": "5-foot Cube"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8669,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:53:04+00:00"
+  },
+  "golden-idol-of-good-fortunes-au": {
+    "label": "Golden Idol of Good Fortunes (AU)",
+    "hash": "f7f59af8818c51a9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "golden-idol-of-good-fortunes",
+          "name": "Golden Idol of Good Fortunes",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9370,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:53:10+00:00"
+  },
+  "grave-reaper-au": {
+    "label": "Grave Reaper (AU)",
+    "hash": "a26a6cb5ce5cce33",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "grave-reaper",
+          "name": "Grave Reaper",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "soul-lantern",
+          "name": "Soul Lantern",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8857,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:53:20+00:00"
+  },
+  "heliacal-wand-of-celestial-prowess-au": {
+    "label": "Heliacal Wand of Celestial Prowess (AU)",
+    "hash": "9b1407e7aaf0e4cc",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "heliacal-wand-of-celestial-prowess",
+          "name": "Heliacal Wand of Celestial Prowess",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8301,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:53:29+00:00"
+  },
+  "homeward-compass-au": {
+    "label": "Homeward Compass (AU)",
+    "hash": "c22ea9bbad1ecd61",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "homeward-compass",
+          "name": "Homeward Compass",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8184,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:53:33+00:00"
+  },
+  "horizon-weavers-trinket-au": {
+    "label": "Horizon Weavers Trinket (AU)",
+    "hash": "409befbe9b4ddad9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8017,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:53:40+00:00"
+  },
+  "lucky-foot-au": {
+    "label": "Lucky Foot (AU)",
+    "hash": "3d47abc0ed9e1a74",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lucky-foot",
+          "name": "Lucky Foot",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8092,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:53:46+00:00"
+  },
+  "lunar-wand-of-celestial-prowess-au": {
+    "label": "Lunar Wand of Celestial Prowess (AU)",
+    "hash": "ae31ac46d4a7402b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lunar-wand-of-celestial-prowess",
+          "name": "Lunar Wand of Celestial Prowess",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8269,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:53:52+00:00"
+  },
+  "mage-breaker-au": {
+    "label": "Mage Breaker (AU)",
+    "hash": "4ba7c843915f66be",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mage-breaker",
+          "name": "Mage Breaker",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8211,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:53:57+00:00"
+  },
+  "mages-manacle-au": {
+    "label": "Mage's Manacle (AU)",
+    "hash": "985ade6f91044bf1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mage-s-manacle",
+          "name": "Mage's Manacle",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "5 ft.",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "restrained"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8288,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:54:01+00:00"
+  },
+  "magewrights-gloves-au": {
+    "label": "Magewright's Gloves (AU)",
+    "hash": "9e2b55fa8c7d5928",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "magewright-s-gloves",
+          "name": "Magewright's Gloves",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8064,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:54:05+00:00"
+  },
+  "many-keyholes-dagger-au": {
+    "label": "Many Keyholes Dagger (AU)",
+    "hash": "7e32548cc1eb1f47",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "many-keyholes-dagger",
+          "name": "Many Keyholes Dagger",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        },
+        {
+          "id": "ten",
+          "name": "Ten",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "many",
+          "name": "Many",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10298,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:54:07+00:00"
+  },
+  "martialists-quarterstaff-au": {
+    "label": "Martialist's Quarterstaff (AU)",
+    "hash": "0302177fdb8c46dd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "throw",
+          "name": "Throw",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        },
+        {
+          "id": "trip",
+          "name": "Trip",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "str",
+              "dc": 13,
+              "on_success": "none",
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9088,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:54:23+00:00"
+  },
+  "namers-needle-au": {
+    "label": "Namer's Needle (AU)",
+    "hash": "cfae44c82bad3fbe",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "identify-target",
+          "name": "Identify Target",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any"
+            },
+            "save": {
+              "ability": "wis",
+              "dc": 15,
+              "on_success": "none"
+            }
+          }
+        },
+        {
+          "id": "named-target",
+          "name": "Named Target",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8734,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:54:32+00:00"
+  },
+  "necklace-of-the-beastly-familiar-giant-octopus-au": {
+    "label": "Necklace of the Beastly Familiar (Giant Octopus) (AU)",
+    "hash": "f6a95507b7d8000c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "beast-transformation",
+          "name": "Beast Transformation",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8546,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:54:38+00:00"
+  },
+  "necklace-of-the-beastly-familiar-giant-scorpion-au": {
+    "label": "Necklace of the Beastly Familiar (Giant Scorpion) (AU)",
+    "hash": "4f548225ea620f29",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "beast-transformation",
+          "name": "Beast Transformation",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8581,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:54:43+00:00"
+  },
+  "necklace-of-the-beastly-familiar-hippopotamus-au": {
+    "label": "Necklace of the Beastly Familiar (Hippopotamus) (AU)",
+    "hash": "a2d69dcc8d41bf97",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "beast-transformation",
+          "name": "Beast Transformation",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft."
+          },
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8887,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:54:47+00:00"
+  },
+  "necklace-of-the-beastly-familiar-mammoth-au": {
+    "label": "Necklace of the Beastly Familiar (Mammoth) (AU)",
+    "hash": "15f55e253701eb75",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "beast-transformation",
+          "name": "Beast Transformation",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft."
+          },
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8715,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:54:54+00:00"
+  },
+  "necklace-of-the-beastly-familiar-tyrannosaurus-rex-au": {
+    "label": "Necklace of the Beastly Familiar (Tyrannosaurus Rex) (AU)",
+    "hash": "969c449b6fc48f77",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "beast-transformation",
+          "name": "Beast Transformation",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft."
+          },
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8703,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:55:00+00:00"
+  },
+  "ninth-quill-trinket-au": {
+    "label": "Ninth Quill Trinket (AU)",
+    "hash": "b57ea92a59e317e4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8017,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:55:06+00:00"
+  },
+  "ominous-staff-of-skulls-au": {
+    "label": "Ominous Staff of Skulls (AU)",
+    "hash": "3f791ae620cf82ad",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ominous-staff-of-skulls",
+          "name": "Ominous Staff of Skulls",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8230,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:55:09+00:00"
+  },
+  "orb-of-divination-detection-au": {
+    "label": "Orb of Divination Detection (AU)",
+    "hash": "e2827b40c6bc6d7d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "detect-divination",
+          "name": "Detect Divination",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "spellcasting-focus",
+          "name": "Spellcasting Focus",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8601,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:55:12+00:00"
+  },
+  "orb-of-sorcery-au": {
+    "label": "Orb of Sorcery (AU)",
+    "hash": "934ed1fd76ce4a1a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sorcerous-reservoir",
+          "name": "Sorcerous Reservoir",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "spellcasting-focus",
+          "name": "Spellcasting Focus",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8331,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:55:18+00:00"
+  },
+  "phantasmic-circus-trinket-au": {
+    "label": "Phantasmic Circus Trinket (AU)",
+    "hash": "ee78fb484b06a08b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8405,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:55:22+00:00"
+  },
+  "potion-of-dragons-breath-au": {
+    "label": "Potion of Dragon's Breath (AU)",
+    "hash": "95dcde0d4e9e235e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8384,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:55:26+00:00"
+  },
+  "potion-of-tirelessness-au": {
+    "label": "Potion of Tirelessness (AU)",
+    "hash": "27c067353924ce8e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-tirelessness",
+          "name": "Potion of Tirelessness",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8154,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:55:30+00:00"
+  },
+  "prismatic-rune-au": {
+    "label": "Prismatic Rune (AU)",
+    "hash": "2d4ac4ca2e707a38",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "prismatic-rune",
+          "name": "Prismatic Rune",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8879,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:55:32+00:00"
+  },
+  "psionic-rod-of-the-honed-mind-au": {
+    "label": "Psionic Rod of the Honed Mind (AU)",
+    "hash": "cf1812e532ab9e3f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "psionic-rod-of-the-honed-mind",
+          "name": "Psionic Rod of the Honed Mind",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8304,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:55:41+00:00"
+  },
+  "pulverizing-staff-of-skulls-au": {
+    "label": "Pulverizing Staff of Skulls (AU)",
+    "hash": "0c5b8a3eca6d8e7f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ominous",
+          "name": "Ominous",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "chattering",
+          "name": "Chattering",
+          "level": 1,
+          "category": "reactions"
+        },
+        {
+          "id": "pulverizing",
+          "name": "Pulverizing",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 17,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "10d8",
+                  "type": "necrotic"
+                }
+              ],
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8686,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:55:45+00:00"
+  },
+  "queen-ehlissas-marvelous-nightingale-au": {
+    "label": "Queen Ehlissa's Marvelous Nightingale (AU)",
+    "hash": "bca9e8bb5092f2f9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "queen-ehlissa-s-marvelous-nightingale",
+          "name": "Queen Ehlissa's Marvelous Nightingale",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        },
+        {
+          "id": "aura-of-truth",
+          "name": "Aura of Truth",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9953,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:55:51+00:00"
+  },
+  "ring-of-dedicated-focus-au": {
+    "label": "Ring of Dedicated Focus (AU)",
+    "hash": "38c8013076397ae3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ring-of-dedicated-focus",
+          "name": "Ring of Dedicated Focus",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8102,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:56:04+00:00"
+  },
+  "scholars-anchoring-bangle-au": {
+    "label": "Scholar's Anchoring Bangle (AU)",
+    "hash": "5c30d078b9d91718",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "deep-knowledge",
+          "name": "Deep Knowledge",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "single-minded-focus",
+          "name": "Single-Minded Focus",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8229,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:56:06+00:00"
+  },
+  "secret-keepers-circlet-au": {
+    "label": "Secret Keeper's Circlet (AU)",
+    "hash": "d38857a8057b626c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "secret-keeper-s-circlet",
+          "name": "Secret Keeper's Circlet",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8221,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:56:10+00:00"
+  },
+  "seers-of-sea-and-sky-trinket-au": {
+    "label": "Seers of Sea and Sky Trinket (AU)",
+    "hash": "ba9993f3b7c70e61",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8044,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:56:12+00:00"
+  },
+  "sheltering-hands-trinket-au": {
+    "label": "Sheltering Hands Trinket (AU)",
+    "hash": "76653605799bb48f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8023,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:56:15+00:00"
+  },
+  "somniferous-blossom-rod-au": {
+    "label": "Somniferous Blossom Rod (AU)",
+    "hash": "b61be76a502f1707",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "budding",
+          "name": "Budding",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "15 feet",
+            "area": "5-foot Cube"
+          }
+        },
+        {
+          "id": "somniferous",
+          "name": "Somniferous",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "30-foot Emanation",
+            "save": {
+              "ability": "con",
+              "dc": 17,
+              "on_success": "none",
+              "conditions": [
+                "unconscious"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8871,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:56:17+00:00"
+  },
+  "spell-component-ring-au": {
+    "label": "Spell Component Ring (AU)",
+    "hash": "18b2b6f2e6ce11a7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spell-component-ring",
+          "name": "Spell Component Ring",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8259,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:56:23+00:00"
+  },
+  "spell-duelists-trophy-au": {
+    "label": "Spell Duelist's Trophy (AU)",
+    "hash": "bc07847e16876819",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dispelling-touch",
+          "name": "Dispelling Touch",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "helping-hand",
+          "name": "Helping Hand",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8585,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:56:26+00:00"
+  },
+  "spell-slingers-puppet-au": {
+    "label": "Spell-Slinger's Puppet (AU)",
+    "hash": "d1ec110e799b041f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spell-slinger-s-puppet",
+          "name": "Spell-Slinger's Puppet",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8877,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:56:33+00:00"
+  },
+  "staff-of-the-lost-au": {
+    "label": "Staff of the Lost (AU)",
+    "hash": "e09a792a4ffa9b40",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8335,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:56:40+00:00"
+  },
+  "sweeping-broom-au": {
+    "label": "Sweeping Broom (AU)",
+    "hash": "20884236022128d8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sweeping-broom",
+          "name": "Sweeping Broom",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft.",
+            "area": "20-foot square"
+          },
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8192,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:56:43+00:00"
+  },
+  "tarnished-idol-of-good-fortunes-au": {
+    "label": "Tarnished Idol of Good Fortunes (AU)",
+    "hash": "708d522b5b5a18c5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "tarnished-idol-of-good-fortunes",
+          "name": "Tarnished Idol of Good Fortunes",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "touch"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8350,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:56:46+00:00"
+  },
+  "ten-keyholes-dagger-au": {
+    "label": "Ten Keyholes Dagger (AU)",
+    "hash": "8c14c4a0e00e0581",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ten-keyholes-dagger",
+          "name": "Ten Keyholes Dagger",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8969,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:56:49+00:00"
+  },
+  "thespians-playbill-au": {
+    "label": "Thespian's Playbill (AU)",
+    "hash": "a67dbfe2f82fb5a9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "thespian-s-playbill",
+          "name": "Thespian's Playbill",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8078,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:56:59+00:00"
+  },
+  "thiefs-thimble-au": {
+    "label": "Thief's Thimble (AU)",
+    "hash": "244e8c0e941a87a9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "thief-s-thimble",
+          "name": "Thief's Thimble",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8100,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:57:02+00:00"
+  },
+  "three-keyholes-dagger-au": {
+    "label": "Three Keyholes Dagger (AU)",
+    "hash": "cd6fda43675b495f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "three-keyholes-dagger",
+          "name": "Three Keyholes Dagger",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8551,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:57:06+00:00"
+  },
+  "tranquil-rod-of-the-honed-mind-au": {
+    "label": "Tranquil Rod of the Honed Mind (AU)",
+    "hash": "b7cb34abadbc0abb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "tranquil-rod-of-the-honed-mind",
+          "name": "Tranquil Rod of the Honed Mind",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8460,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:57:14+00:00"
+  },
+  "travelers-pearl-au": {
+    "label": "Traveler's Pearl (AU)",
+    "hash": "92f494dddef92bfb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7982,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:57:21+00:00"
+  },
+  "universal-pantograph-au": {
+    "label": "Universal Pantograph (AU)",
+    "hash": "98d88110bf2debb6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "universal-pantograph",
+          "name": "Universal Pantograph",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "clone",
+          "name": "Clone",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "destroying-the-pantograph",
+          "name": "Destroying the Pantograph",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9522,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:57:23+00:00"
+  },
+  "vigilant-rod-of-the-honed-mind-au": {
+    "label": "Vigilant Rod of the Honed Mind (AU)",
+    "hash": "283e1f22aceaf0ee",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "vigilant-rod-of-the-honed-mind",
+          "name": "Vigilant Rod of the Honed Mind",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "long"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8286,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:57:35+00:00"
+  },
+  "wand-of-freshness-au": {
+    "label": "Wand of Freshness (AU)",
+    "hash": "9b87a33607179c88",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 7971,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:57:39+00:00"
+  },
+  "wand-of-slumber-au": {
+    "label": "Wand of Slumber (AU)",
+    "hash": "89fda3a849f9308f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8070,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:57:43+00:00"
+  },
+  "wand-of-teeth-au": {
+    "label": "Wand of Teeth (AU)",
+    "hash": "212aca45677adf57",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wand-of-teeth",
+          "name": "Wand of Teeth",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot cone",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8993,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:57:46+00:00"
+  },
+  "workshop-wrecker-au": {
+    "label": "Workshop Wrecker (AU)",
+    "hash": "80eb1e39b15b42dd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "workshop-wrecker",
+          "name": "Workshop Wrecker",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8559,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-04T10:57:58+00:00"
+  },
+  "all-seeing-blade-of-the-guardian-au": {
+    "label": "All-Seeing Blade of the Guardian (AU)",
+    "hash": "ade09dff0243cb63",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "alarm",
+          "name": "Alarm",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "supernatural-readiness",
+          "name": "Supernatural Readiness",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8421,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:56+00:00"
+  },
+  "aquatic-wave-swept-weapon-au": {
+    "label": "Aquatic Wave-Swept Weapon (AU)",
+    "hash": "bb03a0d2c691103c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "aquatic-wave-swept-weapon",
+          "name": "Aquatic Wave-Swept Weapon",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "Touch"
+          }
+        },
+        {
+          "id": "aquatic",
+          "name": "Aquatic",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "speed": {
+          "swim": 30
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 8776,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:55:59+00:00"
+  },
+  "ascendant-wave-swept-weapon-au": {
+    "label": "Ascendant Wave-Swept Weapon (AU)",
+    "hash": "dd61b64057afe931",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ascendant-wave-swept-weapon",
+          "name": "Ascendant Wave-Swept Weapon",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9135,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:56:05+00:00"
+  },
+  "barnacled-wave-swept-weapon-au": {
+    "label": "Barnacled Wave-Swept Weapon (AU)",
+    "hash": "b99a37b1596ea786",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "barnacled-wave-swept-weapon",
+          "name": "Barnacled Wave-Swept Weapon",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "touch"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8271,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:56:14+00:00"
+  },
+  "dispelling-ammunition-au": {
+    "label": "Dispelling Ammunition (AU)",
+    "hash": "a1bf7ca88c0f08b5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dispelling-ammunition",
+          "name": "Dispelling Ammunition",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8148,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:56:17+00:00"
+  },
+  "goading-ammunition-au": {
+    "label": "Goading Ammunition (AU)",
+    "hash": "d8dfc8f30e9b5252",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "goading-ammunition",
+          "name": "Goading Ammunition",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "ranged"
+            },
+            "save": {
+              "ability": "cha",
+              "dc": 13,
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8226,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:56:20+00:00"
+  },
+  "regal-breastplate-of-the-tyrant-au-variant": {
+    "label": "Regal Breastplate of the Tyrant (*) (AU)",
+    "hash": "22c790187fe12e9b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8017,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:56:23+00:00"
+  },
+  "resistant-blade-of-the-guardian-au": {
+    "label": "Resistant Blade of the Guardian (AU)",
+    "hash": "7b7f3fff3145a9ab",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "alarm",
+          "name": "Alarm",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "supernatural-readiness",
+          "name": "Supernatural Readiness",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8354,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:56:25+00:00"
+  },
+  "studious-blade-of-the-guardian-au": {
+    "label": "Studious Blade of the Guardian (AU)",
+    "hash": "59b6f6e8a714d6f5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "alarm",
+          "name": "Alarm",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "supernatural-readiness",
+          "name": "Supernatural Readiness",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8220,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:56:29+00:00"
+  },
+  "subjugating-breastplate-of-the-tyrant-au-variant": {
+    "label": "Subjugating Breastplate of the Tyrant (*) (AU)",
+    "hash": "a3cccdc9c26f9e0f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8085,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-10T09:56:33+00:00"
+  },
+  "tramontane-armor-au": {
+    "label": "Tramontane Armor (AU)",
+    "hash": "b855ef65d3615a06",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "mountain-walker",
+          "name": "Mountain Walker",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "grasping-tendrils",
+          "name": "Grasping Tendrils",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "20-foot Emanation",
+            "save": {
+              "ability": "str",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "grappled"
+              ]
+            }
+          },
+          "toggle": {
+            "uses_charge": true
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8884,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:27:24+00:00"
+  }
+}

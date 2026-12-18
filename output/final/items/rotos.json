@@ -1,0 +1,414 @@
+[
+    {
+        "id": "blue-dragon-mask-rotos",
+        "kind": "item",
+        "name": "Blue Dragon Mask",
+        "source": "RoTOS",
+        "edition": "classic",
+        "text": "This mask of glossy azure has spikes around its edges and a ridged horn in its center. The mask reshapes to fit a wearer attuned to it. While you are wearing the mask and attuned to it, you can access the following properties.\n\n**Damage Absorption.** You have resistance against lightning damage. If you already have resistance to lightning damage from another source, you instead have immunity to lightning damage. If you already have immunity to lightning damage from another source, whenever you are subjected to lightning damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type.\n\n**Draconic Majesty.** While you are wearing no armor, you can add your Charisma bonus to your Armor Class.\n\n**Dragon Breath.** If you have a breath weapon that requires rest to recharge, it gains a recharge of 6.\n\n**Dragon Sight.** You gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes.\n\n**Dragon Tongue.** You can speak and understand Draconic. You also have advantage on any Charisma check you make against Blue Dragons.\n\n**Legendary Resistance.** (1/Day) If you fail a saving throw, you can choose to succeed instead.\n\n**Lingering Shock.** If you deal lightning damage to a creature, it can't take reactions until its next turn.",
+        "item_types": [
+            "wondrous_item"
+        ],
+        "rarity": "legendary",
+        "attunement": {
+            "required": true
+        },
+        "grants": {
+            "defenses": {
+                "resist": [
+                    "lightning"
+                ]
+            },
+            "languages": [
+                "draconic"
+            ],
+            "senses": {
+                "darkvision": 60
+            }
+        },
+        "features": [
+            {
+                "id": "damage-absorption",
+                "name": "Damage Absorption",
+                "level": 1,
+                "category": "traits",
+                "text": "**Damage Absorption.** You have resistance against lightning damage. If you already have resistance to lightning damage from another source, you instead have immunity to lightning damage. If you already have immunity to lightning damage from another source, whenever you are subjected to lightning damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type."
+            },
+            {
+                "id": "draconic-majesty",
+                "name": "Draconic Majesty",
+                "level": 1,
+                "category": "traits",
+                "modifiers": [
+                    {
+                        "target": "ac",
+                        "add": "cha_mod",
+                        "requires": [
+                            "no_armor"
+                        ]
+                    }
+                ],
+                "text": "**Draconic Majesty.** While you are wearing no armor, you can add your Charisma bonus to your Armor Class."
+            },
+            {
+                "id": "dragon-breath",
+                "name": "Dragon Breath",
+                "level": 1,
+                "category": "traits",
+                "text": "**Dragon Breath.** If you have a breath weapon that requires rest to recharge, it gains a recharge of 6."
+            },
+            {
+                "id": "dragon-sight",
+                "name": "Dragon Sight",
+                "level": 1,
+                "category": "traits",
+                "text": "**Dragon Sight.** You gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes."
+            },
+            {
+                "id": "dragon-tongue",
+                "name": "Dragon Tongue",
+                "level": 1,
+                "category": "traits",
+                "text": "**Dragon Tongue.** You can speak and understand Draconic. You also have advantage on any Charisma check you make against Blue Dragons."
+            },
+            {
+                "id": "legendary-resistance",
+                "name": "Legendary Resistance",
+                "level": 1,
+                "category": "traits",
+                "text": "**Legendary Resistance.** (1/Day) If you fail a saving throw, you can choose to succeed instead."
+            },
+            {
+                "id": "lingering-shock",
+                "name": "Lingering Shock",
+                "level": 1,
+                "category": "traits",
+                "text": "**Lingering Shock.** If you deal lightning damage to a creature, it can't take reactions until its next turn."
+            }
+        ]
+    },
+    {
+        "id": "green-dragon-mask-rotos",
+        "kind": "item",
+        "name": "Green Dragon Mask",
+        "source": "RoTOS",
+        "edition": "classic",
+        "text": "This mottled green mask is surmounted by a frilled crest and has leathery spiked plates along its jaw. The mask reshapes to fit a wearer attuned to it. While you are wearing the mask and attuned to it, you can access the following properties\n\n**Damage Absorption.** You have resistance against poison damage. If you already have resistance to poison damage from another source, you instead have immunity to poison damage. If you already have immunity to poison damage from another source, whenever you are subjected to poison damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type.\n\n**Draconic Majesty.** While you are wearing no armor, you can add your Charisma bonus to your Armor Class.\n\n**Dragon Breath.** If you have a breath weapon that requires rest to recharge, it gains a recharge of 6.\n\n**Dragon Sight.** You gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes.\n\n**Dragon Tongue.** You can speak and understand Draconic. You also have advantage on any Charisma check you make against Green Dragons.\n\n**Legendary Resistance.** (1/Day) If you fail a saving throw, you can choose to succeed instead.\n\n**Water Breathing.** You can breathe underwater.",
+        "item_types": [
+            "wondrous_item"
+        ],
+        "rarity": "legendary",
+        "attunement": {
+            "required": true
+        },
+        "grants": {
+            "defenses": {
+                "resist": [
+                    "poison"
+                ]
+            },
+            "languages": [
+                "draconic"
+            ],
+            "senses": {
+                "darkvision": 60
+            }
+        },
+        "features": [
+            {
+                "id": "damage-absorption",
+                "name": "Damage Absorption",
+                "level": 1,
+                "category": "traits",
+                "text": "**Damage Absorption.** You have resistance against poison damage. If you already have resistance to poison damage from another source, you instead have immunity to poison damage. If you already have immunity to poison damage from another source, whenever you are subjected to poison damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type."
+            },
+            {
+                "id": "draconic-majesty",
+                "name": "Draconic Majesty",
+                "level": 1,
+                "category": "traits",
+                "modifiers": [
+                    {
+                        "target": "ac",
+                        "add": "cha_mod",
+                        "requires": [
+                            "no_armor"
+                        ]
+                    }
+                ],
+                "text": "**Draconic Majesty.** While you are wearing no armor, you can add your Charisma bonus to your Armor Class."
+            },
+            {
+                "id": "dragon-breath",
+                "name": "Dragon Breath",
+                "level": 1,
+                "category": "traits",
+                "text": "**Dragon Breath.** If you have a breath weapon that requires rest to recharge, it gains a recharge of 6."
+            },
+            {
+                "id": "dragon-sight",
+                "name": "Dragon Sight",
+                "level": 1,
+                "category": "traits",
+                "uses": {
+                    "max": 1,
+                    "reset": "dawn"
+                },
+                "toggle": {
+                    "uses_charge": true,
+                    "grants": {
+                        "senses": {
+                            "blindsight": 30
+                        }
+                    }
+                },
+                "text": "**Dragon Sight.** You gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes."
+            },
+            {
+                "id": "dragon-tongue",
+                "name": "Dragon Tongue",
+                "level": 1,
+                "category": "traits",
+                "text": "**Dragon Tongue.** You can speak and understand Draconic. You also have advantage on any Charisma check you make against Green Dragons."
+            },
+            {
+                "id": "legendary-resistance",
+                "name": "Legendary Resistance",
+                "level": 1,
+                "category": "traits",
+                "uses": {
+                    "max": 1,
+                    "reset": "dawn"
+                },
+                "text": "**Legendary Resistance.** (1/Day) If you fail a saving throw, you can choose to succeed instead."
+            },
+            {
+                "id": "water-breathing",
+                "name": "Water Breathing",
+                "level": 1,
+                "category": "traits",
+                "text": "**Water Breathing.** You can breathe underwater."
+            }
+        ]
+    },
+    {
+        "id": "red-dragon-mask-rotos",
+        "kind": "item",
+        "name": "Red Dragon Mask",
+        "source": "RoTOS",
+        "edition": "classic",
+        "text": "This mask of glossy crimson has swept-back horns and spiked cheek ridges. The mask reshapes to fit a wearer attuned to it. While you are wearing the mask and attuned to it, you can access the following properties.\n\n**Damage Absorption.** You have resistance against fire damage. If you already have resistance to fire damage from another source, you instead have immunity to fire damage. If you already have immunity to fire damage from another source, whenever you are subjected to fire damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type.\n\n**Draconic Majesty.** While you are wearing no armor, you can add your Charisma bonus to your Armor Class.\n\n**Dragon Breath.** If you have a breath weapon that requires rest to recharge, it gains a recharge of 6.\n\n**Dragon Sight.** You gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes.\n\n**Dragon Tongue.** You can speak and understand Draconic. You also have advantage on any Charisma check you make against Red Dragons.\n\n**Legendary Resistance.** (1/Day) If you fail a saving throw, you can choose to succeed instead.\n\n**Dragon Fire.** If you deal fire damage to a creature or flammable object, it starts burning. At the start of each of its turns, a creature burning in this way takes 1d6 fire damage. A creature that can reach the burning target can use an action to extinguish the fire.",
+        "item_types": [
+            "wondrous_item"
+        ],
+        "rarity": "legendary",
+        "attunement": {
+            "required": true
+        },
+        "grants": {
+            "defenses": {
+                "resist": [
+                    "fire"
+                ]
+            },
+            "languages": [
+                "draconic"
+            ],
+            "senses": {
+                "darkvision": 60
+            }
+        },
+        "features": [
+            {
+                "id": "damage-absorption",
+                "name": "Damage Absorption",
+                "level": 1,
+                "category": "traits",
+                "text": "**Damage Absorption.** You have resistance against fire damage. If you already have resistance to fire damage from another source, you instead have immunity to fire damage. If you already have immunity to fire damage from another source, whenever you are subjected to fire damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type."
+            },
+            {
+                "id": "draconic-majesty",
+                "name": "Draconic Majesty",
+                "level": 1,
+                "category": "traits",
+                "modifiers": [
+                    {
+                        "target": "ac",
+                        "add": "cha_mod",
+                        "requires": [
+                            "no_armor"
+                        ]
+                    }
+                ],
+                "text": "**Draconic Majesty.** While you are wearing no armor, you can add your Charisma bonus to your Armor Class."
+            },
+            {
+                "id": "dragon-breath",
+                "name": "Dragon Breath",
+                "level": 1,
+                "category": "traits",
+                "text": "**Dragon Breath.** If you have a breath weapon that requires rest to recharge, it gains a recharge of 6."
+            },
+            {
+                "id": "dragon-sight",
+                "name": "Dragon Sight",
+                "level": 1,
+                "category": "traits",
+                "uses": {
+                    "max": 1,
+                    "reset": "dawn"
+                },
+                "toggle": {
+                    "uses_charge": true,
+                    "grants": {
+                        "senses": {
+                            "blindsight": 30
+                        }
+                    }
+                },
+                "text": "**Dragon Sight.** You gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes."
+            },
+            {
+                "id": "dragon-tongue",
+                "name": "Dragon Tongue",
+                "level": 1,
+                "category": "traits",
+                "text": "**Dragon Tongue.** You can speak and understand Draconic. You also have advantage on any Charisma check you make against Red Dragons."
+            },
+            {
+                "id": "legendary-resistance",
+                "name": "Legendary Resistance",
+                "level": 1,
+                "category": "traits",
+                "uses": {
+                    "max": 1,
+                    "reset": "dawn"
+                },
+                "text": "**Legendary Resistance.** (1/Day) If you fail a saving throw, you can choose to succeed instead."
+            },
+            {
+                "id": "dragon-fire",
+                "name": "Dragon Fire",
+                "level": 1,
+                "category": "traits",
+                "text": "**Dragon Fire.** If you deal fire damage to a creature or flammable object, it starts burning. At the start of each of its turns, a creature burning in this way takes 1d6 fire damage. A creature that can reach the burning target can use an action to extinguish the fire."
+            }
+        ]
+    },
+    {
+        "id": "white-dragon-mask-rotos",
+        "kind": "item",
+        "name": "White Dragon Mask",
+        "source": "RoTOS",
+        "edition": "classic",
+        "text": "This gleaming mask is white with highlights of pale blue and is topped by a spined crest. The mask reshapes to fit a wearer attuned to it. While you are wearing the mask and attuned to it, you can access the following properties.\n\n**Damage Absorption.** You have resistance against cold damage. If you already have resistance to cold damage from another source, you instead have immunity to cold damage. If you already have immunity to cold damage from another source, whenever you are subjected to cold damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type.\n\n**Draconic Majesty.** While you are wearing no armor, you can add your Charisma bonus to your Armor Class.\n\n**Dragon Breath.** If you have a breath weapon that requires rest to recharge, it gains a recharge of 6.\n\n**Dragon Sight.** You gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes.\n\n**Dragon Tongue.** You can speak and understand Draconic. You also have advantage on any Charisma check you make against White Dragons.\n\n**Legendary Resistance.** (1/Day) If you fail a saving throw, you can choose to succeed instead.\n\n**Winter's Fury.** While your current hit points are equal to or less than half your hit point maximum, you deal an extra 1d8 cold damage with your melee attacks.",
+        "item_types": [
+            "wondrous_item"
+        ],
+        "rarity": "legendary",
+        "attunement": {
+            "required": true
+        },
+        "grants": {
+            "defenses": {
+                "resist": [
+                    "cold"
+                ]
+            },
+            "languages": [
+                "draconic"
+            ],
+            "senses": {
+                "darkvision": 60
+            }
+        },
+        "features": [
+            {
+                "id": "damage-absorption",
+                "name": "Damage Absorption",
+                "level": 1,
+                "category": "traits",
+                "text": "**Damage Absorption.** You have resistance against cold damage. If you already have resistance to cold damage from another source, you instead have immunity to cold damage. If you already have immunity to cold damage from another source, whenever you are subjected to cold damage, you take none of that damage and regain a number of hit points equal to half the damage dealt of that type."
+            },
+            {
+                "id": "draconic-majesty",
+                "name": "Draconic Majesty",
+                "level": 1,
+                "category": "traits",
+                "modifiers": [
+                    {
+                        "target": "ac",
+                        "add": "cha_mod",
+                        "requires": [
+                            "no_armor"
+                        ]
+                    }
+                ],
+                "text": "**Draconic Majesty.** While you are wearing no armor, you can add your Charisma bonus to your Armor Class."
+            },
+            {
+                "id": "dragon-breath",
+                "name": "Dragon Breath",
+                "level": 1,
+                "category": "traits",
+                "text": "**Dragon Breath.** If you have a breath weapon that requires rest to recharge, it gains a recharge of 6."
+            },
+            {
+                "id": "dragon-sight",
+                "name": "Dragon Sight",
+                "level": 1,
+                "category": "traits",
+                "uses": {
+                    "max": 1,
+                    "reset": "dawn"
+                },
+                "toggle": {
+                    "uses_charge": true,
+                    "grants": {
+                        "senses": {
+                            "blindsight": 30
+                        }
+                    }
+                },
+                "text": "**Dragon Sight.** You gain darkvision out to 60 feet, or to an additional 60 feet if you already have that sense. Once per day, you can gain blindsight out to 30 feet for 5 minutes."
+            },
+            {
+                "id": "dragon-tongue",
+                "name": "Dragon Tongue",
+                "level": 1,
+                "category": "traits",
+                "text": "**Dragon Tongue.** You can speak and understand Draconic. You also have advantage on any Charisma check you make against White Dragons."
+            },
+            {
+                "id": "legendary-resistance",
+                "name": "Legendary Resistance",
+                "level": 1,
+                "category": "traits",
+                "uses": {
+                    "max": 1,
+                    "reset": "dawn"
+                },
+                "text": "**Legendary Resistance.** (1/Day) If you fail a saving throw, you can choose to succeed instead."
+            },
+            {
+                "id": "winter-s-fury",
+                "name": "Winter's Fury",
+                "level": 1,
+                "category": "traits",
+                "action": {
+                    "attack": {
+                        "kind": "melee",
+                        "damage": [
+                            {
+                                "dice": "1d8",
+                                "type": "cold",
+                                "condition": "While your current hit points are equal to or less than half your hit point maximum"
+                            }
+                        ]
+                    }
+                },
+                "text": "**Winter's Fury.** While your current hit points are equal to or less than half your hit point maximum, you deal an extra 1d8 cold damage with your melee attacks."
+            }
+        ]
+    }
+]

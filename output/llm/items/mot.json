@@ -1,0 +1,400 @@
+{
+  "akmon-hammer-of-purphoros-mot": {
+    "label": "Akmon, Hammer of Purphoros (MOT)",
+    "hash": "a1aeb9afaf163a30",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hammer-of-the-forge",
+          "name": "Hammer of the Forge",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "reforged",
+          "name": "Reforged",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "tools": [
+          "smiths_tools"
+        ],
+        "defenses": {
+          "resist": [
+            "fire"
+          ],
+          "condition_immune": [
+            "exhaustion"
+          ]
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 8880,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:22:58+00:00"
+  },
+  "dekella-bident-of-thassa-mot": {
+    "label": "Dekella, Bident of Thassa (MOT)",
+    "hash": "e4f9c20a9c07be7f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bident-of-the-deep",
+          "name": "Bident of the Deep",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d10",
+                  "type": "cold"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "command-the-deep",
+          "name": "Command the Deep",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "1 mile"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9494,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:23:03+00:00"
+  },
+  "ephixis-bow-of-nylea-mot": {
+    "label": "Ephixis, Bow of Nylea (MOT)",
+    "hash": "e442cc88ffac93e4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bow-of-the-wild",
+          "name": "Bow of the Wild",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "summer",
+          "name": "Summer",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "320 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9441,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:23:11+00:00"
+  },
+  "flying-chariot-mot": {
+    "label": "Flying Chariot (MOT)",
+    "hash": "bddf1cbeeed031d4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "chariots",
+          "name": "Chariots",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9052,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:23:17+00:00"
+  },
+  "helm-of-the-gods-mot": {
+    "label": "Helm of the Gods (MOT)",
+    "hash": "d4bb6d920039ab3d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "helm-of-the-gods",
+          "name": "Helm of the Gods",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8815,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:23:25+00:00"
+  },
+  "khrusor-spear-of-heliod-mot": {
+    "label": "Khrusor, Spear of Heliod (MOT)",
+    "hash": "dcda7e298551fcc8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spear-of-the-sun",
+          "name": "Spear of the Sun",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "radiant"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "piety-3",
+          "name": "Piety 3+",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "sun-s-retaliation",
+          "name": "Sun's Retaliation",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10038,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:23:31+00:00"
+  },
+  "mastix-whip-of-erebos-mot": {
+    "label": "Mastix, Whip of Erebos (MOT)",
+    "hash": "81b3f30d1d6f8039",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "whip-of-the-dead",
+          "name": "Whip of the Dead",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9496,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:23:43+00:00"
+  },
+  "potion-of-aqueous-form-mot": {
+    "label": "Potion of Aqueous Form (MOT)",
+    "hash": "5e1daf2038042a8b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-aqueous-form",
+          "name": "Potion of Aqueous Form",
+          "level": 1,
+          "category": "traits",
+          "toggle": {
+            "grants": {
+              "speed": {
+                "swim": 30
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8853,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:23:51+00:00"
+  },
+  "pyxis-of-pandemonium-mot": {
+    "label": "Pyxis of Pandemonium (MOT)",
+    "hash": "509f56dffe455d4e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pyxis-of-pandemonium",
+          "name": "Pyxis of Pandemonium",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": 17,
+              "on_success": "none",
+              "conditions": [
+                "charmed"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10759,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:23:57+00:00"
+  },
+  "siren-song-lyre-mot": {
+    "label": "Siren Song Lyre (MOT)",
+    "hash": "91a2559c7003e78c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8045,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:24:14+00:00"
+  },
+  "sling-bullets-of-althemone-mot": {
+    "label": "Sling Bullets of Althemone (MOT)",
+    "hash": "b2090a2c7f0bd50a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sling-bullets-of-althemone",
+          "name": "Sling Bullets of Althemone",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19444,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:24:16+00:00"
+  },
+  "two-birds-sling-mot": {
+    "label": "Two-Birds Sling (MOT)",
+    "hash": "b8603dd6324d6801",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "two-birds-sling",
+          "name": "Two-Birds Sling",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8393,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:24:38+00:00"
+  },
+  "molten-bronze-skin-mot": {
+    "label": "Molten Bronze Skin (MOT)",
+    "hash": "abc2efc18336e9a1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "molten-bronze-skin",
+          "name": "Molten Bronze Skin",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8249,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:33:24+00:00"
+  }
+}

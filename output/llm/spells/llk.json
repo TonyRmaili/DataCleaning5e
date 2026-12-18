@@ -1,0 +1,47 @@
+{
+  "flock-of-familiars-llk": {
+    "label": "Flock of Familiars (LLK)",
+    "hash": "de5b34d06ad573a9",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9801,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:59:47+00:00"
+  },
+  "galders-speedy-courier-llk": {
+    "label": "Galder's Speedy Courier (LLK)",
+    "hash": "8c7c1010af5dbeef",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9865,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:59:50+00:00"
+  },
+  "galders-tower-llk": {
+    "label": "Galder's Tower (LLK)",
+    "hash": "40de4fc4a3deb25e",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9941,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-30T10:59:52+00:00"
+  }
+}

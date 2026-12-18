@@ -1,0 +1,24 @@
+{
+  "conch-of-safe-rest-ttp": {
+    "label": "Conch of Safe Rest (TTP)",
+    "hash": "037ae8a922f00ffb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "conch-of-safe-rest",
+          "name": "Conch of Safe Rest",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8187,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-09T11:32:32+00:00"
+  }
+}

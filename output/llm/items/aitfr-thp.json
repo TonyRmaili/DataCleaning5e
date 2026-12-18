@@ -1,0 +1,17 @@
+{
+  "planar-key-aitfr-thp": {
+    "label": "Planar Key (AitFR-THP)",
+    "hash": "f027935600f2feda",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8164,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-02T11:12:20+00:00"
+  }
+}

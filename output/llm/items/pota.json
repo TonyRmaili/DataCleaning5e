@@ -1,0 +1,661 @@
+{
+  "balloon-pack-pota": {
+    "label": "Balloon Pack (PotA)",
+    "hash": "8605364371393b47",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "balloon-pack",
+          "name": "Balloon Pack",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9137,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:26:00+00:00"
+  },
+  "bottled-breath-pota": {
+    "label": "Bottled Breath (PotA)",
+    "hash": "4533e0de7306a7c0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bottled-breath",
+          "name": "Bottled Breath",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8751,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:26:09+00:00"
+  },
+  "claws-of-the-umber-hulk-pota": {
+    "label": "Claws of the Umber Hulk (PotA)",
+    "hash": "3674ce6e0866cec0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "claws-of-the-umber-hulk",
+          "name": "Claws of the Umber Hulk",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "weapons": [
+          "claw"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 8891,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:26:16+00:00"
+  },
+  "devastation-orb-of-air-pota": {
+    "label": "Devastation Orb of Air (PotA)",
+    "hash": "d208a3a377f0f933",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "air-orb",
+          "name": "Air Orb",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "area": "1-mile-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": 18,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "1d4",
+                  "type": "bludgeoning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9123,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:26:24+00:00"
+  },
+  "devastation-orb-of-earth-pota": {
+    "label": "Devastation Orb of Earth (PotA)",
+    "hash": "d706b183b5ecb9b2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "earth-orb",
+          "name": "Earth Orb",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8601,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:26:33+00:00"
+  },
+  "devastation-orb-of-fire-pota": {
+    "label": "Devastation Orb of Fire (PotA)",
+    "hash": "02376c138497cf51",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "fire-orb",
+          "name": "Fire Orb",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8863,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:26:36+00:00"
+  },
+  "devastation-orb-of-water-pota": {
+    "label": "Devastation Orb of Water (PotA)",
+    "hash": "12f5e6495fcd9938",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "water-orb",
+          "name": "Water Orb",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8839,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:26:43+00:00"
+  },
+  "dragon-sensing-longsword-pota": {
+    "label": "Dragon Sensing Longsword (PotA)",
+    "hash": "d07365881b95c56c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dragon-sensing-longsword",
+          "name": "Dragon Sensing Longsword",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8071,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:26:49+00:00"
+  },
+  "drown-pota": {
+    "label": "Drown (PotA)",
+    "hash": "fb029e983f13d7df",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "drown",
+          "name": "Drown",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "cold"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "tears-of-endless-anguish",
+          "name": "Tears of Endless Anguish",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "flaw",
+          "name": "Flaw",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "aquan"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 9943,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:26:51+00:00"
+  },
+  "ironfang-pota": {
+    "label": "Ironfang (PotA)",
+    "hash": "59c8b4458e1c364d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ironfang",
+          "name": "Ironfang",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "thunder"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "earth-mastery",
+          "name": "Earth Mastery",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "the-rumbling",
+          "name": "The Rumbling",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "flaw",
+          "name": "Flaw",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "terran"
+        ],
+        "senses": {
+          "tremorsense": 60
+        },
+        "defenses": {
+          "resist": [
+            "acid"
+          ]
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9468,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:27:03+00:00"
+  },
+  "lost-crown-of-besilmer-pota": {
+    "label": "Lost Crown of Besilmer (PotA)",
+    "hash": "c2c17fd73051f050",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "lost-crown-of-besilmer",
+          "name": "Lost Crown of Besilmer",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8462,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:27:13+00:00"
+  },
+  "orcsplitter-pota": {
+    "label": "Orcsplitter (PotA)",
+    "hash": "8d73f98ee8700173",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orcsplitter",
+          "name": "Orcsplitter",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 17,
+              "on_success": "none"
+            }
+          }
+        },
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9137,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:27:17+00:00"
+  },
+  "pathfinders-greataxe-pota": {
+    "label": "Pathfinder's Greataxe (PotA)",
+    "hash": "8f920e7195dd258c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pathfinder-s-greataxe",
+          "name": "Pathfinder's Greataxe",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8025,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:27:24+00:00"
+  },
+  "reszur-pota": {
+    "label": "Reszur (PotA)",
+    "hash": "6fe1113f2666b1ca",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8107,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:27:26+00:00"
+  },
+  "seeker-dart-pota": {
+    "label": "Seeker Dart (PotA)",
+    "hash": "6881be22f0938ba5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "seeker-dart",
+          "name": "Seeker Dart",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "120 ft.",
+            "save": {
+              "ability": "dex",
+              "dc": 16,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "1d4",
+                  "type": "piercing"
+                },
+                {
+                  "dice": "3d4",
+                  "type": "lightning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8401,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:27:28+00:00"
+  },
+  "storm-boomerang-pota": {
+    "label": "Storm Boomerang (PotA)",
+    "hash": "15600dff45d61ecf",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "storm-boomerang",
+          "name": "Storm Boomerang",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "damage": [
+                {
+                  "dice": "3d4",
+                  "type": "thunder"
+                }
+              ]
+            },
+            "save": {
+              "ability": "con",
+              "dc": 10,
+              "on_success": "none",
+              "conditions": [
+                "stunned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8470,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:27:32+00:00"
+  },
+  "tinderstrike-pota": {
+    "label": "Tinderstrike (PotA)",
+    "hash": "22761700715e235c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "tinderstrike",
+          "name": "Tinderstrike",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "dance-of-the-all-consuming-fire",
+          "name": "Dance of the All-Consuming Fire",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "flaw",
+          "name": "Flaw",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "ignan"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 9455,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:27:36+00:00"
+  },
+  "weird-tank-pota": {
+    "label": "Weird Tank (PotA)",
+    "hash": "abadd3f014f12ba1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "weird-tank",
+          "name": "Weird Tank",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8518,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:27:46+00:00"
+  },
+  "windvane-pota": {
+    "label": "Windvane (PotA)",
+    "hash": "5feb57950821a04f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "windvane",
+          "name": "Windvane",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "lightning"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "air-mastery",
+          "name": "Air Mastery",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "song-of-the-four-winds",
+          "name": "Song of the Four Winds",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        },
+        {
+          "id": "flaw",
+          "name": "Flaw",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "auran"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 9712,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:27:52+00:00"
+  },
+  "wingwear-pota": {
+    "label": "Wingwear (PotA)",
+    "hash": "9e935e4d2b94cd0a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wingwear",
+          "name": "Wingwear",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "speed": {
+                "fly": 30
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8429,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-08T10:28:03+00:00"
+  }
+}

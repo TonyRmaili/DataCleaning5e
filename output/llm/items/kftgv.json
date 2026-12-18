@@ -1,0 +1,343 @@
+{
+  "book-of-vile-darkness-variant-kftgv": {
+    "label": "Book of Vile Darkness (Variant) (KftGV)",
+    "hash": "07a9b6c495e3e59b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "book-of-vile-darkness-variant",
+          "name": "Book of Vile Darkness (Variant)",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "evil-presence",
+          "name": "Evil Presence",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "mark-of-darkness",
+          "name": "Mark of Darkness",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "command-evil",
+          "name": "Command Evil",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dark-lore",
+          "name": "Dark Lore",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dark-speech",
+          "name": "Dark Speech",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "15-foot radius",
+            "damage": [
+              {
+                "dice": "1d12",
+                "type": "psychic",
+                "condition": "you take this damage"
+              },
+              {
+                "dice": "3d6",
+                "type": "psychic",
+                "condition": "each non-evil creature within 15 feet of you"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 11870,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:19:06+00:00"
+  },
+  "constantoris-portrait-kftgv": {
+    "label": "Constantori's Portrait (KftGV)",
+    "hash": "aa19416bdfcb3a61",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "constantori-s-portrait",
+          "name": "Constantori's Portrait",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "any distance"
+          }
+        },
+        {
+          "id": "guardian-portrait",
+          "name": "Guardian Portrait",
+          "level": 1,
+          "category": "traits",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10289,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:19:24+00:00"
+  },
+  "shard-of-xeluan-kftgv": {
+    "label": "Shard of Xeluan (KftGV)",
+    "hash": "1c96aaea0f9767ae",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8688,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:19:36+00:00"
+  },
+  "shard-solitaire-black-sapphire-kftgv": {
+    "label": "Shard Solitaire (Black Sapphire) (KftGV)",
+    "hash": "3de1288e9966229d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "rift-step",
+          "name": "Rift Step",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "30 ft. (up to 60 ft.)",
+            "save": {
+              "ability": "con",
+              "dc": 16,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "type": "force",
+                  "condition": "if you teleport more than 30 feet"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "spellcasting",
+          "name": "Spellcasting",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8909,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:19:40+00:00"
+  },
+  "shard-solitaire-diamond-kftgv": {
+    "label": "Shard Solitaire (Diamond) (KftGV)",
+    "hash": "b7b30f219c2ba0b3",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "rift-step",
+          "name": "Rift Step",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "within 30 ft. (up to 60 ft.)",
+            "save": {
+              "ability": "con",
+              "dc": 16,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "type": "force",
+                  "condition": "if you teleport more than 30 feet"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "spellcasting",
+          "name": "Spellcasting",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9189,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:19:46+00:00"
+  },
+  "shard-solitaire-jacinth-kftgv": {
+    "label": "Shard Solitaire (Jacinth) (KftGV)",
+    "hash": "587fd56ef4bf72fb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "rift-step",
+          "name": "Rift Step",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "con",
+              "dc": 16,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "spellcasting",
+          "name": "Spellcasting",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8680,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:19:53+00:00"
+  },
+  "shard-solitaire-rainbow-pearl-kftgv": {
+    "label": "Shard Solitaire (Rainbow Pearl) (KftGV)",
+    "hash": "f4fdad869d4aad44",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "rift-step",
+          "name": "Rift Step",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "30 ft. (up to 60 ft.)",
+            "save": {
+              "ability": "con",
+              "dc": 16,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "type": "force",
+                  "condition": "if you teleport more than 30 feet"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "spellcasting",
+          "name": "Spellcasting",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9139,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:19:57+00:00"
+  },
+  "shard-solitaire-ruby-kftgv": {
+    "label": "Shard Solitaire (Ruby) (KftGV)",
+    "hash": "52847c6209f7943d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "rift-step",
+          "name": "Rift Step",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "up to 60 ft.",
+            "save": {
+              "ability": "con",
+              "dc": 16,
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "type": "force",
+                  "condition": "if you teleport more than 30 feet"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "spellcasting",
+          "name": "Spellcasting",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9011,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-07T11:20:04+00:00"
+  }
+}

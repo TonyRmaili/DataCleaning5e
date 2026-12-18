@@ -1,0 +1,3378 @@
+{
+  "abi-dalzims-horrid-wilting-xge": {
+    "label": "Abi-Dalzim's Horrid Wilting (XGE)",
+    "hash": "1047f1bce40f5a6b",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "abi-dalzim-s-horrid-wilting",
+          "name": "Abi-Dalzim's Horrid Wilting",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot cube",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "12d8",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9833,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:32:44+00:00"
+  },
+  "absorb-elements-xge": {
+    "label": "Absorb Elements (XGE)",
+    "hash": "3c3439e0176c4dd6",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "absorb-elements",
+          "name": "Absorb Elements",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "acid",
+                  "condition": "if the triggering damage type is acid",
+                  "per_slot": "1d6"
+                },
+                {
+                  "dice": "1d6",
+                  "type": "cold",
+                  "condition": "if the triggering damage type is cold",
+                  "per_slot": "1d6"
+                },
+                {
+                  "dice": "1d6",
+                  "type": "fire",
+                  "condition": "if the triggering damage type is fire",
+                  "per_slot": "1d6"
+                },
+                {
+                  "dice": "1d6",
+                  "type": "lightning",
+                  "condition": "if the triggering damage type is lightning",
+                  "per_slot": "1d6"
+                },
+                {
+                  "dice": "1d6",
+                  "type": "thunder",
+                  "condition": "if the triggering damage type is thunder",
+                  "per_slot": "1d6"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 20917,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:32:47+00:00"
+  },
+  "aganazzars-scorcher-xge": {
+    "label": "Aganazzar's Scorcher (XGE)",
+    "hash": "4185fe01effaf1ac",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "aganazzar-s-scorcher",
+          "name": "Aganazzar's Scorcher",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot line, 5 feet wide",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d8",
+                  "type": "fire",
+                  "per_slot": "1d8"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9855,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:33:04+00:00"
+  },
+  "beast-bond-xge": {
+    "label": "Beast Bond (XGE)",
+    "hash": "d707d36ca6341066",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9852,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:33:07+00:00"
+  },
+  "bones-of-the-earth-xge": {
+    "label": "Bones of the Earth (XGE)",
+    "hash": "0f72410bdfa9cc2c",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "bones-of-the-earth",
+          "name": "Bones of the Earth",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "damage": [
+              {
+                "dice": "6d6",
+                "type": "bludgeoning",
+                "condition": "if a pillar is prevented from reaching its full height"
+              }
+            ],
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10435,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:33:11+00:00"
+  },
+  "catapult-xge": {
+    "label": "Catapult (XGE)",
+    "hash": "d0439043d50c8251",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "catapult",
+          "name": "Catapult",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "3d8",
+                  "type": "bludgeoning",
+                  "per_slot": "1d8"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10007,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:33:17+00:00"
+  },
+  "catnap-xge": {
+    "label": "Catnap (XGE)",
+    "hash": "60814b8f5e68d904",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9860,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:33:21+00:00"
+  },
+  "cause-fear-xge": {
+    "label": "Cause Fear (XGE)",
+    "hash": "95f06fe491e594db",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "cause-fear",
+          "name": "Cause Fear",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "frightened"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9805,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:33:25+00:00"
+  },
+  "ceremony-xge": {
+    "label": "Ceremony (XGE)",
+    "hash": "427ab5a31d38e34f",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "dedication",
+          "name": "Dedication",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "save.str",
+                "add": "1d4"
+              },
+              {
+                "target": "save.dex",
+                "add": "1d4"
+              },
+              {
+                "target": "save.con",
+                "add": "1d4"
+              },
+              {
+                "target": "save.int",
+                "add": "1d4"
+              },
+              {
+                "target": "save.wis",
+                "add": "1d4"
+              },
+              {
+                "target": "save.cha",
+                "add": "1d4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wedding",
+          "name": "Wedding",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "ac",
+                "add": 2
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 11268,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:33:31+00:00"
+  },
+  "chaos-bolt-xge": {
+    "label": "Chaos Bolt (XGE)",
+    "hash": "297f705298409ef8",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "chaos-bolt",
+          "name": "Chaos Bolt",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "acid",
+                  "condition": "if the chosen d8 shows 1"
+                },
+                {
+                  "dice": "1d6",
+                  "type": "acid",
+                  "condition": "if the chosen d8 shows 1",
+                  "per_slot": "1d6"
+                },
+                {
+                  "dice": "2d8",
+                  "type": "cold",
+                  "condition": "if the chosen d8 shows 2"
+                },
+                {
+                  "dice": "1d6",
+                  "type": "cold",
+                  "condition": "if the chosen d8 shows 2",
+                  "per_slot": "1d6"
+                },
+                {
+                  "dice": "2d8",
+                  "type": "fire",
+                  "condition": "if the chosen d8 shows 3"
+                },
+                {
+                  "dice": "1d6",
+                  "type": "fire",
+                  "condition": "if the chosen d8 shows 3",
+                  "per_slot": "1d6"
+                },
+                {
+                  "dice": "2d8",
+                  "type": "force",
+                  "condition": "if the chosen d8 shows 4"
+                },
+                {
+                  "dice": "1d6",
+                  "type": "force",
+                  "condition": "if the chosen d8 shows 4",
+                  "per_slot": "1d6"
+                },
+                {
+                  "dice": "2d8",
+                  "type": "lightning",
+                  "condition": "if the chosen d8 shows 5"
+                },
+                {
+                  "dice": "1d6",
+                  "type": "lightning",
+                  "condition": "if the chosen d8 shows 5",
+                  "per_slot": "1d6"
+                },
+                {
+                  "dice": "2d8",
+                  "type": "poison",
+                  "condition": "if the chosen d8 shows 6"
+                },
+                {
+                  "dice": "1d6",
+                  "type": "poison",
+                  "condition": "if the chosen d8 shows 6",
+                  "per_slot": "1d6"
+                },
+                {
+                  "dice": "2d8",
+                  "type": "psychic",
+                  "condition": "if the chosen d8 shows 7"
+                },
+                {
+                  "dice": "1d6",
+                  "type": "psychic",
+                  "condition": "if the chosen d8 shows 7",
+                  "per_slot": "1d6"
+                },
+                {
+                  "dice": "2d8",
+                  "type": "thunder",
+                  "condition": "if the chosen d8 shows 8"
+                },
+                {
+                  "dice": "1d6",
+                  "type": "thunder",
+                  "condition": "if the chosen d8 shows 8",
+                  "per_slot": "1d6"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 21717,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:33:44+00:00"
+  },
+  "charm-monster-xge": {
+    "label": "Charm Monster (XGE)",
+    "hash": "8e04cb096f41ba71",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "charm-monster",
+          "name": "Charm Monster",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "charmed"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9858,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:34:02+00:00"
+  },
+  "control-flames-xge": {
+    "label": "Control Flames (XGE)",
+    "hash": "a4a8250a895ab70f",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9776,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:34:06+00:00"
+  },
+  "control-winds-xge": {
+    "label": "Control Winds (XGE)",
+    "hash": "bcf5a9a439fbdcf1",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "downdraft",
+          "name": "Downdraft",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "100-foot cube",
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10619,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:34:09+00:00"
+  },
+  "create-bonfire-xge": {
+    "label": "Create Bonfire (XGE)",
+    "hash": "84645fc342512893",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "create-bonfire",
+          "name": "Create Bonfire",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "5-foot cube",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "1d8",
+                    "5": "2d8",
+                    "11": "3d8",
+                    "17": "4d8"
+                  },
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9885,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:34:17+00:00"
+  },
+  "create-homunculus-xge": {
+    "label": "Create Homunculus (XGE)",
+    "hash": "bbaa4e75bd840cf6",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "create-homunculus",
+          "name": "Create Homunculus",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "damage": [
+              {
+                "dice": "2d4",
+                "type": "piercing"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10181,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:34:21+00:00"
+  },
+  "crown-of-stars-xge": {
+    "label": "Crown of Stars (XGE)",
+    "hash": "3c3aba5e21c78a41",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "crown-of-stars",
+          "name": "Crown of Stars",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "120 ft.",
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "4d12",
+                  "type": "radiant"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10057,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:34:26+00:00"
+  },
+  "danse-macabre-xge": {
+    "label": "Danse Macabre (XGE)",
+    "hash": "6bf23ababc5a2999",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "danse-macabre",
+          "name": "Danse Macabre",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "attack",
+                "add": "spell_mod"
+              },
+              {
+                "target": "damage",
+                "add": "spell_mod"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10090,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:34:30+00:00"
+  },
+  "dawn-xge": {
+    "label": "Dawn (XGE)",
+    "hash": "8251133fff0ad68e",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "dawn",
+          "name": "Dawn",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot-radius, 40-foot-high cylinder",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d10",
+                  "type": "radiant"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9898,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:34:35+00:00"
+  },
+  "dragons-breath-xge": {
+    "label": "Dragon's Breath (XGE)",
+    "hash": "2c4046bc8b400a53",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "dragon-s-breath",
+          "name": "Dragon's Breath",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "touch",
+            "area": "15-foot cone",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "acid",
+                  "condition": "if acid is chosen",
+                  "per_slot": "1d6"
+                },
+                {
+                  "dice": "3d6",
+                  "type": "cold",
+                  "condition": "if cold is chosen",
+                  "per_slot": "1d6"
+                },
+                {
+                  "dice": "3d6",
+                  "type": "fire",
+                  "condition": "if fire is chosen",
+                  "per_slot": "1d6"
+                },
+                {
+                  "dice": "3d6",
+                  "type": "lightning",
+                  "condition": "if lightning is chosen",
+                  "per_slot": "1d6"
+                },
+                {
+                  "dice": "3d6",
+                  "type": "poison",
+                  "condition": "if poison is chosen",
+                  "per_slot": "1d6"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10550,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:34:38+00:00"
+  },
+  "druid-grove-xge": {
+    "label": "Druid Grove (XGE)",
+    "hash": "a0b673d5b8fed31e",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10229,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:34:47+00:00"
+  },
+  "dust-devil-xge": {
+    "label": "Dust Devil (XGE)",
+    "hash": "617a68a88b946c14",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "dust-devil",
+          "name": "Dust Devil",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "bludgeoning",
+                  "per_slot": "1d8"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10073,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:34:50+00:00"
+  },
+  "earth-tremor-xge": {
+    "label": "Earth Tremor (XGE)",
+    "hash": "cd562191339791f0",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "earth-tremor",
+          "name": "Earth Tremor",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "bludgeoning",
+                  "per_slot": "1d6"
+                }
+              ],
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9887,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:34:54+00:00"
+  },
+  "earthbind-xge": {
+    "label": "Earthbind (XGE)",
+    "hash": "3333f69e31344e8d",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "earthbind",
+          "name": "Earthbind",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9796,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:34:59+00:00"
+  },
+  "elemental-bane-xge": {
+    "label": "Elemental Bane (XGE)",
+    "hash": "01eaeaf6ec082892",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "elemental-bane",
+          "name": "Elemental Bane",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9941,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:35:02+00:00"
+  },
+  "enemies-abound-xge": {
+    "label": "Enemies Abound (XGE)",
+    "hash": "3d14f515d2c15158",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "enemies-abound",
+          "name": "Enemies Abound",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "int",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9869,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:35:06+00:00"
+  },
+  "enervation-xge": {
+    "label": "Enervation (XGE)",
+    "hash": "53b99241e1afd811",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "enervation",
+          "name": "Enervation",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "damage": [
+              {
+                "dice": "4d8",
+                "type": "necrotic",
+                "condition": "automatically on each of your turns while the spell lasts",
+                "per_slot": "1d8"
+              }
+            ],
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "necrotic",
+                  "condition": "on a successful save",
+                  "per_slot": "1d8"
+                },
+                {
+                  "dice": "4d8",
+                  "type": "necrotic",
+                  "condition": "on a failed save",
+                  "per_slot": "1d8"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10990,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:35:10+00:00"
+  },
+  "erupting-earth-xge": {
+    "label": "Erupting Earth (XGE)",
+    "hash": "d5ba049d24023093",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "erupting-earth",
+          "name": "Erupting Earth",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "120 ft.",
+            "area": "20-foot cube",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d12",
+                  "type": "bludgeoning",
+                  "per_slot": "1d12"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9852,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:35:21+00:00"
+  },
+  "far-step-xge": {
+    "label": "Far Step (XGE)",
+    "hash": "c90b0609603ee20a",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9593,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:35:24+00:00"
+  },
+  "find-greater-steed-xge": {
+    "label": "Find Greater Steed (XGE)",
+    "hash": "9ba5856efb8c2f9a",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9943,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:35:27+00:00"
+  },
+  "flame-arrows-xge": {
+    "label": "Flame Arrows (XGE)",
+    "hash": "5d908913ddf90000",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "flame-arrows",
+          "name": "Flame Arrows",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "touch",
+            "attack": {
+              "kind": "ranged",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9829,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:35:29+00:00"
+  },
+  "frostbite-xge": {
+    "label": "Frostbite (XGE)",
+    "hash": "72b05ac2f45e55e9",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "frostbite",
+          "name": "Frostbite",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "1d6",
+                    "5": "2d6",
+                    "11": "3d6",
+                    "17": "4d6"
+                  },
+                  "type": "cold"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9842,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:35:32+00:00"
+  },
+  "guardian-of-nature-xge": {
+    "label": "Guardian of Nature (XGE)",
+    "hash": "3351581f95d6c117",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "primal-beast",
+          "name": "Primal Beast",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "force"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "grants": {
+              "senses": {
+                "darkvision": 120
+              }
+            },
+            "modifiers": [
+              {
+                "target": "speed.walk",
+                "add": 10
+              }
+            ]
+          }
+        },
+        {
+          "id": "great-tree",
+          "name": "Great Tree",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "temp_hp": 10
+          },
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10422,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:35:35+00:00"
+  },
+  "gust-xge": {
+    "label": "Gust (XGE)",
+    "hash": "27c7536bcbc0415e",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "gust",
+          "name": "Gust",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9837,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:35:42+00:00"
+  },
+  "healing-spirit-xge": {
+    "label": "Healing Spirit (XGE)",
+    "hash": "b5ef483d43bcc482",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "healing-spirit",
+          "name": "Healing Spirit",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "heal": "1d6",
+            "heal_per_slot": "1d6"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10165,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:35:46+00:00"
+  },
+  "holy-weapon-xge": {
+    "label": "Holy Weapon (XGE)",
+    "hash": "ee4fe14762c7c4ee",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "holy-weapon",
+          "name": "Holy Weapon",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d8",
+                  "type": "radiant"
+                }
+              ],
+              "conditions": [
+                "blinded"
+              ]
+            }
+          },
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "damage",
+                "add": "2d8"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "feature 'Holy Weapon'.toggle.modifiers[0]: can't read formula '2d8'"
+    ],
+    "tokens": 22021,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:35:51+00:00"
+  },
+  "ice-knife-xge": {
+    "label": "Ice Knife (XGE)",
+    "hash": "8ad4d48ba38f0b83",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "ice-knife",
+          "name": "Ice Knife",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "5 ft.",
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "1d10",
+                  "type": "piercing"
+                }
+              ]
+            },
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "cold",
+                  "per_slot": "1d6"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10080,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:36:14+00:00"
+  },
+  "illusory-dragon-xge": {
+    "label": "Illusory Dragon (XGE)",
+    "hash": "503dc584cc86355f",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "illusory-dragon",
+          "name": "Illusory Dragon",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "60-foot cone",
+            "save": {
+              "ability": "int",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 21836,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:36:18+00:00"
+  },
+  "immolation-xge": {
+    "label": "Immolation (XGE)",
+    "hash": "d1634f97ccd27668",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "immolation",
+          "name": "Immolation",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "8d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9912,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:36:37+00:00"
+  },
+  "infernal-calling-xge": {
+    "label": "Infernal Calling (XGE)",
+    "hash": "88553a60138a4ddd",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10030,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:36:41+00:00"
+  },
+  "infestation-xge": {
+    "label": "Infestation (XGE)",
+    "hash": "1795b7185d22c37a",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "infestation",
+          "name": "Infestation",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "1d6",
+                    "5": "2d6",
+                    "11": "3d6",
+                    "17": "4d6"
+                  },
+                  "type": "poison"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9949,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:36:43+00:00"
+  },
+  "investiture-of-flame-xge": {
+    "label": "Investiture of Flame (XGE)",
+    "hash": "2a4eb6dccf405d3e",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "investiture-of-flame",
+          "name": "Investiture of Flame",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "15-foot-long, 5-foot-wide line",
+            "damage": [
+              {
+                "dice": "1d10",
+                "type": "fire",
+                "condition": "moves within 5 feet of you for the first time on a turn or ends its turn there"
+              }
+            ],
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d8",
+                  "type": "fire"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "cold"
+                ],
+                "immune": [
+                  "fire"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10382,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:36:46+00:00"
+  },
+  "investiture-of-ice-xge": {
+    "label": "Investiture of Ice (XGE)",
+    "hash": "5fc6b6854568d27a",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "investiture-of-ice",
+          "name": "Investiture of Ice",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "15-foot cone",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d6",
+                  "type": "cold"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "fire"
+                ],
+                "immune": [
+                  "cold"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9976,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:36:53+00:00"
+  },
+  "investiture-of-stone-xge": {
+    "label": "Investiture of Stone (XGE)",
+    "hash": "9f320f2632f0b712",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "investiture-of-stone",
+          "name": "Investiture of Stone",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "15-foot radius centered on you",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10334,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:36:57+00:00"
+  },
+  "investiture-of-wind-xge": {
+    "label": "Investiture of Wind (XGE)",
+    "hash": "3858bc53b913cf2a",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "investiture-of-wind",
+          "name": "Investiture of Wind",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft.",
+            "area": "15-foot cube",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d10",
+                  "type": "bludgeoning"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "grants": {
+              "speed": {
+                "fly": 60
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10073,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:37:04+00:00"
+  },
+  "invulnerability-xge": {
+    "label": "Invulnerability (XGE)",
+    "hash": "5acd81e27ba8fa37",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "invulnerability",
+          "name": "Invulnerability",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "immune": [
+                  "acid",
+                  "bludgeoning",
+                  "cold",
+                  "fire",
+                  "force",
+                  "lightning",
+                  "necrotic",
+                  "piercing",
+                  "poison",
+                  "psychic",
+                  "radiant",
+                  "slashing",
+                  "thunder",
+                  "weapon"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9763,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:37:08+00:00"
+  },
+  "life-transference-xge": {
+    "label": "Life Transference (XGE)",
+    "hash": "15b0e16d037bf64c",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "life-transference",
+          "name": "Life Transference",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "heal": "8d8",
+            "heal_per_slot": "2d8",
+            "damage": [
+              {
+                "dice": "4d8",
+                "type": "necrotic",
+                "per_slot": "1d8"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [
+      "per_slot \"2d8\" isn't in the higher-level text (it says: 1d8)"
+    ],
+    "tokens": 20135,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:37:12+00:00"
+  },
+  "maddening-darkness-xge": {
+    "label": "Maddening Darkness (XGE)",
+    "hash": "5568a230409353be",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "maddening-darkness",
+          "name": "Maddening Darkness",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "60-foot-radius sphere",
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "8d8",
+                  "type": "psychic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9857,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:37:22+00:00"
+  },
+  "maelstrom-xge": {
+    "label": "Maelstrom (XGE)",
+    "hash": "47881d1146335425",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "maelstrom",
+          "name": "Maelstrom",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot radius",
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "6d6",
+                  "type": "bludgeoning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9850,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:37:25+00:00"
+  },
+  "magic-stone-xge": {
+    "label": "Magic Stone (XGE)",
+    "hash": "d27b19f31a9d050d",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "magic-stone",
+          "name": "Magic Stone",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "60 ft.",
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "bonus": "spell_mod",
+                  "type": "bludgeoning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10138,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:37:29+00:00"
+  },
+  "mass-polymorph-xge": {
+    "label": "Mass Polymorph (XGE)",
+    "hash": "648d861e4dfff029",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "mass-polymorph",
+          "name": "Mass Polymorph",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10077,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:37:34+00:00"
+  },
+  "maximilians-earthen-grasp-xge": {
+    "label": "Maximilian's Earthen Grasp (XGE)",
+    "hash": "777cb6c456b8a03d",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "maximilian-s-earthen-grasp",
+          "name": "Maximilian's Earthen Grasp",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "bludgeoning"
+                }
+              ],
+              "conditions": [
+                "restrained"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10550,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:37:38+00:00"
+  },
+  "melfs-minute-meteors-xge": {
+    "label": "Melf's Minute Meteors (XGE)",
+    "hash": "d42943726b725900",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "melf-s-minute-meteors",
+          "name": "Melf's Minute Meteors",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "120 ft.",
+            "area": "5-foot radius",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10028,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:37:46+00:00"
+  },
+  "mental-prison-xge": {
+    "label": "Mental Prison (XGE)",
+    "hash": "5e423964bc7ed41a",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "mental-prison",
+          "name": "Mental Prison",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "damage": [
+              {
+                "dice": "5d10",
+                "type": "psychic"
+              },
+              {
+                "dice": "10d10",
+                "type": "psychic",
+                "condition": "if the target is moved out of the illusion, makes a melee attack through it, or reaches any part of its body through it"
+              }
+            ],
+            "save": {
+              "ability": "int",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "restrained"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10327,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:37:50+00:00"
+  },
+  "mighty-fortress-xge": {
+    "label": "Mighty Fortress (XGE)",
+    "hash": "1370a61b57e5b5e6",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10107,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:37:56+00:00"
+  },
+  "mind-spike-xge": {
+    "label": "Mind Spike (XGE)",
+    "hash": "589544f7fcc7641c",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "mind-spike",
+          "name": "Mind Spike",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d8",
+                  "type": "psychic",
+                  "per_slot": "1d8"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9843,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:37:58+00:00"
+  },
+  "mold-earth-xge": {
+    "label": "Mold Earth (XGE)",
+    "hash": "8dcbe4ba56e84ef6",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9793,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:38:01+00:00"
+  },
+  "negative-energy-flood-xge": {
+    "label": "Negative Energy Flood (XGE)",
+    "hash": "067aca3690b71d11",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "negative-energy-flood",
+          "name": "Negative Energy Flood",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "temp_hp": "5d12 / 2",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "5d12",
+                  "type": "necrotic",
+                  "condition": "Unless the target is undead"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10136,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:38:04+00:00"
+  },
+  "power-word-pain-xge": {
+    "label": "Power Word Pain (XGE)",
+    "hash": "322ee420e9c05e1a",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "power-word-pain",
+          "name": "Power Word Pain",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10057,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:38:10+00:00"
+  },
+  "primal-savagery-xge": {
+    "label": "Primal Savagery (XGE)",
+    "hash": "d260c49f0c78e1ec",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "primal-savagery",
+          "name": "Primal Savagery",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "5 ft.",
+            "attack": {
+              "kind": "melee",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "1d10",
+                    "5": "2d10",
+                    "11": "3d10",
+                    "17": "4d10"
+                  },
+                  "type": "acid"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9824,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:38:14+00:00"
+  },
+  "primordial-ward-xge": {
+    "label": "Primordial Ward (XGE)",
+    "hash": "d1e9b53774198bb7",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "primordial-ward",
+          "name": "Primordial Ward",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "acid",
+                  "cold",
+                  "fire",
+                  "lightning",
+                  "thunder"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10158,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:38:17+00:00"
+  },
+  "psychic-scream-xge": {
+    "label": "Psychic Scream (XGE)",
+    "hash": "5477fbadda07a112",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "psychic-scream",
+          "name": "Psychic Scream",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "int",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "14d6",
+                  "type": "psychic"
+                }
+              ],
+              "conditions": [
+                "stunned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9863,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:38:24+00:00"
+  },
+  "pyrotechnics-xge": {
+    "label": "Pyrotechnics (XGE)",
+    "hash": "51e82fa3fb44dc18",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "fireworks",
+          "name": "Fireworks",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "10-foot radius",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "blinded"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10032,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:38:27+00:00"
+  },
+  "scatter-xge": {
+    "label": "Scatter (XGE)",
+    "hash": "f90166d20bd6b814",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "scatter",
+          "name": "Scatter",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9746,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:38:32+00:00"
+  },
+  "shadow-blade-xge": {
+    "label": "Shadow Blade (XGE)",
+    "hash": "3d5fdbb45323da91",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "shadow-blade",
+          "name": "Shadow Blade",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "psychic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10626,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:38:36+00:00"
+  },
+  "shadow-of-moil-xge": {
+    "label": "Shadow of Moil (XGE)",
+    "hash": "638d8cba3e4085fe",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "shadow-of-moil",
+          "name": "Shadow of Moil",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "10 ft.",
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "2d8",
+                  "type": "necrotic"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "radiant"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10208,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:38:44+00:00"
+  },
+  "shape-water-xge": {
+    "label": "Shape Water (XGE)",
+    "hash": "0c3db53a3be8e100",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9739,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:38:50+00:00"
+  },
+  "sickening-radiance-xge": {
+    "label": "Sickening Radiance (XGE)",
+    "hash": "6670fd3be1815392",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "sickening-radiance",
+          "name": "Sickening Radiance",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "30-foot-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "4d10",
+                  "type": "radiant"
+                }
+              ],
+              "conditions": [
+                "exhaustion"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9900,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:38:53+00:00"
+  },
+  "skill-empowerment-xge": {
+    "label": "Skill Empowerment (XGE)",
+    "hash": "2b91acf114cc0fb5",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9830,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:38:56+00:00"
+  },
+  "skywrite-xge": {
+    "label": "Skywrite (XGE)",
+    "hash": "ef2a7ae2ff6fea17",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9601,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:39:00+00:00"
+  },
+  "snare-xge": {
+    "label": "Snare (XGE)",
+    "hash": "8a08c2b70544e8c8",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "snare",
+          "name": "Snare",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "5-foot-radius circle",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "restrained"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10042,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:39:02+00:00"
+  },
+  "snillocs-snowball-swarm-xge": {
+    "label": "Snilloc's Snowball Swarm (XGE)",
+    "hash": "0b0ad26335bc568e",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "snilloc-s-snowball-swarm",
+          "name": "Snilloc's Snowball Swarm",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "5-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "cold",
+                  "per_slot": "1d6"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9814,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:39:07+00:00"
+  },
+  "soul-cage-xge": {
+    "label": "Soul Cage (XGE)",
+    "hash": "b6cc1ccad2ec0dfc",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "steal-life",
+          "name": "Steal Life",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "heal": "2d8"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10319,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:39:10+00:00"
+  },
+  "steel-wind-strike-xge": {
+    "label": "Steel Wind Strike (XGE)",
+    "hash": "b1509403ddec3b01",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "steel-wind-strike",
+          "name": "Steel Wind Strike",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "6d10",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9823,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:39:15+00:00"
+  },
+  "storm-sphere-xge": {
+    "label": "Storm Sphere (XGE)",
+    "hash": "f329a54fc121df4f",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "storm-sphere",
+          "name": "Storm Sphere",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius sphere",
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "4d6",
+                  "type": "lightning",
+                  "per_slot": "1d6"
+                }
+              ]
+            },
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "bludgeoning",
+                  "per_slot": "1d6"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 20834,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:39:18+00:00"
+  },
+  "summon-greater-demon-xge": {
+    "label": "Summon Greater Demon (XGE)",
+    "hash": "01cbd8e95ed5588d",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10305,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:39:32+00:00"
+  },
+  "summon-lesser-demons-xge": {
+    "label": "Summon Lesser Demons (XGE)",
+    "hash": "fdcae69780594526",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9916,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:39:38+00:00"
+  },
+  "synaptic-static-xge": {
+    "label": "Synaptic Static (XGE)",
+    "hash": "89ac2c01e1e73d34",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "synaptic-static",
+          "name": "Synaptic Static",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "int",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "8d6",
+                  "type": "psychic"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9913,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:39:40+00:00"
+  },
+  "temple-of-the-gods-xge": {
+    "label": "Temple of the Gods (XGE)",
+    "hash": "53f9749fb3d1c478",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "temple-of-the-gods",
+          "name": "Temple of the Gods",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "cha",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none"
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10640,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:39:44+00:00"
+  },
+  "tensers-transformation-xge": {
+    "label": "Tenser's Transformation (XGE)",
+    "hash": "a39fffd4c0f7a76f",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "tenser-s-transformation",
+          "name": "Tenser's Transformation",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "temp_hp": 50,
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "2d12",
+                  "type": "force"
+                }
+              ]
+            },
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "exhaustion"
+              ]
+            }
+          },
+          "toggle": {
+            "grants": {
+              "saves": [
+                "str",
+                "con"
+              ],
+              "weapons": [
+                "simple_weapons",
+                "martial_weapons"
+              ],
+              "armor": [
+                "light",
+                "medium",
+                "heavy",
+                "shields"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10716,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:39:51+00:00"
+  },
+  "thunder-step-xge": {
+    "label": "Thunder Step (XGE)",
+    "hash": "e05086e0f951757e",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "thunder-step",
+          "name": "Thunder Step",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "10-foot radius",
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d10",
+                  "type": "thunder",
+                  "per_slot": "1d10"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10017,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:40:00+00:00"
+  },
+  "thunderclap-xge": {
+    "label": "Thunderclap (XGE)",
+    "hash": "f3a529af5ebd3c9e",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "thunderclap",
+          "name": "Thunderclap",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "1d6",
+                    "5": "2d6",
+                    "11": "3d6",
+                    "17": "4d6"
+                  },
+                  "type": "thunder"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9914,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:40:04+00:00"
+  },
+  "tidal-wave-xge": {
+    "label": "Tidal Wave (XGE)",
+    "hash": "f532c85e2a1f9c15",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "tidal-wave",
+          "name": "Tidal Wave",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "up to 30 feet long, up to 10 feet wide, and up to 10 feet tall",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d8",
+                  "type": "bludgeoning"
+                }
+              ],
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9901,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:40:08+00:00"
+  },
+  "tiny-servant-xge": {
+    "label": "Tiny Servant (XGE)",
+    "hash": "49b26d609761df9a",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9875,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:40:12+00:00"
+  },
+  "toll-the-dead-xge": {
+    "label": "Toll the Dead (XGE)",
+    "hash": "e41f10269822b316",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "toll-the-dead",
+          "name": "Toll the Dead",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "wis",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "1d8",
+                    "5": "2d8",
+                    "11": "3d8",
+                    "17": "4d8"
+                  },
+                  "type": "necrotic"
+                },
+                {
+                  "dice": {
+                    "1": "1d12",
+                    "5": "2d12",
+                    "11": "3d12",
+                    "17": "4d12"
+                  },
+                  "type": "necrotic",
+                  "condition": "instead if the target is missing any of its hit points"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9984,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:40:15+00:00"
+  },
+  "transmute-rock-xge": {
+    "label": "Transmute Rock (XGE)",
+    "hash": "705dce69a48cbb76",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "transmute-rock-to-mud",
+          "name": "Transmute Rock to Mud",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "40-foot cube",
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "restrained"
+              ]
+            }
+          }
+        },
+        {
+          "id": "transmute-mud-to-rock",
+          "name": "Transmute Mud to Rock",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "40-foot cube",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "restrained"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 21973,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:40:19+00:00"
+  },
+  "vitriolic-sphere-xge": {
+    "label": "Vitriolic Sphere (XGE)",
+    "hash": "d647cbece1cb70aa",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "vitriolic-sphere",
+          "name": "Vitriolic Sphere",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "10d4",
+                  "type": "acid",
+                  "per_slot": "2d4"
+                },
+                {
+                  "dice": "5d4",
+                  "type": "acid",
+                  "condition": "on a failed save, at the end of its next turn"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10156,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:40:40+00:00"
+  },
+  "wall-of-light-xge": {
+    "label": "Wall of Light (XGE)",
+    "hash": "7946b6976b2d0c75",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "wall-of-light",
+          "name": "Wall of Light",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "60 ft.",
+            "area": "up to 60 ft. long, 10 ft. high, and 5 ft. thick",
+            "damage": [
+              {
+                "dice": "4d8",
+                "type": "radiant",
+                "per_slot": "1d8"
+              }
+            ],
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "4d8",
+                  "type": "radiant",
+                  "per_slot": "1d8"
+                }
+              ]
+            },
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d8",
+                  "type": "radiant",
+                  "per_slot": "1d8"
+                }
+              ],
+              "conditions": [
+                "blinded"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10525,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:40:45+00:00"
+  },
+  "wall-of-sand-xge": {
+    "label": "Wall of Sand (XGE)",
+    "hash": "d0f2dd58940f7de1",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9663,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:40:52+00:00"
+  },
+  "wall-of-water-xge": {
+    "label": "Wall of Water (XGE)",
+    "hash": "bf9a2bd713feabe3",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9974,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:40:55+00:00"
+  },
+  "warding-wind-xge": {
+    "label": "Warding Wind (XGE)",
+    "hash": "49651999989b28ba",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9745,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:40:59+00:00"
+  },
+  "watery-sphere-xge": {
+    "label": "Watery Sphere (XGE)",
+    "hash": "8818c4553c0e55f3",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "watery-sphere",
+          "name": "Watery Sphere",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "5-foot-radius sphere",
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "restrained"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10233,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:41:02+00:00"
+  },
+  "whirlwind-xge": {
+    "label": "Whirlwind (XGE)",
+    "hash": "c6f0421028aced2d",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "whirlwind",
+          "name": "Whirlwind",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "10-foot-radius, 30-foot-high cylinder",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "10d6",
+                  "type": "bludgeoning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10383,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:41:08+00:00"
+  },
+  "word-of-radiance-xge": {
+    "label": "Word of Radiance (XGE)",
+    "hash": "05c853dac66ef5b6",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "word-of-radiance",
+          "name": "Word of Radiance",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": {
+                    "1": "1d6",
+                    "5": "2d6",
+                    "11": "3d6",
+                    "17": "4d6"
+                  },
+                  "type": "radiant"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9852,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:41:14+00:00"
+  },
+  "wrath-of-nature-xge": {
+    "label": "Wrath of Nature (XGE)",
+    "hash": "6b3aacf98bc38536",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "trees",
+          "name": "Trees",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "60-foot cube",
+            "save": {
+              "ability": "dex",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "damage": [
+                {
+                  "dice": "4d6",
+                  "type": "slashing"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "roots-and-vines",
+          "name": "Roots and Vines",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "60-foot cube",
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "restrained"
+              ]
+            }
+          }
+        },
+        {
+          "id": "rocks",
+          "name": "Rocks",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "area": "60-foot cube",
+            "attack": {
+              "kind": "ranged",
+              "bonus": "pb + spell_mod",
+              "damage": [
+                {
+                  "dice": "3d8",
+                  "type": "bludgeoning"
+                }
+              ]
+            },
+            "save": {
+              "ability": "str",
+              "dc": "8 + pb + spell_mod",
+              "on_success": "none",
+              "conditions": [
+                "prone"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10938,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:41:17+00:00"
+  },
+  "zephyr-strike-xge": {
+    "label": "Zephyr Strike (XGE)",
+    "hash": "52aabe3650cede3d",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [
+        {
+          "id": "zephyr-strike",
+          "name": "Zephyr Strike",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "force"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10129,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-01T12:41:27+00:00"
+  }
+}

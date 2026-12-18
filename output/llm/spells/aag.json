@@ -1,0 +1,32 @@
+{
+  "air-bubble-aag": {
+    "label": "Air Bubble (AAG)",
+    "hash": "860b727b0da76c4b",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9661,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:57:52+00:00"
+  },
+  "create-spelljamming-helm-aag": {
+    "label": "Create Spelljamming Helm (AAG)",
+    "hash": "36b6d1bff422bf87",
+    "prompt": "6bf0393e74f937af",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9559,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-11-29T14:57:55+00:00"
+  }
+}

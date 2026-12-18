@@ -1,0 +1,3233 @@
+{
+  "amulet-of-the-drunkard-egw": {
+    "label": "Amulet of the Drunkard (EGW)",
+    "hash": "3452c520ea79ec8a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "amulet-of-the-drunkard",
+          "name": "Amulet of the Drunkard",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "heal": "4d4 + 4"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8348,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:54:35+00:00"
+  },
+  "arcane-cannon-egw": {
+    "label": "Arcane Cannon (EGW)",
+    "hash": "1eb0361a7d5c8644",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "acid-jet",
+          "name": "Acid Jet",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "300-foot-long, 5-foot-wide line",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d10",
+                  "type": "acid"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "fire-jet",
+          "name": "Fire Jet",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "300-foot-long, 5-foot-wide line",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d10",
+                  "type": "fire"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "frost-shot",
+          "name": "Frost Shot",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "1,200 ft.",
+            "area": "30-foot-radius sphere",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d10",
+                  "type": "cold"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "lightning-shot",
+          "name": "Lightning Shot",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "1,200 ft.",
+            "area": "20-foot-radius sphere",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "6d10",
+                  "type": "lightning"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "poison-spray",
+          "name": "Poison Spray",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "60-foot cone",
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d10",
+                  "type": "poison"
+                }
+              ],
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 10459,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:54:39+00:00"
+  },
+  "battering-shield-egw": {
+    "label": "Battering Shield (EGW)",
+    "hash": "b70a55b4fd2ee423",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "battering-shield",
+          "name": "Battering Shield",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8371,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:54:51+00:00"
+  },
+  "black-sap-egw": {
+    "label": "Black Sap (EGW)",
+    "hash": "76406eab8304a728",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "black-sap",
+          "name": "Black Sap",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8814,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:54:55+00:00"
+  },
+  "blade-of-broken-mirrors-awakened-egw": {
+    "label": "Blade of Broken Mirrors (Awakened) (EGW)",
+    "hash": "046dec6fcf7a1168",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "abyssal"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 9775,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:55:01+00:00"
+  },
+  "blade-of-broken-mirrors-dormant-egw": {
+    "label": "Blade of Broken Mirrors (Dormant) (EGW)",
+    "hash": "066bbf02d4bc406b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "abyssal"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 9416,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:55:11+00:00"
+  },
+  "blade-of-broken-mirrors-exalted-egw": {
+    "label": "Blade of Broken Mirrors (Exalted) (EGW)",
+    "hash": "2d5fe3b2a650b65b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "actions"
+        },
+        {
+          "id": "exalted",
+          "name": "Exalted",
+          "level": 1,
+          "category": "actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "abyssal"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 9762,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:55:18+00:00"
+  },
+  "blasting-powder-egw": {
+    "label": "Blasting Powder (EGW)",
+    "hash": "85b1b85a5743daf2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "blasting-powder",
+          "name": "Blasting Powder",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "5-foot radius",
+            "save": {
+              "ability": "dex",
+              "dc": 13,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "bludgeoning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8333,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:55:27+00:00"
+  },
+  "blight-ichor-egw": {
+    "label": "Blight Ichor (EGW)",
+    "hash": "243b7a48201ccfb7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "blight-ichor",
+          "name": "Blight Ichor",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8806,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:55:29+00:00"
+  },
+  "bloodaxe-egw": {
+    "label": "Bloodaxe (EGW)",
+    "hash": "742d177d526561e9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "bloodaxe",
+          "name": "Bloodaxe",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "temp_hp": 10,
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "necrotic",
+                  "condition": "to creatures that aren't constructs or undead"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8354,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:55:36+00:00"
+  },
+  "breathing-bubble-egw": {
+    "label": "Breathing Bubble (EGW)",
+    "hash": "1961dc9d98d8c697",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8175,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:55:39+00:00"
+  },
+  "brooch-of-living-essence-egw": {
+    "label": "Brooch of Living Essence (EGW)",
+    "hash": "6646504f73f52746",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "brooch-of-living-essence",
+          "name": "Brooch of Living Essence",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8019,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:55:42+00:00"
+  },
+  "butchers-bib-egw": {
+    "label": "Butcher's Bib (EGW)",
+    "hash": "173bd94e0e30f2d0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "butcher-s-bib",
+          "name": "Butcher's Bib",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8227,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:55:44+00:00"
+  },
+  "coin-of-delving-egw": {
+    "label": "Coin of Delving (EGW)",
+    "hash": "1e816d984a5622b2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "coin-of-delving",
+          "name": "Coin of Delving",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8093,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:55:47+00:00"
+  },
+  "danoths-visor-awakened-egw": {
+    "label": "Danoth's Visor (Awakened) (EGW)",
+    "hash": "7523ef06606e4895",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "60-foot radius"
+          },
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 19062,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:55:49+00:00"
+  },
+  "danoths-visor-dormant-egw": {
+    "label": "Danoth's Visor (Dormant) (EGW)",
+    "hash": "1adc2f230bbe6c47",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 8198,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:56:07+00:00"
+  },
+  "danoths-visor-exalted-egw": {
+    "label": "Danoth's Visor (Exalted) (EGW)",
+    "hash": "15ef2bb3f22d75bd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "60-foot radius"
+          },
+          "toggle": true
+        },
+        {
+          "id": "exalted",
+          "name": "Exalted",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 19356,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:56:09+00:00"
+  },
+  "dispelling-stone-egw": {
+    "label": "Dispelling Stone (EGW)",
+    "hash": "77660d7306ff171f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dispelling-stone",
+          "name": "Dispelling Stone",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft.",
+            "area": "10-foot-radius sphere"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8155,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:56:28+00:00"
+  },
+  "duskcrusher-egw": {
+    "label": "Duskcrusher (EGW)",
+    "hash": "06413795069e64fe",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "duskcrusher",
+          "name": "Duskcrusher",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "radiant",
+                  "condition": "against an Undead creature"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "modifiers": [
+              {
+                "target": "attack",
+                "add": 2
+              },
+              {
+                "target": "damage",
+                "add": 2
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8945,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:56:31+00:00"
+  },
+  "dust-of-deliciousness-egw": {
+    "label": "Dust of Deliciousness (EGW)",
+    "hash": "018e62605f883bd6",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dust-of-deliciousness",
+          "name": "Dust of Deliciousness",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8267,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:56:37+00:00"
+  },
+  "explosive-seed-egw": {
+    "label": "Explosive Seed (EGW)",
+    "hash": "8b4f78f1060fc646",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "explosive-seed",
+          "name": "Explosive Seed",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "range": "30 ft.",
+            "area": "5-foot radius",
+            "save": {
+              "ability": "dex",
+              "dc": 10,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "bludgeoning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8239,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:56:41+00:00"
+  },
+  "goggles-of-object-reading-egw": {
+    "label": "Goggles of Object Reading (EGW)",
+    "hash": "d3cc11f5f673af2c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "goggles-of-object-reading",
+          "name": "Goggles of Object Reading",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8215,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:56:43+00:00"
+  },
+  "grimoire-infinitus-awakened-egw": {
+    "label": "Grimoire Infinitus (Awakened) (EGW)",
+    "hash": "120fb672a332a4a7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8692,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:56:46+00:00"
+  },
+  "grimoire-infinitus-dormant-egw": {
+    "label": "Grimoire Infinitus (Dormant) (EGW)",
+    "hash": "8bcd9eded8223739",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "grimoire-infinitus-dormant",
+          "name": "Grimoire Infinitus (Dormant)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8457,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:56:50+00:00"
+  },
+  "grimoire-infinitus-exalted-egw": {
+    "label": "Grimoire Infinitus (Exalted) (EGW)",
+    "hash": "bd49542bb44ea74a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "exalted",
+          "name": "Exalted",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9089,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:56:54+00:00"
+  },
+  "grovelthrash-awakened-egw": {
+    "label": "Grovelthrash (Awakened) (EGW)",
+    "hash": "6c29224c8011913d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "bludgeoning"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "abyssal",
+          "common",
+          "infernal"
+        ],
+        "senses": {
+          "darkvision": 120
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9637,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:57:00+00:00"
+  },
+  "grovelthrash-dormant-egw": {
+    "label": "Grovelthrash (Dormant) (EGW)",
+    "hash": "0a9b7087d761dba0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "bludgeoning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "abyssal",
+          "infernal"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 9149,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:57:09+00:00"
+  },
+  "grovelthrash-exalted-egw": {
+    "label": "Grovelthrash (Exalted) (EGW)",
+    "hash": "bf115703c42a91fb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "bludgeoning"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft."
+          }
+        },
+        {
+          "id": "exalted",
+          "name": "Exalted",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "2d6",
+                  "type": "bludgeoning",
+                  "condition": "when you have fewer hit points than half your hit point maximum"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "abyssal",
+          "infernal"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 10701,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:57:15+00:00"
+  },
+  "hide-of-the-feral-guardian-awakened-egw": {
+    "label": "Hide of the Feral Guardian (Awakened) (EGW)",
+    "hash": "305ffee4e158028c",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9725,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:57:30+00:00"
+  },
+  "hide-of-the-feral-guardian-dormant-egw": {
+    "label": "Hide of the Feral Guardian (Dormant) (EGW)",
+    "hash": "e6ec2cbca16a2975",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9013,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:57:40+00:00"
+  },
+  "hide-of-the-feral-guardian-exalted-egw": {
+    "label": "Hide of the Feral Guardian (Exalted) (EGW)",
+    "hash": "d14da1419d22f95e",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "exalted",
+          "name": "Exalted",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9514,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:57:48+00:00"
+  },
+  "hunters-coat-egw": {
+    "label": "Hunter's Coat (EGW)",
+    "hash": "25870bcaab0d8c81",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "hunter-s-coat",
+          "name": "Hunter's Coat",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "1d10",
+                  "type": "necrotic",
+                  "condition": "target doesn't have all its hit points"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8266,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:57:58+00:00"
+  },
+  "infiltrators-key-awakened-egw": {
+    "label": "Infiltrator's Key (Awakened) (EGW)",
+    "hash": "652d34f8961102e4",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9155,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:58:01+00:00"
+  },
+  "infiltrators-key-dormant-egw": {
+    "label": "Infiltrator's Key (Dormant) (EGW)",
+    "hash": "d3ececcfd075c89d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8170,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:58:08+00:00"
+  },
+  "infiltrators-key-exalted-egw": {
+    "label": "Infiltrator's Key (Exalted) (EGW)",
+    "hash": "1774fc9eadc7bee7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "bonus_actions",
+          "toggle": true
+        },
+        {
+          "id": "exalted",
+          "name": "Exalted",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "opening up to 10 feet long and 10 feet wide"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9806,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:58:10+00:00"
+  },
+  "lash-of-shadows-awakened-egw": {
+    "label": "Lash of Shadows (Awakened) (EGW)",
+    "hash": "cdbcbc97f55e08c1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dead-eyes",
+          "name": "Dead Eyes",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 13,
+              "on_success": "none",
+              "conditions": [
+                "poisoned",
+                "blinded"
+              ]
+            }
+          }
+        },
+        {
+          "id": "serpent-venom",
+          "name": "Serpent Venom",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 13,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "poison"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "poisoned",
+                "paralyzed"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "abyssal",
+          "draconic"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 21101,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:58:21+00:00"
+  },
+  "lash-of-shadows-dormant-egw": {
+    "label": "Lash of Shadows (Dormant) (EGW)",
+    "hash": "04014b094a11abde",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dead-eyes",
+          "name": "Dead Eyes",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 13,
+              "on_success": "none",
+              "conditions": [
+                "poisoned",
+                "blinded"
+              ]
+            }
+          }
+        },
+        {
+          "id": "serpent-venom",
+          "name": "Serpent Venom",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 13,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "poison"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "abyssal",
+          "draconic"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 10244,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:58:47+00:00"
+  },
+  "lash-of-shadows-exalted-egw": {
+    "label": "Lash of Shadows (Exalted) (EGW)",
+    "hash": "f08f60965514bcfe",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dead-eyes",
+          "name": "Dead Eyes",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 17,
+              "on_success": "none",
+              "conditions": [
+                "poisoned",
+                "blinded"
+              ]
+            }
+          }
+        },
+        {
+          "id": "serpent-venom",
+          "name": "Serpent Venom",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 17,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "poison"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 17,
+              "on_success": "none",
+              "conditions": [
+                "poisoned",
+                "paralyzed"
+              ]
+            }
+          }
+        },
+        {
+          "id": "exalted",
+          "name": "Exalted",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "abyssal",
+          "draconic"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 21670,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:58:59+00:00"
+  },
+  "luxon-beacon-egw": {
+    "label": "Luxon Beacon (EGW)",
+    "hash": "681934f63165d1d5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "fragment-of-possibility",
+          "name": "Fragment of Possibility",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "soul-snare",
+          "name": "Soul Snare",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9486,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:59:28+00:00"
+  },
+  "mace-of-the-black-crown-awakened-egw": {
+    "label": "Mace of the Black Crown (Awakened) (EGW)",
+    "hash": "4103452656519f65",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "toggle": true
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "infernal"
+        ],
+        "defenses": {
+          "resist": [
+            "poison"
+          ]
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 21203,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T09:59:38+00:00"
+  },
+  "mace-of-the-black-crown-dormant-egw": {
+    "label": "Mace of the Black Crown (Dormant) (EGW)",
+    "hash": "65da85788779b9b7",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "type": "fire"
+                }
+              ]
+            }
+          },
+          "toggle": true
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "infernal"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 20074,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:00:05+00:00"
+  },
+  "mace-of-the-black-crown-exalted-egw": {
+    "label": "Mace of the Black Crown (Exalted) (EGW)",
+    "hash": "06d78512f524f1a5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "toggle": true
+        },
+        {
+          "id": "exalted",
+          "name": "Exalted",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "infernal"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 21468,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:00:29+00:00"
+  },
+  "moorbounder-egw": {
+    "label": "Moorbounder (EGW)",
+    "hash": "ce8601a789b371cd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8041,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:00:59+00:00"
+  },
+  "muroosa-balm-egw": {
+    "label": "Muroosa Balm (EGW)",
+    "hash": "5c2d47c5feb4b153",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "muroosa-balm",
+          "name": "Muroosa Balm",
+          "level": 1,
+          "category": "actions",
+          "toggle": {
+            "grants": {
+              "defenses": {
+                "resist": [
+                  "fire"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8270,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:01:00+00:00"
+  },
+  "needle-of-mending-egw": {
+    "label": "Needle of Mending (EGW)",
+    "hash": "a24499625e6af2ea",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "needle-of-mending",
+          "name": "Needle of Mending",
+          "level": 1,
+          "category": "bonus_actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8240,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:01:03+00:00"
+  },
+  "nightfall-pearl-egw": {
+    "label": "Nightfall Pearl (EGW)",
+    "hash": "6ab478689a69d60d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "nightfall-pearl",
+          "name": "Nightfall Pearl",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "area": "10-mile radius"
+          },
+          "toggle": true
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8558,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:01:07+00:00"
+  },
+  "olisuba-leaf-egw": {
+    "label": "Olisuba Leaf (EGW)",
+    "hash": "046de43d200265d8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "olisuba-leaf",
+          "name": "Olisuba Leaf",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8054,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:01:11+00:00"
+  },
+  "orb-of-the-veil-egw": {
+    "label": "Orb of the Veil (EGW)",
+    "hash": "97490af78e22f17b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "orb-of-the-veil",
+          "name": "Orb of the Veil",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "curse",
+          "name": "Curse",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 8978,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:01:13+00:00"
+  },
+  "potion-of-maximum-power-egw": {
+    "label": "Potion of Maximum Power (EGW)",
+    "hash": "3cf286a94947786b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-maximum-power",
+          "name": "Potion of Maximum Power",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8075,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:01:21+00:00"
+  },
+  "potion-of-possibility-egw": {
+    "label": "Potion of Possibility (EGW)",
+    "hash": "bfd4d01f31adf6e9",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "potion-of-possibility",
+          "name": "Potion of Possibility",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8532,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:01:23+00:00"
+  },
+  "pride-silk-egw": {
+    "label": "Pride Silk (EGW)",
+    "hash": "5b8ee4f23ab44285",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8065,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:01:28+00:00"
+  },
+  "pride-silk-outfit-egw": {
+    "label": "Pride Silk Outfit (EGW)",
+    "hash": "f15d426e65a80c62",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "pride-silk-outfit",
+          "name": "Pride Silk Outfit",
+          "level": 1,
+          "category": "traits",
+          "modifiers": [
+            {
+              "target": "ac",
+              "base": "11 + dex_mod",
+              "requires": [
+                "no_armor"
+              ]
+            }
+          ]
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8137,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:01:29+00:00"
+  },
+  "reincarnation-dust-egw": {
+    "label": "Reincarnation Dust (EGW)",
+    "hash": "d0f0e6daffdd45ea",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "reincarnation-dust",
+          "name": "Reincarnation Dust",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8177,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:01:32+00:00"
+  },
+  "ring-of-obscuring-egw": {
+    "label": "Ring of Obscuring (EGW)",
+    "hash": "ced5c6d7f7e4d291",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ring-of-obscuring",
+          "name": "Ring of Obscuring",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8517,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:01:35+00:00"
+  },
+  "ring-of-temporal-salvation-egw": {
+    "label": "Ring of Temporal Salvation (EGW)",
+    "hash": "f7cbefbc85624913",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "ring-of-temporal-salvation",
+          "name": "Ring of Temporal Salvation",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8258,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:01:40+00:00"
+  },
+  "rod-of-retribution-egw": {
+    "label": "Rod of Retribution (EGW)",
+    "hash": "172658b449086a3b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "rod-of-retribution",
+          "name": "Rod of Retribution",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "range": "60 ft.",
+            "save": {
+              "ability": "dex",
+              "dc": 13,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "2d10",
+                  "type": "lightning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8247,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:01:43+00:00"
+  },
+  "ruins-wake-awakened-egw": {
+    "label": "Ruin's Wake (Awakened) (EGW)",
+    "hash": "dc95a4f4de8ec2cd",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "short"
+          }
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "120 ft.",
+            "area": "5-foot-wide line",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "8d6",
+                  "type": "lightning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "abyssal",
+          "orc"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 20743,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:01:46+00:00"
+  },
+  "ruins-wake-dormant-egw": {
+    "label": "Ruin's Wake (Dormant) (EGW)",
+    "hash": "470c9d1d9d646783",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "short"
+          },
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "piercing"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "abyssal",
+          "orc"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 9885,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:02:13+00:00"
+  },
+  "ruins-wake-exalted-egw": {
+    "label": "Ruin's Wake (Exalted) (EGW)",
+    "hash": "d65eeaa666a63e48",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "short"
+          },
+          "action": {
+            "range": "5 ft.",
+            "attack": {
+              "kind": "melee",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "piercing"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "120 ft.",
+            "area": "5-foot-wide line",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "8d6",
+                  "type": "lightning"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exalted",
+          "name": "Exalted",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft."
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "abyssal",
+          "orc"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 21596,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:02:28+00:00"
+  },
+  "silken-spite-awakened-egw": {
+    "label": "Silken Spite (Awakened) (EGW)",
+    "hash": "c0de82a43dee1c45",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "save": {
+              "ability": "con",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "abyssal",
+          "elvish",
+          "undercommon"
+        ],
+        "senses": {
+          "darkvision": 60
+        },
+        "speed": {
+          "climb": "walk"
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 10377,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:02:57+00:00"
+  },
+  "silken-spite-dormant-egw": {
+    "label": "Silken Spite (Dormant) (EGW)",
+    "hash": "9805b6fe016db4e1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "sentience",
+          "name": "Sentience",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 13,
+              "on_success": "none",
+              "conditions": [
+                "poisoned",
+                "unconscious"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "abyssal",
+          "elvish",
+          "undercommon"
+        ],
+        "senses": {
+          "darkvision": 60
+        },
+        "speed": {
+          "climb": "walk"
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 10082,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:03:11+00:00"
+  },
+  "silken-spite-exalted-egw": {
+    "label": "Silken Spite (Exalted) (EGW)",
+    "hash": "f628e9e75d1a1aa1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "attack": {
+              "kind": "melee"
+            },
+            "save": {
+              "ability": "con",
+              "dc": 17,
+              "on_success": "none",
+              "conditions": [
+                "poisoned",
+                "unconscious"
+              ]
+            }
+          }
+        },
+        {
+          "id": "exalted",
+          "name": "Exalted",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "abyssal",
+          "elvish",
+          "undercommon"
+        ],
+        "senses": {
+          "darkvision": 60
+        },
+        "speed": {
+          "climb": "walk"
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 10585,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:03:24+00:00"
+  },
+  "skyship-egw": {
+    "label": "Skyship (EGW)",
+    "hash": "9069738f8f892d1d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 0,
+    "tries": 0,
+    "reviewed": false,
+    "at": "2026-12-06T10:03:38+00:00"
+  },
+  "soothsalts-egw": {
+    "label": "Soothsalts (EGW)",
+    "hash": "c2ea6f023fbd633d",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "soothsalts",
+          "name": "Soothsalts",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8649,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:03:38+00:00"
+  },
+  "spell-bottle-egw": {
+    "label": "Spell Bottle (EGW)",
+    "hash": "195a402fea5f2438",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "spell-bottle",
+          "name": "Spell Bottle",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "range": "60 ft."
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8587,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:03:43+00:00"
+  },
+  "staff-of-dunamancy-egw": {
+    "label": "Staff of Dunamancy (EGW)",
+    "hash": "e4b50d9e6c6cb354",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "new-possibility",
+          "name": "New Possibility",
+          "level": 1,
+          "category": "reactions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8576,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:03:47+00:00"
+  },
+  "staff-of-the-ivory-claw-egw": {
+    "label": "Staff of the Ivory Claw (EGW)",
+    "hash": "526d8c8c64a82d19",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "staff-of-the-ivory-claw",
+          "name": "Staff of the Ivory Claw",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "spell",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "radiant",
+                  "condition": "on a critical hit"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8188,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:03:52+00:00"
+  },
+  "stormgirdle-awakened-egw": {
+    "label": "Stormgirdle (Awakened) (EGW)",
+    "hash": "7da1595d41ecfce2",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "speed": {
+                "fly": 30
+              },
+              "defenses": {
+                "immune": [
+                  "lightning",
+                  "thunder"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "4d6",
+                  "type": "lightning"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9951,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:03:54+00:00"
+  },
+  "stormgirdle-dormant-egw": {
+    "label": "Stormgirdle (Dormant) (EGW)",
+    "hash": "fd3f90ffc7df027b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 feet",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "3d6",
+                  "type": "lightning"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "defenses": {
+                "immune": [
+                  "lightning",
+                  "thunder"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 9527,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:04:06+00:00"
+  },
+  "stormgirdle-exalted-egw": {
+    "label": "Stormgirdle (Exalted) (EGW)",
+    "hash": "9c214a8051e68e13",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "dex",
+              "dc": 15,
+              "on_success": "half",
+              "damage": [
+                {
+                  "dice": "5d6",
+                  "type": "lightning"
+                }
+              ]
+            }
+          },
+          "toggle": {
+            "uses_charge": true,
+            "grants": {
+              "speed": {
+                "fly": 30
+              },
+              "defenses": {
+                "immune": [
+                  "lightning",
+                  "thunder"
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 20353,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:04:15+00:00"
+  },
+  "the-bloody-end-awakened-egw": {
+    "label": "The Bloody End (Awakened) (EGW)",
+    "hash": "07b65084bf087784",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "15 ft.",
+            "save": {
+              "ability": "wis",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "frightened"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "infernal"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 20216,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:04:42+00:00"
+  },
+  "the-bloody-end-dormant-egw": {
+    "label": "The Bloody End (Dormant) (EGW)",
+    "hash": "92106f85cc771b74",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "infernal"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 9063,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:05:05+00:00"
+  },
+  "the-bloody-end-exalted-egw": {
+    "label": "The Bloody End (Exalted) (EGW)",
+    "hash": "518575b16249ede0",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "traits",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "area": "15-foot radius",
+            "save": {
+              "ability": "wis",
+              "dc": 17,
+              "on_success": "none",
+              "conditions": [
+                "frightened"
+              ]
+            }
+          }
+        },
+        {
+          "id": "exalted",
+          "name": "Exalted",
+          "level": 1,
+          "category": "reactions",
+          "action": {
+            "damage": [
+              {
+                "dice": "2d6",
+                "type": "psychic"
+              }
+            ]
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "infernal"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 20555,
+    "tries": 2,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:05:11+00:00"
+  },
+  "theki-root-egw": {
+    "label": "Theki Root (EGW)",
+    "hash": "89731a2ac293b4e8",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "theki-root",
+          "name": "Theki Root",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8260,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:05:35+00:00"
+  },
+  "verminshroud-awakened-egw": {
+    "label": "Verminshroud (Awakened) (EGW)",
+    "hash": "2e0951feacd52d0a",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 60
+        },
+        "defenses": {
+          "resist": [
+            "poison"
+          ]
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9407,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:05:38+00:00"
+  },
+  "verminshroud-dormant-egw": {
+    "label": "Verminshroud (Dormant) (EGW)",
+    "hash": "b5b24b92e99703ba",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 8956,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:05:48+00:00"
+  },
+  "verminshroud-exalted-egw": {
+    "label": "Verminshroud (Exalted) (EGW)",
+    "hash": "1dd39c2d6451e127",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "exalted",
+          "name": "Exalted",
+          "level": 1,
+          "category": "bonus_actions",
+          "action": {
+            "attack": {
+              "kind": "melee",
+              "bonus": "pb + str_mod",
+              "damage": [
+                {
+                  "dice": "1d6",
+                  "bonus": "str_mod",
+                  "type": "piercing"
+                }
+              ]
+            },
+            "save": {
+              "ability": "con",
+              "dc": 17,
+              "on_success": "none",
+              "conditions": [
+                "poisoned"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 60
+        },
+        "speed": {
+          "climb": "walk"
+        },
+        "defenses": {
+          "resist": [
+            "poison"
+          ]
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 10021,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:05:54+00:00"
+  },
+  "vox-seeker-egw": {
+    "label": "Vox Seeker (EGW)",
+    "hash": "47896f02a585f22b",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "vox-seeker",
+          "name": "Vox Seeker",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8331,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:06:06+00:00"
+  },
+  "will-of-the-talon-awakened-egw": {
+    "label": "Will of the Talon (Awakened) (EGW)",
+    "hash": "54c9e59e34cce01f",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "wis",
+              "dc": 15,
+              "on_success": "none",
+              "conditions": [
+                "frightened"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "draconic",
+          "infernal"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 10094,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:06:09+00:00"
+  },
+  "will-of-the-talon-dormant-egw": {
+    "label": "Will of the Talon (Dormant) (EGW)",
+    "hash": "490cf628fe7c4d66",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "wis",
+              "dc": 13,
+              "on_success": "none",
+              "conditions": [
+                "frightened"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "draconic",
+          "infernal"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 9788,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:06:20+00:00"
+  },
+  "will-of-the-talon-exalted-egw": {
+    "label": "Will of the Talon (Exalted) (EGW)",
+    "hash": "ff7b63b2517c7b05",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "bonus_actions",
+          "uses": {
+            "max": 1,
+            "reset": "dawn"
+          },
+          "action": {
+            "range": "30 ft.",
+            "save": {
+              "ability": "wis",
+              "dc": 17,
+              "on_success": "none",
+              "conditions": [
+                "frightened"
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {
+        "languages": [
+          "draconic",
+          "infernal"
+        ]
+      }
+    },
+    "problems": [],
+    "tokens": 10985,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:06:29+00:00"
+  },
+  "willowshade-oil-egw": {
+    "label": "Willowshade Oil (EGW)",
+    "hash": "560a387b2218fadb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "willowshade-oil",
+          "name": "Willowshade Oil",
+          "level": 1,
+          "category": "actions"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8113,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:06:44+00:00"
+  },
+  "wreath-of-the-prism-awakened-egw": {
+    "label": "Wreath of the Prism (Awakened) (EGW)",
+    "hash": "8b0485bf3ad49dcb",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wreath-of-the-prism-awakened",
+          "name": "Wreath of the Prism (Awakened)",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 9256,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:06:46+00:00"
+  },
+  "wreath-of-the-prism-dormant-egw": {
+    "label": "Wreath of the Prism (Dormant) (EGW)",
+    "hash": "322e67abfb42aaf1",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 8596,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:06:55+00:00"
+  },
+  "wreath-of-the-prism-exalted-egw": {
+    "label": "Wreath of the Prism (Exalted) (EGW)",
+    "hash": "8652d3bca18d33be",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "wreath-of-the-prism-exalted",
+          "name": "Wreath of the Prism (Exalted)",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dormant",
+          "name": "Dormant",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "awakened",
+          "name": "Awakened",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "exalted",
+          "name": "Exalted",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {
+        "senses": {
+          "darkvision": 60
+        }
+      }
+    },
+    "problems": [],
+    "tokens": 10061,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-06T10:06:59+00:00"
+  },
+  "acheron-blade-egw": {
+    "label": "Acheron Blade (EGW)",
+    "hash": "829140e407c02036",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "acheron-blade",
+          "name": "Acheron Blade",
+          "level": 1,
+          "category": "traits"
+        },
+        {
+          "id": "dark-blessing",
+          "name": "Dark Blessing",
+          "level": 1,
+          "category": "actions",
+          "action": {
+            "temp_hp": "1d4 + 4"
+          }
+        },
+        {
+          "id": "disheartening-strike",
+          "name": "Disheartening Strike",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8857,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:30:58+00:00"
+  },
+  "corpse-slayer-egw": {
+    "label": "Corpse Slayer (EGW)",
+    "hash": "b5b0549e92109c16",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "corpse-slayer",
+          "name": "Corpse Slayer",
+          "level": 1,
+          "category": "traits",
+          "action": {
+            "attack": {
+              "kind": "any",
+              "damage": [
+                {
+                  "dice": "1d8",
+                  "type": "weapon",
+                  "condition": "against an undead creature"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8364,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:04+00:00"
+  },
+  "last-stand-armor-egw": {
+    "label": "Last Stand Armor (EGW)",
+    "hash": "7615094ed39ee6b5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "last-stand-armor",
+          "name": "Last Stand Armor",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8192,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:08+00:00"
+  },
+  "weapon-of-certain-death-egw": {
+    "label": "Weapon of Certain Death (EGW)",
+    "hash": "2ebcf3f146c48da5",
+    "prompt": "d73df7b2229b4905",
+    "output": {
+      "features": [
+        {
+          "id": "weapon-of-certain-death",
+          "name": "Weapon of Certain Death",
+          "level": 1,
+          "category": "traits"
+        }
+      ],
+      "extra_grants": {}
+    },
+    "problems": [],
+    "tokens": 8078,
+    "tries": 1,
+    "reviewed": false,
+    "reasoning": "medium",
+    "at": "2026-12-11T13:31:11+00:00"
+  }
+}
